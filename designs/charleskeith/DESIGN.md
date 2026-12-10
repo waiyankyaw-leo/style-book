@@ -2,7 +2,7 @@
 version: alpha
 name: CharlesKeith-design-analysis
 analyzedBy: Claude (extracted from the live site's stylesheets and computed styles)
-# Third-party analysis, not affiliated with Charles & Keith. A style reference only: do not reuse their logo, photography or name.
+# A style reference only: do not reuse their logo, photography or name.
 source: "Live site, desktop 1920px, 2026-12-09. Pages scanned: homepage, /sale/bags (listing), one product page (Duo Quilted Chain Bucket Bag)"
 sourceFiles: "css/global.css (5,472 rules; a customised Bootstrap 4 theme on Salesforce Commerce Cloud), css/homePage.css, css/searchRevamped.css (listing), css/detail.css (product page), inline styles"
 description: "A photography-first fashion storefront where the products do the talking. Text is near-black on white, a single dark grey marks every action, and one geometric typeface carries every word. Buttons and fields have gently rounded corners, while product photos sit square on flat light-grey tiles, packed close together. Red appears only for sale prices and errors; everything else stays neutral so the handbags and shoes carry the page."
@@ -161,8 +161,6 @@ components:
 
 
 ## Overview
-
-> Third-party analysis. Not affiliated with or endorsed by Charles & Keith. Values were measured from the public storefront; the brand name, logo and photography belong to their owners.
 
 Charles & Keith's storefront is a black-and-white frame for product and campaign photography. Under the hood it is a customised **Bootstrap 4** theme on Salesforce Commerce Cloud: the theme sets `--primary` to `#333`, `--secondary` to `#ccc`, its own breakpoints (375 / 768 / 1024 / 1280 / 1920px) and **Futura PT** as the only typeface. Almost every color in the CSS is a grey; red appears only for SALE and errors.
 

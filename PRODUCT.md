@@ -33,12 +33,12 @@ Visitors arrive from GitHub or a shared link, scan the gallery, open one brand, 
 - Gallery with search; one page per brand with palette, apply-instructions per tool (Claude Code, Cursor, Copilot, Windows, any AI chat), full-height live preview (light only; brands without a dark theme get none), rendered DESIGN.md, copy and download.
 - One brand so far: Charles & Keith (82/82 live checks, lint 0 errors).
 - Planned *(inferred)*: many more brands scanned by the owner.
-- Undecided: business model (free community library vs. paid custom scans), license.
+- Decided: a free library (owner, 2026-12-10). Undecided: license.
 
 ## Brand Commitments
 
 - Name: **Style Book** (two words, confirmed by the owner). Tagline in use: "Real design systems, measured from live websites."
-- Every brand page states it is a third-party analysis, not affiliated with the brand.
+- The library is free: for AI agents, and for people who want to understand how frontend design systems work. No affiliation notices on the site (owner decided 2026-12-10).
 - Brand assets of scanned companies (logos, photography, fonts) are never reused.
 
 ## Evidence on Hand

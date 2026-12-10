@@ -10,7 +10,7 @@ colors:
   envelope-stock: "#efe4cb"
   pattern-tissue: "#f6ecd6"
   print-ink: "#1d1a16"
-  print-ink-soft: "#4a4238"
+  print-ink-soft: "#40392f"
   print-ink-lift: "#3a332b"
   placeholder-ink: "#6b6153"
   cutting-white: "#ffffff"

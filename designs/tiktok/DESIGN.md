@@ -2,7 +2,7 @@
 version: alpha
 name: TikTok-design-analysis
 analyzedBy: Claude (extracted from the live site's CSS variables and computed styles)
-# Third-party analysis, not affiliated with TikTok. A style reference only: do not reuse their logo, marks or name.
+# A style reference only: do not reuse their logo, marks or name.
 source: "Live site, desktop 1440px, 2026-12-10, light theme (the site follows the device setting), then both pages again with the device set to dark. Pages scanned: /explore and the public profile /@tiktok. The For You page did not render in an automated browser and is not covered."
 sourceFiles: "Theme tokens are CSS custom properties on the root element from TikTok's TUX design system, named --tux-color* (for example --tux-colorPrimary, --tux-colorTextPrimary). The names in comments below are those variables; values without one were read from rendered elements."
 description: "A white page that hands the screen to the videos. Text is a near-black ink with softer greys for names and counts, every quiet control sits on a faint grey pill, and one hot pink-red is kept for the two actions that matter: Log in and Follow. A matching dark theme swaps the page to black and the ink to soft white."
@@ -128,8 +128,6 @@ components:
 # TikTok
 
 ## Overview
-
-> Third-party analysis. Not affiliated with or endorsed by TikTok. Values were measured from the public website; the name, logo and marks belong to their owners.
 
 TikTok's web pages are built to get out of the way of the videos. The page is plain white, there are no section backgrounds or cards with shadows, and the video thumbnails carry all of the colour. Text is a near-black ink, with softer, see-through greys for creator names, handles, counts and footer links.
 

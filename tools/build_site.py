@@ -31,7 +31,7 @@ def shell(title, desc, inner, script, depth):
 <header class="tape"><div class="wrap"><a class="wm" href="{up}index.html">{E(site['name'])}</a>
 <nav aria-label="Main"><a href="{up}index.html#patterns"><b>10</b>Patterns</a><a href="{up}index.html#how"><b>20</b>How it works</a><a href="{REPO}/blob/main/ADD_A_BRAND.md"><b>30</b>Contribute</a><a href="{REPO}"><b>40</b>GitHub</a></nav></div></header>
 <div class="wrap"><main>{inner}</main>
-<footer><span>{E(site['name'])} · design systems measured from live websites</span><span>Third-party analyses. Not affiliated with the brands shown.</span></footer></div>{script}</body></html>"""
+<footer><span>{E(site['name'])} · design systems measured from live websites</span><span>Free for AI agents and for anyone learning how frontend design systems work.</span></footer></div>{script}</body></html>"""
 
 def band(acc, meta, fm):
     return f"""<div class="band"><span><b>DESIGN.md</b></span><span><em>Collected </em>{E(meta['scanned'])}</span><span>{len(fm['colors'])} colors</span></div>"""
@@ -191,9 +191,9 @@ def gallery(items):
 <div class="rack" id="rack">{cells}</div><p class="none" id="none" hidden>No pattern matches that search.</p>
 <div class="more"><button class="btn" type="button" id="more" hidden>Show more</button></div></section>
 <section id="how"><h2>How it works</h2><div class="steps">
-<div><b>1</b><h3>Collected</h3><p>The live site is opened in a real browser. Stylesheets and computed styles are read on the home, listing and product pages.</p></div>
-<div><b>2</b><h3>Measured</h3><p>Colors, type, spacing, radii and components are written into DESIGN.md in Google's format, with what was not measured listed as gaps.</p></div>
-<div><b>3</b><h3>Applied</h3><p>Copy the file into your project and ask your AI coding tool to follow it. Each brand page has the exact commands.</p></div></div></section>"""
+<div><b>1</b><h3>Pick a style</h3><p>Browse the patterns and open the one you like. Its preview shows the colours, type, buttons and a sample page.</p></div>
+<div><b>2</b><h3>Copy the file</h3><p>Download DESIGN.md or copy it with one click, and put it in your project folder.</p></div>
+<div><b>3</b><h3>Build with it</h3><p>Ask your AI coding tool to follow DESIGN.md. Each pattern page has the exact words to paste. Free, always.</p></div></div></section>"""
     script = """<script>(()=>{const $=i=>document.getElementById(i),q=$('q'),rack=$('rack'),more=$('more'),none=$('none'),count=$('count');
 const cards=[...rack.querySelectorAll('a.card')],empty=rack.querySelector('[data-empty]'),chips=[...document.querySelectorAll('.chips button')],PAGE=24;let cat='',limit=PAGE;
 function apply(){const v=q.value.toLowerCase().trim(),az=document.querySelector('.sort [aria-pressed=true]').dataset.sort==='az';

@@ -185,6 +185,51 @@
         ],
         "createdAt": "2026-12-10T12:13:32.206Z",
         "reason": "agent decided: this preview renders TikTok's measured tokens verbatim (white on its #fe2c55/#ff3b5c, its see-through greys); the flagged 'cramped' boxes are colour-block thumbnails whose like count is inset 12px by absolute positioning and an avatar circle with no text"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "designs/nike/preview.html"
+        ],
+        "createdAt": "2026-12-10T12:37:50.573Z",
+        "reason": "agent decided: this preview renders Nike's measured tokens verbatim (the sold-out size grey is a disabled control); the radius/colour findings are the shared preview frame, not the specimen"
+      },
+      {
+        "rule": "design-system-radius",
+        "value": "*",
+        "files": [
+          "designs/nike/preview.html"
+        ],
+        "createdAt": "2026-12-10T12:37:50.713Z",
+        "reason": "agent decided: this preview renders Nike's measured tokens verbatim (the sold-out size grey is a disabled control); the radius/colour findings are the shared preview frame, not the specimen"
+      },
+      {
+        "rule": "design-system-color",
+        "value": "*",
+        "files": [
+          "designs/nike/preview.html"
+        ],
+        "createdAt": "2026-12-10T12:37:50.843Z",
+        "reason": "agent decided: this preview renders Nike's measured tokens verbatim (the sold-out size grey is a disabled control); the radius/colour findings are the shared preview frame, not the specimen"
+      },
+      {
+        "rule": "design-system-color",
+        "value": "*",
+        "files": [
+          "designs/*/index.html"
+        ],
+        "createdAt": "2026-12-10T12:44:26.110Z",
+        "reason": "agent decided: false positive; brand pages are drawn in Style Book's own palette, but the detector compares them with the scanned brand's DESIGN.md that sits in the same folder"
+      },
+      {
+        "rule": "design-system-radius",
+        "value": "*",
+        "files": [
+          "designs/*/index.html"
+        ],
+        "createdAt": "2026-12-10T12:44:26.230Z",
+        "reason": "agent decided: false positive; brand pages are drawn in Style Book's own palette, but the detector compares them with the scanned brand's DESIGN.md that sits in the same folder"
       }
     ]
   }

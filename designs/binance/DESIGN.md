@@ -2,7 +2,7 @@
 version: alpha
 name: Binance-design-analysis
 analyzedBy: Claude (extracted from the live site's CSS variables and computed styles)
-# Third-party analysis, not affiliated with Binance. A style reference only: do not reuse their logo, marks or name.
+# A style reference only: do not reuse their logo, marks or name.
 source: "Live site, desktop 1440px, 2026-12-10, default (dark) theme, then all three pages again in the light theme after switching the site's header toggle. Pages scanned: homepage, /markets/overview, /crypto/buy (Buy BTC with USD). Breakpoints checked at 390, 768, 1024 and 1440px."
 sourceFiles: "Theme tokens are CSS custom properties on body and :root named --color-* (for example --color-BtnBg, --color-BasicBg). The names in comments below are those variables."
 description: "A dark trading screen where everything else steps back so the numbers stay readable. The page is near-black, cards sit one shade lighter, and text is a soft off-white. Yellow is the only brand colour: a bright yellow for every button you press, a deeper gold for the big headline figures and links. One clean typeface carries every word. Prices read in green when they rise and red when they fall. Buttons and fields have small, crisp corners while cards are softly rounded. A light theme swaps the dark surfaces for white and keeps the same yellow."
@@ -125,8 +125,6 @@ components:
 # Binance
 
 ## Overview
-
-> Third-party analysis. Not affiliated with or endorsed by Binance. Values were measured from the public website; the name, logo and marks belong to their owners.
 
 Binance opens dark by default: the page is `{colors.canvas}` (#181A20), the market and news cards sit one step lighter at `{colors.card}` (#29313D), and text is off-white `{colors.text}` (#EAECEF) with two quieter greys for secondary and tertiary text. Yellow is the only brand color, and it is split in two: `{colors.primary}` (#FCD535) fills every button that asks you to act (Sign Up, Log In/Sign Up, Accept Cookies), while `{colors.brand-yellow}` (#F0B90B) colors the big user-count number and links.
 

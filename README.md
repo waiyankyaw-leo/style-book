@@ -4,7 +4,7 @@
 
 Design systems extracted from real websites as `DESIGN.md` files (Google Stitch format) that AI coding tools can follow. Every value is measured from the live site, not guessed.
 
-> Third-party analyses. Not affiliated with or endorsed by the brands. Names, logos, fonts and photography belong to their owners.
+Free to use: for AI agents to build with, and for anyone who wants to understand in depth how a frontend design system works.
 
 ## Layout
 

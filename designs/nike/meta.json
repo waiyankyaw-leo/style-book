@@ -1,0 +1,59 @@
+{
+  "accession": "SB-0004",
+  "title": "Nike",
+  "category": "Retail & E-commerce",
+  "source": "https://www.nike.com/gb/",
+  "scanned": "2026-12-10",
+  "cta": "Add to Bag",
+  "summary": "Nike builds on a white store where the product photo is the only colour, and carries it with a near-black ink, two greys, full-pill buttons and small type at one medium weight, with two oranges kept for badges and the member offer. It works best for product catalogues, sport and fashion retail, and any shop where the photography should sell.",
+  "preview": {
+    "colors": [
+      "Black, two greys and the photo",
+      "The page is white and the product photos bring the colour. Text and the main button are a soft black, with a mid grey for subtitles and a light grey for fills and lines. A burnt orange marks new arrivals; a bright orange is kept for the member offer."
+    ],
+    "typography": [
+      "One medium weight, one loud headline",
+      "Nike's own Helvetica cut sets almost everything at a medium weight, in small, close sizes. Campaign headlines switch to a tall, condensed uppercase face."
+    ],
+    "buttons": [
+      "Full pills, black for the one that matters",
+      "Add to Bag is a tall black pill that turns grey under the pointer. Favourite beside it is white with a thin grey ring. Over photos, small white pills lead into each collection."
+    ],
+    "forms": [
+      "A grey search pill and a grid of sizes",
+      "Search is a light grey pill with no border. Sizes are small white boxes with thin grey edges; the one under the pointer gets a black edge, and a sold-out size is greyed and struck through."
+    ],
+    "swatches": [
+      "Badges and states",
+      "A short orange word above the product name says what is new or popular. Disabled buttons fade to light grey; round icon buttons get a light grey fill under the pointer."
+    ],
+    "tile": [
+      "The photo is the card",
+      "Product cards have no frame: a square photo on its own light grey background, then a badge, the name, a grey subtitle and the price."
+    ],
+    "header": [
+      "A thin strip, then the main bar",
+      "A slim grey strip carries the help and sign-in links. Below it, the white bar centres the categories, with search and icon buttons on the right."
+    ],
+    "spacing": [
+      "Even steps, wide edges",
+      "Small steps inside cards and the size grid, generous margins at the page edge."
+    ],
+    "radius": [
+      "Pills for controls, square photos",
+      "Every button is a full pill and search is a rounded pill. Size boxes have small corners. Product photos stay square."
+    ],
+    "elevation": [
+      "Flat",
+      "Nothing casts a shadow except drop-down menus and pop-ups. Lines are thin and light grey."
+    ],
+    "responsive": [
+      "Filters fold away",
+      "On smaller screens the category links fold into a menu, the filter column disappears and the product grid drops to two columns."
+    ],
+    "sample": [
+      "Putting it together",
+      "A campaign banner and a product listing built only from the tokens in this file."
+    ]
+  }
+}

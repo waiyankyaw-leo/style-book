@@ -39,7 +39,7 @@ def set_theme(theme):
     swap = getattr(B, "THEMES", {}).get(theme, {}) if theme else {}
     C.clear(); C.update({k: C0[swap.get(k, k)] for k in C0})
     INK, MUTED, LINE = role("ink", "text"), role(*([B.MUTED] if hasattr(B, "MUTED") else []), "text-muted", "text-secondary"), role("line", "secondary")
-    SOFT, TILE = role("surface-soft", "card"), role("tile", "card", "placeholder", "surface-soft")
+    SOFT, TILE = role("surface-soft", "card", "surface"), role("tile", "card", "placeholder", "surface-soft", "surface")
 set_theme(None)
 UP = "text-transform:uppercase;" if getattr(B, "UPPER", False) else ""
 
@@ -177,7 +177,8 @@ def build(dark, theme_label=""):
         tr += f"<h3 class='tg'>{title} <span>{len(rows)}</span></h3><div class='tgrid{' two' if title != 'Headings' else ''}'>"
         for k, t in rows:
             meta = f"{t['fontSize']} / {t['fontWeight']}" + (f" / lh {t['lineHeight']}" if "lineHeight" in t else "")
-            tr += f"<div class='trow'><div class='tmeta'><b>{esc(k)}</b><code>{esc(meta)}</code></div><div class='tsample' style=\"{tstyle(k)};line-height:1.25\">{sample}</div></div>"
+            # a brand file may give one style its own sample text, e.g. an uppercase campaign face
+            tr += f"<div class='trow'><div class='tmeta'><b>{esc(k)}</b><code>{esc(meta)}</code></div><div class='tsample' style=\"{tstyle(k)};line-height:1.25\">{getattr(B, 'TYPE_SAMPLE_FOR', {}).get(k, sample)}</div></div>"
         tr += "</div>"
 
     # radius
