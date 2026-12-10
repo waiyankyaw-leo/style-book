@@ -5,7 +5,7 @@ analyzedBy: Claude (extracted from the live site's stylesheets and computed styl
 # Third-party analysis, not affiliated with Charles & Keith. A style reference only: do not reuse their logo, photography or name.
 source: "Live site, desktop 1920px, 2026-12-09. Pages scanned: homepage, /sale/bags (listing), one product page (Duo Quilted Chain Bucket Bag)"
 sourceFiles: "css/global.css (5,472 rules; a customised Bootstrap 4 theme on Salesforce Commerce Cloud), css/homePage.css, css/searchRevamped.css (listing), css/detail.css (product page), inline styles"
-description: "A photography-first fashion storefront built on a customised Bootstrap 4 theme: near-black text on white, one dark-grey (#333) action color, Futura PT for every word, softly rounded 5px controls, square product imagery on flat light-grey tiles packed 3px apart, and a three-part red sale price as the only moment of color in the chrome. Red is reserved for SALE, sale prices and errors; everything else is neutral so the handbags and shoes carry the page."
+description: "A photography-first fashion storefront where the products do the talking. Text is near-black on white, a single dark grey marks every action, and one geometric typeface carries every word. Buttons and fields have gently rounded corners, while product photos sit square on flat light-grey tiles, packed close together. Red appears only for sale prices and errors; everything else stays neutral so the handbags and shoes carry the page."
 
 colors:
   primary: "#333333"          # Bootstrap --primary; .btn-primary fill and border, .badge-primary

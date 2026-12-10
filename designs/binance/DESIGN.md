@@ -5,7 +5,7 @@ analyzedBy: Claude (extracted from the live site's CSS variables and computed st
 # Third-party analysis, not affiliated with Binance. A style reference only: do not reuse their logo, marks or name.
 source: "Live site, desktop 1440px, 2026-12-10, default (dark) theme, then all three pages again in the light theme after switching the site's header toggle. Pages scanned: homepage, /markets/overview, /crypto/buy (Buy BTC with USD). Breakpoints checked at 390, 768, 1024 and 1440px."
 sourceFiles: "Theme tokens are CSS custom properties on body and :root named --color-* (for example --color-BtnBg, --color-BasicBg). The names in comments below are those variables."
-description: "A dark trading interface: near-black canvas #181A20, cards one step lighter at #29313D, off-white text #EAECEF, and one yellow pair for action — #FCD535 button fills and #F0B90B for the big numbers and links. BinanceNova sets every word; prices and changes read in green #2EBD85 and red #F6465D. Corners are small on controls (4–8px) and soft on cards (16–20px). A light theme swaps the surfaces and text and keeps the same yellow."
+description: "A dark trading screen where everything else steps back so the numbers stay readable. The page is near-black, cards sit one shade lighter, and text is a soft off-white. Yellow is the only brand colour: a bright yellow for every button you press, a deeper gold for the big headline figures and links. One clean typeface carries every word. Prices read in green when they rise and red when they fall. Buttons and fields have small, crisp corners while cards are softly rounded. A light theme swaps the dark surfaces for white and keeps the same yellow."
 
 colors:
   primary: "#fcd535"          # --color-BtnBg; every yellow button fill
