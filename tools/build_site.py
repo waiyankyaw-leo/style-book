@@ -34,15 +34,23 @@ def shell(title, desc, inner, script, depth):
 <footer><span>{E(site['name'])} · design systems measured from live websites</span><span>Third-party analyses. Not affiliated with the brands shown.</span></footer></div>{script}</body></html>"""
 
 def band(acc, meta, fm):
-    return f"""<div class="band"><span>Pattern <b>{acc}</b></span><span><em>Collected </em>{E(meta['scanned'])}</span><span>{len(fm['colors'])} colors</span></div>"""
+    return f"""<div class="band"><span><b>DESIGN.md</b></span><span><em>Collected </em>{E(meta['scanned'])}</span><span>{len(fm['colors'])} colors</span></div>"""
 
 def pick_swatches(fm, n):
-    """n measured colours: the first ones (the brand's core neutrals) plus its most saturated values, so its colour moments show."""
-    vals = list(dict.fromkeys(v.lower() for v in fm["colors"].values()))
+    """n measured colours that look different from each other: the brand's core neutrals in file order,
+    then its most saturated values, so its colour moments show. Near-identical shades are skipped."""
+    vals = list(dict.fromkeys(v.lower() for v in fm["colors"].values() if str(v).startswith("#") and len(str(v)) == 7))
+    rgb = lambda h: tuple(int(h[i:i + 2], 16) for i in (1, 3, 5))
     def sat(h):
-        r, g, b = (int(h[i:i + 2], 16) for i in (1, 3, 5)); return max(r, g, b) - min(r, g, b)
-    loud = [v for v in sorted(vals, key=sat, reverse=True) if sat(v) > 60][:max(1, n // 6)]
-    calm = [v for v in vals if v not in loud][:n - len(loud)]
+        r, g, b = rgb(h); return max(r, g, b) - min(r, g, b)
+    def apart(h, picked, gap):
+        return all(sum(abs(x - y) for x, y in zip(rgb(h), rgb(q))) >= gap for q in picked)
+    loud = []
+    for v in vals:  # file order: brands list their main colours first
+        if sat(v) > 60 and apart(v, loud, 120) and len(loud) < max(1, n // 3): loud.append(v)
+    calm = []
+    for v in vals:
+        if v not in loud and sat(v) <= 60 and apart(v, calm + loud, 60) and len(calm) < n - len(loud): calm.append(v)
     return calm + loud
 
 def swatches(fm, n=6):
@@ -87,25 +95,44 @@ def record(d, acc):
         "".join(f'<li>{E(l)}<div class="cmdrow"><pre class="cmd{"" if c.startswith(("curl","mkdir","Invoke")) else " prose"}">{E(c)}</pre><button class="btn ink copy" type="button">Copy</button></div></li>' for l, c in ss) +
         "</ol></div>" for i, (n, ss) in enumerate(steps))
     C = fm["colors"]; ty = fm.get("typography", {}); fam = next(iter(ty.values()), {}).get("fontFamily", "")
-    stack = f"'{fam}', Futura, 'Century Gothic', 'Trebuchet MS', sans-serif"
-    radius = fm.get("rounded", {}).get("base", "0px")
+    stack = f"'{fam}', Futura, 'Century Gothic', 'Trebuchet MS', sans-serif" if "futura" in fam.lower() else f"'{fam}', Arial, sans-serif"
+    # the strip draws the brand's own primary button from its component token
+    bp = fm.get("components", {}).get("button-primary", {})
+    def tok(v):
+        m = re.fullmatch(r"\{(\w+)\.([\w-]+)\}", str(v))
+        return fm.get(m.group(1), {}).get(m.group(2), v) if m else v
+    radius = tok(bp.get("rounded", "{rounded.base}"))
+    radius = radius if not str(radius).startswith("{") else "0px"
+    bt = tok(bp.get("typography", "")) if isinstance(tok(bp.get("typography", "")), dict) else {}
+    label = meta.get("cta", "Button")
+    # Aa sits on the cream envelope: dark-theme brands show it in their canvas colour, light ones in their ink
+    aa = C.get("ink") or C.get("canvas", "#000")
+    # a site that ships a light theme as well gets a sun/moon switch over its live preview
+    two = (d / "preview-light.html").exists()
+    SUN = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>'
+    MOON = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>'
+    theme_btn = (f'<button id="theme" class="ico" type="button" aria-label="Show the light theme" title="Show the light theme" data-sun="{E(SUN)}" data-moon="{E(MOON)}">{SUN}</button>' if two else "")
     strip = f"""<div class="strip"><span class="lbl">Test strip · this brand's button and type</span><div class="row">
-<span style="background:{C.get('primary','#000')};color:{C.get('on-primary','#fff')};border-radius:{radius};font-family:{E(stack)};padding:11px 18px;text-transform:uppercase;font-size:15px">Add to bag</span>
-<span class="aa" style="font-family:{E(stack)};color:{C.get('ink','#000')}">Aa</span><span class="meta">{E(fam)} · radius {E(radius)}</span></div></div>"""
-    inner = f"""<div class="crumb"><a href="../../index.html#patterns">Patterns</a> / {E(meta['category'])} / {acc}</div>
-<section class="lead"><h1>{T} DESIGN.md</h1><p>{E(fm['description'])}</p>{f'<p class="fit">{E(meta["summary"])}</p>' if meta.get("summary") else ""}</section>
-<section class="record">
-  <article class="env" style="view-transition-name:{acc.lower()}">{band(acc, meta, fm)}<div class="nm">{T}</div>
-    <p class="meta">{E(meta['category'])}</p>{strip}</article>
-  <div class="tissue"><p class="lbl">Colors · {len(C)} measured</p><div class="chips">{chips}</div></div>
+<span style="background:{C.get('primary','#000')};color:{C.get('on-primary','#fff')};border-radius:{radius};font-family:{E(stack)};padding:11px 18px;font-size:{bt.get('fontSize','15px')};font-weight:{bt.get('fontWeight',400)}">{E(label)}</span>
+<span class="aa" style="font-family:{E(stack)};color:{aa}">Aa</span><span class="meta">{E(fam)} · radius {E(radius)}</span></div></div>"""
+    _m = re.search(r"works best for (.+?)\.?$", meta.get("summary", ""))
+    best = (f'<p class="best"><b>Best for</b> ' + " · ".join(E(x.strip()) for x in re.split(r",\s*(?:and\s+)?", _m.group(1)) if x.strip()) + "</p>") if _m else ""
+    inner = f"""<div class="crumb"><a href="../../index.html#patterns">Patterns</a> / {E(meta['category'])} / {T} DESIGN.md</div>
+<section class="top">
+  <div class="intro"><h1>{T} DESIGN.md</h1><p>{E(fm['description'])}</p>{best}</div>
+  <article class="env" style="view-transition-name:{acc.lower()}">{band(acc, meta, fm)}
+    <p class="meta">{E(meta['category'])} · {E(fam)}{' · dark + light' if two else ''}</p>{swatches(fm, 7)}{strip}
+    <div class="getit"><span class="lbl">Add it to your project</span><div class="cmdrow"><pre class="cmd">curl -fsSL {url} -o DESIGN.md</pre><button class="btn copy" type="button">Copy</button></div>
+    <p class="help"><a href="#apply">Steps for your tool</a> · <a href="#preview">Live preview</a></p></div></article>
 </section>
-<p class="note">Third-party analysis, not affiliated with or endorsed by {T}. What was not measured is listed under Known Gaps in the file.</p>
+<div class="tissue wide"><p class="lbl">Colors · {len(C)} measured</p><div class="chips">{chips}</div></div>
+<p class="note">What was not measured is listed under Known Gaps in the file.</p>
 <h2 id="apply">Apply it to your project</h2>
 <div class="sheet"><div class="tabs" role="tablist" aria-label="Choose your tool">{tabs}</div>{panes}</div>
 <h2 id="preview">Preview &amp; file</h2>
 <div class="viewer"><div class="vbar">
   <div class="seg" role="group" aria-label="View"><button data-v="live" aria-pressed="true">Live preview</button><button data-v="doc" aria-pressed="false">DESIGN.md</button></div>
-  <div class="seg"><button id="cpmd" type="button">Copy file</button><a href="DESIGN.md" download>Download</a></div></div>
+  <div class="seg">{theme_btn}<button id="cpmd" type="button">Copy file</button><a href="DESIGN.md" download>Download</a></div></div>
   <iframe id="frame" title="{T} design preview" src="preview.html" scrolling="no"></iframe><div class="doc" id="doc" hidden>{body_html}</div></div>
 <h2>FAQ</h2>
 <div class="faq">
@@ -122,6 +149,7 @@ $$('.copy').forEach(b=>b.onclick=()=>copy(b.previousElementSibling.innerText,b))
 $('#cpmd').onclick=e=>copy(MD,e.target);
 const fr=$('#frame'),fit=()=>{try{const d=fr.contentDocument;if(d&&d.body){fr.style.height=d.documentElement.scrollHeight+'px'}}catch(e){}};
 fr.addEventListener('load',()=>{fit();try{new ResizeObserver(fit).observe(fr.contentDocument.body)}catch(e){}});addEventListener('resize',fit);
+const th=$('#theme');if(th)th.onclick=()=>{const lt=!fr.src.includes('preview-light');fr.src=lt?'preview-light.html':'preview.html';th.innerHTML=lt?th.dataset.moon:th.dataset.sun;const t=lt?'Show the dark theme':'Show the light theme';th.setAttribute('aria-label',t);th.title=t;$$('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v==='live'));fr.hidden=false;$('#doc').hidden=true};
 $$('[data-v]').forEach(b=>b.onclick=()=>{$$('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x===b));const l=b.dataset.v==='live';$('#frame').hidden=!l;$('#doc').hidden=l});
 </script>"""
     (d / "index.html").write_text(shell(f"{meta['title']} DESIGN.md · {site['name']}", fm["description"], inner, script, 2), encoding="utf-8")

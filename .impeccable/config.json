@@ -147,6 +147,24 @@
         ],
         "createdAt": "2026-12-10T07:05:54.546Z",
         "reason": "user decided: the brand preview deliberately matches getdesign.md's preview layout (numbered 'NN — Name' label above each section headline)"
+      },
+      {
+        "rule": "kicker-above-heading",
+        "value": "*",
+        "files": [
+          "designs/*/preview-*.html"
+        ],
+        "createdAt": "2026-12-10T11:21:38.691Z",
+        "reason": "Theme variants of the preview use the same user-chosen getdesign section labels as preview.html"
+      },
+      {
+        "rule": "numbered-section-labels",
+        "value": "*",
+        "files": [
+          "designs/*/preview-*.html"
+        ],
+        "createdAt": "2026-12-10T11:21:38.806Z",
+        "reason": "Theme variants of the preview use the same user-chosen getdesign section labels as preview.html"
       }
     ]
   }

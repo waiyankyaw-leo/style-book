@@ -4,13 +4,14 @@
   "category": "Fashion & Retail",
   "source": "https://www.charleskeith.ae/ae-en",
   "scanned": "2026-12-09",
+  "cta": "ADD TO BAG",
   "verified": "82 of 82 computed-style checks passed",
   "verifiedOn": "2026-12-10",
   "summary": "Charles & Keith builds on a quiet fashion-retail storefront and carries it with near-black type on white, square product photography on flat grey tiles, and one red kept for sale prices. It works best for fashion and accessories e-commerce, product listing grids, and minimal catalogue sites where the products carry the colour.",
   "preview": {
     "colors": [
       "One grey for every action, red only for sale",
-      "Dark grey #333333 fills every primary button and the top navigation. White canvas and line grey #cccccc are the two most used colors on the site. Red is split: #ff0000 for the SALE link and errors, #cc0000 for sale prices."
+      "Dark grey fills every primary button and the top navigation. White and a light line grey are the two most used colors on the site. Red is split: a pure red for the SALE link and errors, a deeper red for sale prices."
     ],
     "typography": [
       "Futura PT for every word",
@@ -18,27 +19,27 @@
     ],
     "buttons": [
       "Dark grey, 5px corners, uppercase labels",
-      "The primary button is #333333 with a white uppercase label, 10px × 15px padding and a 5px radius, and turns #1a1a1a when pressed. A later CSS rule overrides its hover, so hovering changes nothing."
+      "The primary button is dark grey with a white uppercase label, 10px × 15px padding and a 5px radius, and turns near-black when pressed. A later CSS rule overrides its hover, so hovering changes nothing."
     ],
     "forms": [
       "Grey hairline, black on focus, no glow",
-      "Fields are white with a 1px #cccccc border, a 5px radius and a 41.5px height. Focus turns the border black with no glow ring; invalid fields and their message turn #ff0000; disabled fields fill #e9ecef."
+      "Fields are white with a 1px light-grey border, a 5px radius and a 41.5px height. Focus turns the border black with no glow ring; invalid fields and their message turn red; disabled fields fill pale grey."
     ],
     "sale": [
       "The three-part sale price",
-      "A struck-through original price in black, the bold sale price in #cc0000, then a small \"% OFF\" label in the same red. The product page sets the sale price at 18px."
+      "A struck-through original price in black, the bold sale price in red, then a small \"% OFF\" label in the same red. The product page sets the sale price at 18px."
     ],
     "swatches": [
       "Selection is a ring, never a fill",
-      "Color swatches are 20px circles and sizes are 50×30px boxes. The selected one gets a 2px black ring drawn 2px outside it. Stock badges are 9px uppercase pills: #018447 on #e5f5e5 and #bb4d00 on #fff5e5."
+      "Color swatches are 20px circles and sizes are 50×30px boxes. The selected one gets a 2px black ring drawn 2px outside it. Stock badges are 9px uppercase pills: green on pale green, and orange on pale orange."
     ],
     "tile": [
       "Square photography on flat grey",
-      "Product shots are 3:4 on a flat #ececec tile with square corners. The centered name and price sit 10px below the image, and tiles have 5px side padding."
+      "Product shots are 3:4 on a flat light-grey tile with square corners. The centered name and price sit 10px below the image, and tiles have 5px side padding."
     ],
     "header": [
       "A thin white header under a grey announcement bar",
-      "A 40px #f0f0f0 announcement bar sits above the white header, which carries a light 0 3px 3px shadow at 10% black. SALE is the one red item in the navigation."
+      "A 40px light-grey announcement bar sits above the white header, which carries a light 0 3px 3px shadow at 10% black. SALE is the one red item in the navigation."
     ],
     "spacing": [
       "No base unit: a 15px gutter and fixed steps",

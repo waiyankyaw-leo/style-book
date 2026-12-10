@@ -1,0 +1,668 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Binance DESIGN.md · Style Book</title><meta name="description" content="A dark trading interface: near-black canvas #181A20, cards one step lighter at #29313D, off-white text #EAECEF, and one yellow pair for action — #FCD535 button fills and #F0B90B for the big numbers and links. BinanceNova sets every word; prices and changes read in green #2EBD85 and red #F6465D. Corners are small on controls (4–8px) and soft on cards (16–20px). A light theme swaps the surfaces and text and keeps the same yellow."><style>@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../../assets/fonts/archivo-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../../assets/fonts/archivo-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../../assets/fonts/archivo-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../../assets/fonts/archivo-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../../assets/fonts/archivo-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../../assets/fonts/archivo-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("../../assets/fonts/archivo-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("../../assets/fonts/archivo-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Courier Prime";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../../assets/fonts/courier-prime-400-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Courier Prime";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../../assets/fonts/courier-prime-400-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Courier Prime";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../../assets/fonts/courier-prime-700-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Courier Prime";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../../assets/fonts/courier-prime-700-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root{--counter:#c9a877;--env:#efe4cb;--tissue:#f6ecd6;--ink:#1d1a16;--ink-soft:#4a4238;--notch:#b3291f;--grain:#2f5d8a;--tape:#f2d35b;--type:"Courier Prime",ui-monospace,Consolas,monospace;--sans:"Archivo",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);--line:2px solid var(--ink)}
+*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth;scrollbar-color:var(--ink) var(--counter)}
+body{margin:0;background:var(--counter);background-image:radial-gradient(rgba(60,40,10,.09) 1px,transparent 1px);background-size:5px 5px;color:var(--ink);font:16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--tape);color:var(--ink)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--grain);outline-offset:3px}
+.wrap{max-width:1344px;margin:0 auto;padding:0 48px}
+/* tape-measure masthead */
+.tape{position:sticky;top:0;z-index:20;background:var(--tape);border-bottom:var(--line);
+ background-image:repeating-linear-gradient(90deg,var(--ink) 0 1px,transparent 1px 12px),repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 60px);background-size:100% 9px,100% 18px;background-repeat:no-repeat}
+.tape .wrap{display:flex;align-items:center;min-height:62px;gap:24px}
+.wm{background:var(--ink);color:var(--tape);font:800 21px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;padding:9px 14px;text-decoration:none;margin-top:8px}
+.tape nav{margin-left:auto;display:flex;gap:30px;padding-top:14px}
+.tape nav a{font:700 15.5px var(--sans);text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}
+.tape nav a:hover{border-bottom-color:var(--ink)}
+.tape nav b{font:700 12px var(--type);margin-right:6px;color:var(--ink-soft)}
+/* type */
+h1{font:800 clamp(40px,4.7vw,66px)/1.02 var(--sans);letter-spacing:-.02em;margin:0;text-wrap:balance}
+section[id],#preview,#apply,h2[id]{scroll-margin-top:calc(var(--mast,62px) + 22px)}
+h2{font:800 clamp(28px,2.6vw,36px)/1.1 var(--sans);letter-spacing:-.01em;margin:96px 0 22px}
+.data,code,pre,.band,.meta,dt{font-family:var(--type)}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:56px;padding:48px 0 0;align-items:stretch}
+.hero .tissue{display:flex;flex-direction:column}.hero .grainline{margin-top:auto;padding-top:30px}
+.offer{font-size:19px;max-width:32ch;margin:16px 0 28px}
+/* envelope */
+.env{background:var(--env);border:var(--line);padding:20px 24px 24px;position:relative;transition:transform .45s var(--ease),border-width .2s}
+.band{display:flex;justify-content:space-between;gap:10px;flex-wrap:nowrap;white-space:nowrap;border-bottom:var(--line);padding-bottom:9px;font-weight:700;font-size:13.5px;letter-spacing:.04em;text-transform:uppercase}
+.band b{color:var(--notch)}.band em{font-style:normal}.rack .band em{display:none}@media(max-width:1200px){.band em{display:none}}@media(max-width:900px){.band{font-size:12px;letter-spacing:.02em}}
+.env .nm{font:800 clamp(28px,3vw,40px)/1.05 var(--sans);text-transform:uppercase;margin:16px 0 4px;letter-spacing:-.005em}
+.meta{font-size:14.5px;color:var(--ink-soft);margin:0}
+.help{font:14.5px/1.5 var(--sans);color:var(--ink-soft);margin:14px 0 0}
+.swatches{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 20px}
+.swatches i{display:block;width:62px;height:74px;border:var(--line);clip-path:polygon(0 0,100% 0,100% 92%,92% 100%,84% 92%,76% 100%,68% 92%,60% 100%,52% 92%,44% 100%,36% 92%,28% 100%,20% 92%,12% 100%,4% 92%,0 100%)}
+.cut{display:flex;gap:10px;align-items:stretch;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--notch);color:#fff;border:var(--line);font:700 17px var(--sans);padding:14px 20px;cursor:pointer;text-decoration:none;transition:background .2s}
+.btn:hover{background:#8f2119}
+.btn.ink{background:var(--ink)}.btn.ink:hover{background:#3a332b}
+.cut code{flex:1;min-width:0;background:#fff;border:2px dashed var(--ink);padding:13px 12px;font-size:13.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.use{margin:6px 0 22px;padding-left:22px;font-size:16px}.use li{margin:0 0 8px}.use li::marker{font:700 15px var(--type);color:var(--notch)}
+.use code{display:block;margin-top:6px;background:#fff;border:2px dashed var(--ink);padding:9px 11px;font-size:13px;overflow-wrap:anywhere}
+.btn.ghost{background:transparent;color:var(--ink)}.btn.ghost:hover{background:var(--tape)}
+/* tissue sheet with pattern pieces */
+.tissue{background:var(--tissue);border:var(--line);padding:26px 30px 30px;position:relative;
+ background-image:linear-gradient(rgba(47,93,138,.11) 1px,transparent 1px),linear-gradient(90deg,rgba(47,93,138,.11) 1px,transparent 1px);background-size:24px 24px;transform-origin:50% 0;animation:unfold 1s var(--ease) both}
+@keyframes unfold{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
+.tissue .lbl{font:700 14px var(--type);letter-spacing:.06em;text-transform:uppercase;margin:0 0 22px}
+.pieces{display:grid;grid-template-columns:1fr 1fr;gap:26px 30px;position:relative}
+.pieces::before{content:"";position:absolute;left:50%;top:-8px;height:calc(100% - 150px);border-left:3px dotted var(--notch)}
+.piece{border:2px dashed var(--ink);background:rgba(239,228,203,.9);padding:14px 16px 16px;position:relative;font:14.5px/1.75 var(--type)}
+.piece:nth-child(2){margin-top:44px}.piece:nth-child(3){margin-top:-20px}
+.piece::before{content:"";position:absolute;left:-10px;top:26px;border:8px solid transparent;border-right-color:var(--ink);border-left:0}
+.def .piece .r{display:block;padding:5px 0 6px}.def .piece .r span{display:block}.def .piece .r span:first-child{font:700 14px var(--type)}.def .piece .r span:last-child{font:15.5px/1.4 var(--sans);color:var(--ink-soft);text-align:left}
+.piece.wide{grid-column:1/-1;margin-top:0!important}.piece.wide .cols{display:grid;grid-template-columns:1fr 1fr;column-gap:30px}
+.piece h2{font:800 20px var(--sans);text-transform:uppercase;margin:0 0 6px;letter-spacing:.02em}
+.piece .r{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dotted rgba(29,26,22,.35);padding:2px 0 3px}
+.piece .r span:last-child{text-align:right}.piece .r span:first-child{flex:none}
+.piece .dot{display:inline-block;width:11px;height:11px;border:1px solid var(--ink);margin-right:6px;vertical-align:-1px}
+.grainline{margin-top:30px;color:var(--grain);font:700 13px var(--type);letter-spacing:.04em;text-transform:uppercase;padding-right:24px}
+.grainline span{display:block;position:relative;height:2px;background:var(--grain);margin:10px -24px 0 0}
+.grainline span::after{content:"";position:absolute;right:-2px;top:-6px;border:7px solid transparent;border-left:12px solid var(--grain);border-right:0}
+/* rack */
+.rackhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin:96px 0 22px}
+.rackhead h2{margin:0}
+.index{display:flex;align-items:center;gap:10px;background:var(--tissue);border:var(--line);padding:6px 14px;width:min(380px,100%)}
+.index label{font:700 13px var(--type);letter-spacing:.08em;text-transform:uppercase;color:var(--notch)}
+.index input{flex:1;min-width:0;border:0;border-bottom:1px solid var(--ink);background:transparent;font:16px var(--type);padding:7px 2px;color:var(--ink)}
+.index input::placeholder{color:#6b6153}
+.index input:focus{outline:none;border-bottom:2px solid var(--grain)}
+.rack{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;align-items:start}
+a.env{text-decoration:none;display:block}
+a.env:hover,a.env:focus-visible{transform:translateY(-8px);outline:none;box-shadow:inset 0 0 0 1px var(--ink)}
+a.env .open{display:inline-block;margin-top:2px;font:700 15px var(--sans);border-bottom:2px solid var(--ink)}
+a.env:hover .open{color:var(--notch);border-color:var(--notch)}
+.env.empty{background:transparent;border:2px dashed var(--ink);color:var(--ink)}
+.env.empty .nm{color:var(--ink)}
+.env.empty p{margin:12px 0 0;font:16px/1.55 var(--sans)}
+.env.empty a{font-weight:700}
+.none{font:15px var(--type);margin-top:16px}
+/* how it works: instruction sheet */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);background:var(--tissue);border:var(--line)}
+.steps div{padding:24px 26px 28px;border-right:2px dashed var(--ink)}.steps div:last-child{border-right:0}
+.steps b{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--notch);color:#fff;font:700 16px var(--type);margin-bottom:12px}
+.steps h3{font:800 21px var(--sans);margin:0 0 6px}
+.steps p{margin:0;color:var(--ink-soft)}
+/* record */
+.crumb{font:15px var(--sans);margin:30px 0 18px}
+.top{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;align-items:start;margin:0 0 40px}.top .intro h1{margin:0 0 20px}.top .intro p{font-size:18px;line-height:1.6;margin:0 0 18px;max-width:62ch}.best{font-size:16px!important;color:var(--ink-soft)}.best b{display:block;font:700 13.5px var(--type);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);margin-bottom:4px}.top .env .meta{margin:14px 0 16px}.getit{margin-top:20px;border-top:var(--line);padding-top:16px}.getit .lbl{font:700 13px var(--type);letter-spacing:.06em;text-transform:uppercase;display:block}.getit pre.cmd{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.getit .help{margin:10px 0 0}.tissue.wide .chips{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}.crumb a{font-weight:700}
+.record{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px;align-items:start}
+.record .env .nm{font-size:30px;margin-top:16px}
+.desc{margin:18px 0 0;max-width:62ch}
+.strip{margin-top:22px;border-top:var(--line);padding-top:16px}
+.strip .lbl{font:700 13px var(--type);letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px;display:block}
+.strip .row{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.strip .aa{font-size:34px;line-height:1}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:12px}
+.chip{font:12.5px/1.4 var(--type);word-break:break-word}
+.chip i{display:block;height:54px;border:var(--line);margin-bottom:6px;clip-path:polygon(0 0,100% 0,100% 90%,90% 100%,80% 90%,70% 100%,60% 90%,50% 100%,40% 90%,30% 100%,20% 90%,10% 100%,0 90%)}
+.chip em{display:block;font-style:normal;color:var(--ink-soft)}
+.note{font:14.5px/1.6 var(--sans);margin:16px 0 0;max-width:90ch}
+.note a{font-weight:700}
+/* apply */
+.sheet{background:var(--tissue);border:var(--line)}
+.tabs{display:flex;flex-wrap:wrap;border-bottom:var(--line)}
+.tabs button{font:700 15px var(--sans);background:var(--env);color:var(--ink);border:0;border-right:var(--line);padding:13px 18px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--tape)}
+.pane{padding:24px 26px 8px}
+.pane ol{margin:0;padding-left:22px}.pane li{margin:0 0 18px;font-weight:700}
+.cmdrow{display:flex;gap:10px;align-items:stretch;margin-top:8px;font-weight:400}
+pre.cmd{flex:1;margin:0;background:#fff;border:2px dashed var(--ink);padding:12px 14px;font:14px/1.5 var(--type);white-space:pre-wrap;overflow-wrap:anywhere;color:var(--ink)}
+pre.cmd.prose{overflow-wrap:break-word}
+.copy{min-width:88px;justify-content:center}
+/* viewer */
+.viewer{border:var(--line);background:var(--tissue)}
+.vbar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px;border-bottom:var(--line)}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg button,.seg a{font:700 14px var(--sans);background:var(--env);color:var(--ink);border:var(--line);padding:8px 14px;cursor:pointer;text-decoration:none}
+.seg [aria-pressed=true]{background:var(--ink);color:var(--tape)}
+.seg .ico{display:inline-flex;align-items:center;justify-content:center;width:40px;padding:0}
+.seg button:hover,.seg a:hover{background:var(--tape);color:var(--ink)}.seg [aria-pressed=true]:hover{background:var(--ink);color:var(--tape)}
+#frame{display:block;width:100%;height:80vh;min-height:560px;border:0;background:#fff;overflow:hidden}
+.doc{background:#fff;padding:28px 34px;overflow-x:auto;font-size:15px}
+.doc table{border-collapse:collapse;font-size:14px}.doc td,.doc th{border:1px solid #cfc6b4;padding:5px 9px;text-align:left}
+.doc code{font-size:13px}.doc .dot{display:inline-block;width:10px;height:10px;border:1px solid var(--ink-soft);margin-right:4px;vertical-align:-1px}
+/* faq */
+.faq details{background:var(--tissue);border:var(--line);margin-bottom:-2px;padding:0 22px}
+.faq summary{cursor:pointer;font:800 17px var(--sans);list-style:none;display:flex;align-items:center;gap:14px;padding:16px 0}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"";flex:none;border:8px solid transparent;border-left:11px solid var(--notch);border-right:0;transition:transform .25s var(--ease)}
+.faq details[open] summary::before{transform:rotate(90deg)}
+.faq p{margin:0 0 18px;max-width:72ch}
+footer{margin-top:110px;border-top:var(--line);padding:22px 0 40px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font:14.5px var(--sans)}
+/* motion */
+@view-transition{navigation:auto}
+::view-transition-group(*){animation-duration:.55s;animation-timing-function:cubic-bezier(.16,1,.3,1)}
+::view-transition-old(root){animation:none;opacity:0}
+::view-transition-new(root){animation:none}
+@media (prefers-reduced-motion:reduce){.tissue{animation:none}.env{transition:none}a.env:hover{transform:none}html{scroll-behavior:auto}}
+/* responsive */
+@media(max-width:1100px){.pieces{grid-template-columns:1fr}.pieces::before{display:none}.piece:nth-child(n){margin-top:0}}
+@media(max-width:960px){.top{grid-template-columns:minmax(0,1fr);gap:32px}.hero,.record{grid-template-columns:minmax(0,1fr);gap:36px}.steps{grid-template-columns:1fr}.steps div{border-right:0;border-bottom:2px dashed var(--ink)}.steps div:last-child{border-bottom:0}}
+@media(max-width:600px){:root{--mast:92px}.wrap{padding:0 16px}.band{font-size:12px;letter-spacing:.02em}.band em{display:none}.env{padding:16px 16px 20px}.tape .wrap{flex-wrap:wrap;gap:6px 18px;padding-bottom:8px}.tape nav{margin-left:0;gap:18px;padding-top:4px;flex-wrap:wrap}.tape nav b{display:none}
+ .pieces{grid-template-columns:1fr}.piece.wide .cols{grid-template-columns:1fr}.pieces::before{display:none}.piece:nth-child(n){margin-top:0}.tissue{padding:20px 16px}
+ .swatches i{width:46px;height:56px}.cmdrow{flex-direction:column}.cmdrow .btn{align-self:flex-start}.cut code{flex-basis:100%}
+ h2{margin-top:72px}.rackhead{margin-top:72px}.tabs button{flex:1 1 auto;border-bottom:var(--line)}}
+@media(max-width:420px){:root{--mast:92px}.tape nav{gap:12px}.tape nav a{font-size:14px}.wm{font-size:18px}}
+</style></head><body>
+<header class="tape"><div class="wrap"><a class="wm" href="../../index.html">Style Book</a>
+<nav aria-label="Main"><a href="../../index.html#patterns"><b>10</b>Patterns</a><a href="../../index.html#how"><b>20</b>How it works</a><a href="https://github.com/waiyankyaw-leo/style-book/blob/main/ADD_A_BRAND.md"><b>30</b>Contribute</a><a href="https://github.com/waiyankyaw-leo/style-book"><b>40</b>GitHub</a></nav></div></header>
+<div class="wrap"><main><div class="crumb"><a href="../../index.html#patterns">Patterns</a> / Finance &amp; Crypto / Binance DESIGN.md</div>
+<section class="top">
+  <div class="intro"><h1>Binance DESIGN.md</h1><p>A dark trading interface: near-black canvas #181A20, cards one step lighter at #29313D, off-white text #EAECEF, and one yellow pair for action — #FCD535 button fills and #F0B90B for the big numbers and links. BinanceNova sets every word; prices and changes read in green #2EBD85 and red #F6465D. Corners are small on controls (4–8px) and soft on cards (16–20px). A light theme swaps the surfaces and text and keeps the same yellow.</p><p class="best"><b>Best for</b> crypto and trading products · market data dashboards · fintech apps that need a dark default</p></div>
+  <article class="env" style="view-transition-name:sb-0002"><div class="band"><span><b>DESIGN.md</b></span><span><em>Collected </em>2026-12-10</span><span>30 colors</span></div>
+    <p class="meta">Finance &amp; Crypto · BinanceNova · dark + light</p><div class="swatches" aria-hidden="true"><i style="background:#202630"></i><i style="background:#0b0e11"></i><i style="background:#333b47"></i><i style="background:#eaecef"></i><i style="background:#929aa5"></i><i style="background:#fcd535"></i><i style="background:#2ebd85"></i></div><div class="strip"><span class="lbl">Test strip · this brand's button and type</span><div class="row">
+<span style="background:#fcd535;color:#202630;border-radius:8px;font-family:&#x27;BinanceNova&#x27;, Arial, sans-serif;padding:11px 18px;font-size:16px;font-weight:500">Sign Up</span>
+<span class="aa" style="font-family:&#x27;BinanceNova&#x27;, Arial, sans-serif;color:#181a20">Aa</span><span class="meta">BinanceNova · radius 8px</span></div></div>
+    <div class="getit"><span class="lbl">Add it to your project</span><div class="cmdrow"><pre class="cmd">curl -fsSL https://raw.githubusercontent.com/waiyankyaw-leo/style-book/main/designs/binance/DESIGN.md -o DESIGN.md</pre><button class="btn copy" type="button">Copy</button></div>
+    <p class="help"><a href="#apply">Steps for your tool</a> · <a href="#preview">Live preview</a></p></div></article>
+</section>
+<div class="tissue wide"><p class="lbl">Colors · 30 measured</p><div class="chips"><div class="chip"><i style="background:#fcd535"></i>primary<em>#fcd535</em></div><div class="chip"><i style="background:#f0b90b"></i>brand-yellow<em>#f0b90b</em></div><div class="chip"><i style="background:#202630"></i>on-primary<em>#202630</em></div><div class="chip"><i style="background:#181a20"></i>canvas<em>#181a20</em></div><div class="chip"><i style="background:#0b0e11"></i>canvas-deep<em>#0b0e11</em></div><div class="chip"><i style="background:#29313d"></i>card<em>#29313d</em></div><div class="chip"><i style="background:#202630"></i>card-alt<em>#202630</em></div><div class="chip"><i style="background:#333b47"></i>secondary-button<em>#333b47</em></div><div class="chip"><i style="background:#333b47"></i>line<em>#333b47</em></div><div class="chip"><i style="background:#2b3139"></i>divider<em>#2b3139</em></div><div class="chip"><i style="background:#434c5a"></i>input-line<em>#434c5a</em></div><div class="chip"><i style="background:#eaecef"></i>text<em>#eaecef</em></div><div class="chip"><i style="background:#929aa5"></i>text-secondary<em>#929aa5</em></div><div class="chip"><i style="background:#707a8a"></i>text-tertiary<em>#707a8a</em></div><div class="chip"><i style="background:#4f5867"></i>text-disabled<em>#4f5867</em></div><div class="chip"><i style="background:#2ebd85"></i>buy<em>#2ebd85</em></div><div class="chip"><i style="background:#f6465d"></i>sell<em>#f6465d</em></div><div class="chip"><i style="background:#ff693d"></i>emphasize<em>#ff693d</em></div><div class="chip"><i style="background:#ffffff"></i>canvas-light<em>#ffffff</em></div><div class="chip"><i style="background:#fafafa"></i>surface-light<em>#fafafa</em></div><div class="chip"><i style="background:#ededed"></i>line-light<em>#ededed</em></div><div class="chip"><i style="background:#eaecef"></i>divider-light<em>#eaecef</em></div><div class="chip"><i style="background:#f5f5f5"></i>input-light<em>#f5f5f5</em></div><div class="chip"><i style="background:#dddddd"></i>input-line-light<em>#dddddd</em></div><div class="chip"><i style="background:#000000"></i>text-light<em>#000000</em></div><div class="chip"><i style="background:#757575"></i>text-secondary-light<em>#757575</em></div><div class="chip"><i style="background:#9c9c9c"></i>text-tertiary-light<em>#9c9c9c</em></div><div class="chip"><i style="background:#d89f00"></i>link-light<em>#d89f00</em></div><div class="chip"><i style="background:#e6e6e6"></i>secondary-button-light<em>#e6e6e6</em></div><div class="chip"><i style="background:#bfbfbf"></i>text-disabled-light<em>#bfbfbf</em></div></div></div>
+<p class="note">What was not measured is listed under Known Gaps in the file.</p>
+<h2 id="apply">Apply it to your project</h2>
+<div class="sheet"><div class="tabs" role="tablist" aria-label="Choose your tool"><button role="tab" id="t0" aria-controls="p0" aria-selected="true" data-p="p0">Claude Code</button><button role="tab" id="t1" aria-controls="p1" aria-selected="false" data-p="p1">Cursor</button><button role="tab" id="t2" aria-controls="p2" aria-selected="false" data-p="p2">GitHub Copilot</button><button role="tab" id="t3" aria-controls="p3" aria-selected="false" data-p="p3">Windows</button><button role="tab" id="t4" aria-controls="p4" aria-selected="false" data-p="p4">Any AI chat</button></div><div class="pane" role="tabpanel" id="p0" aria-labelledby="t0"><ol><li>Add the file (run in your project folder)<div class="cmdrow"><pre class="cmd">curl -fsSL https://raw.githubusercontent.com/waiyankyaw-leo/style-book/main/designs/binance/DESIGN.md -o DESIGN.md</pre><button class="btn ink copy" type="button">Copy</button></div></li><li>Then ask Claude Code<div class="cmdrow"><pre class="cmd prose">Apply the Binance design from DESIGN.md in the project root to this project. Use the tokens by name (for example {colors.primary}), match the components, and follow the Do&#x27;s and Don&#x27;ts.</pre><button class="btn ink copy" type="button">Copy</button></div></li></ol></div><div class="pane" role="tabpanel" id="p1" aria-labelledby="t1" hidden><ol><li>Save it as a project rule<div class="cmdrow"><pre class="cmd">mkdir -p .cursor/rules &amp;&amp; curl -fsSL https://raw.githubusercontent.com/waiyankyaw-leo/style-book/main/designs/binance/DESIGN.md -o .cursor/rules/design.mdc</pre><button class="btn ink copy" type="button">Copy</button></div></li><li>Then ask in Chat or Agent<div class="cmdrow"><pre class="cmd prose">Apply the Binance design from .cursor/rules/design.mdc to this project. Use the tokens by name (for example {colors.primary}), match the components, and follow the Do&#x27;s and Don&#x27;ts.</pre><button class="btn ink copy" type="button">Copy</button></div></li></ol></div><div class="pane" role="tabpanel" id="p2" aria-labelledby="t2" hidden><ol><li>Add the file<div class="cmdrow"><pre class="cmd">curl -fsSL https://raw.githubusercontent.com/waiyankyaw-leo/style-book/main/designs/binance/DESIGN.md -o DESIGN.md</pre><button class="btn ink copy" type="button">Copy</button></div></li><li>Add this line to .github/copilot-instructions.md<div class="cmdrow"><pre class="cmd prose">Follow the design system in DESIGN.md for all UI work.</pre><button class="btn ink copy" type="button">Copy</button></div></li><li>Then ask<div class="cmdrow"><pre class="cmd prose">Apply the Binance design from DESIGN.md in the project root to this project. Use the tokens by name (for example {colors.primary}), match the components, and follow the Do&#x27;s and Don&#x27;ts.</pre><button class="btn ink copy" type="button">Copy</button></div></li></ol></div><div class="pane" role="tabpanel" id="p3" aria-labelledby="t3" hidden><ol><li>PowerShell: add the file<div class="cmdrow"><pre class="cmd">Invoke-WebRequest https://raw.githubusercontent.com/waiyankyaw-leo/style-book/main/designs/binance/DESIGN.md -OutFile DESIGN.md</pre><button class="btn ink copy" type="button">Copy</button></div></li><li>Then ask your AI tool<div class="cmdrow"><pre class="cmd prose">Apply the Binance design from DESIGN.md in the project root to this project. Use the tokens by name (for example {colors.primary}), match the components, and follow the Do&#x27;s and Don&#x27;ts.</pre><button class="btn ink copy" type="button">Copy</button></div></li></ol></div><div class="pane" role="tabpanel" id="p4" aria-labelledby="t4" hidden><ol><li>Copy the file with Copy file below, paste it into the chat, then ask<div class="cmdrow"><pre class="cmd prose">Apply the Binance design from DESIGN.md I pasted to this project. Use the tokens by name (for example {colors.primary}), match the components, and follow the Do&#x27;s and Don&#x27;ts.</pre><button class="btn ink copy" type="button">Copy</button></div></li></ol></div></div>
+<h2 id="preview">Preview &amp; file</h2>
+<div class="viewer"><div class="vbar">
+  <div class="seg" role="group" aria-label="View"><button data-v="live" aria-pressed="true">Live preview</button><button data-v="doc" aria-pressed="false">DESIGN.md</button></div>
+  <div class="seg"><button id="theme" class="ico" type="button" aria-label="Show the light theme" title="Show the light theme" data-sun="&lt;svg width=&quot;18&quot; height=&quot;18&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;circle cx=&quot;12&quot; cy=&quot;12&quot; r=&quot;4&quot;/&gt;&lt;path d=&quot;M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4&quot;/&gt;&lt;/svg&gt;" data-moon="&lt;svg width=&quot;18&quot; height=&quot;18&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z&quot;/&gt;&lt;/svg&gt;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><button id="cpmd" type="button">Copy file</button><a href="DESIGN.md" download>Download</a></div></div>
+  <iframe id="frame" title="Binance design preview" src="preview.html" scrolling="no"></iframe><div class="doc" id="doc" hidden><h1>Binance</h1>
+<h2>Overview</h2>
+<blockquote>
+<p>Third-party analysis. Not affiliated with or endorsed by Binance. Values were measured from the public website; the name, logo and marks belong to their owners.</p>
+</blockquote>
+<p>Binance opens dark by default: the page is <code>{colors.canvas}</code> (#181A20), the market and news cards sit one step lighter at <code>{colors.card}</code> (#29313D), and text is off-white <code>{colors.text}</code> (#EAECEF) with two quieter greys for secondary and tertiary text. Yellow is the only brand color, and it is split in two: <code>{colors.primary}</code> (#FCD535) fills every button that asks you to act (Sign Up, Log In/Sign Up, Accept Cookies), while <code>{colors.brand-yellow}</code> (#F0B90B) colors the big user-count number and links.</p>
+<p>Every word is set in <strong>BinanceNova</strong>, with Arial as the declared fallback. <strong>BinancePlex</strong> appears only on a few numbers on the buy page. Market data reads through color: green <code>{colors.buy}</code> for prices going up and red <code>{colors.sell}</code> for prices going down, as plain text, never as a fill.</p>
+<p>The header has a theme toggle. The light theme swaps the canvas to white, text to black and borders to light greys, and keeps the same yellow buttons. Both themes are described here; dark is what a first-time visitor sees.</p>
+<p><strong>Key characteristics:</strong>
+- One yellow pair: #FCD535 for button fills, #F0B90B for numbers and links. Labels on yellow are dark (#202630), never white.
+- Depth comes from surface steps, not shadows: #181A20 page → #29313D cards.
+- BinanceNova at modest weights: 400 for body, 500 for buttons and nav, 600 for headings, 700 only for the hero number.
+- Small corners on controls (4px in the header, 8px on large buttons), soft corners on cards (16–20px), and pills for filter chips.
+- Green and red carry price direction as text color.</p>
+<h2>Colors</h2>
+<p>Source: <code>--color-*</code> custom properties on <code>body</code> and <code>:root</code>, plus computed styles on the three scanned pages.</p>
+<h3>Brand &amp; Action</h3>
+<ul>
+<li><strong>Button Yellow</strong> (<code>{colors.primary}</code> — #fcd535): the fill of every yellow button and the "New" badge.</li>
+<li><strong>Brand Yellow</strong> (<code>{colors.brand-yellow}</code> — #f0b90b): the hero user-count number and text links.</li>
+<li><strong>On Yellow</strong> (<code>{colors.on-primary}</code> — #202630): labels on yellow buttons and badges.</li>
+<li><strong>Secondary Button</strong> (<code>{colors.secondary-button}</code> — #333b47): the Log In button in the header.</li>
+</ul>
+<h3>Surface</h3>
+<ul>
+<li><strong>Canvas</strong> (<code>{colors.canvas}</code> — #181a20): the page, header, footer and the buy card. The most common background on every page.</li>
+<li><strong>Card</strong> (<code>{colors.card}</code> — #29313d): the markets and news cards on the homepage.</li>
+<li><strong>Card Alt</strong> (<code>{colors.card-alt}</code> — #202630): dialog surfaces such as the cookie card on the buy page.</li>
+<li><strong>Deep Canvas</strong> (<code>{colors.canvas-deep}</code> — #0b0e11): declared for trading backgrounds; not seen in use.</li>
+</ul>
+<h3>Lines</h3>
+<ul>
+<li><strong>Line</strong> (<code>{colors.line}</code> — #333b47): 1px borders of the amount fields on the buy card.</li>
+<li><strong>Divider</strong> (<code>{colors.divider}</code> — #2b3139): the most common 1px border on the homepage.</li>
+<li><strong>Input Line</strong> (<code>{colors.input-line}</code> — #434c5a): the border of the homepage sign-up field.</li>
+</ul>
+<h3>Text</h3>
+<ul>
+<li><strong>Text</strong> (<code>{colors.text}</code> — #eaecef): headings, body, prices. The most used text color on every page.</li>
+<li><strong>Secondary</strong> (<code>{colors.text-secondary}</code> — #929aa5): inactive tabs, coin names, footer links.</li>
+<li><strong>Tertiary</strong> (<code>{colors.text-tertiary}</code> — #707a8a): "View All" links and inactive sub-navigation.</li>
+<li><strong>Disabled</strong> (<code>{colors.text-disabled}</code> — #4f5867): the inactive Sell tab on the buy card.</li>
+</ul>
+<h3>Market &amp; Status</h3>
+<ul>
+<li><strong>Buy / Up</strong> (<code>{colors.buy}</code> — #2ebd85): rising prices and positive changes; also the success color.</li>
+<li><strong>Sell / Down</strong> (<code>{colors.sell}</code> — #f6465d): falling prices and negative changes; also the error color.</li>
+<li><strong>Emphasize</strong> (<code>{colors.emphasize}</code> — #ff693d): declared in the theme; not seen in use.</li>
+</ul>
+<h3>Light Theme</h3>
+<ul>
+<li><strong>Light Canvas</strong> (<code>{colors.canvas-light}</code> — #ffffff): the page in the light theme.</li>
+<li><strong>Light Surface</strong> (<code>{colors.surface-light}</code> — #fafafa): cards and secondary backgrounds in the light theme.</li>
+<li><strong>Light Line</strong> (<code>{colors.line-light}</code> — #ededed): field borders on the buy card and lines on the markets page in the light theme.</li>
+<li><strong>Light Divider</strong> (<code>{colors.divider-light}</code> — #eaecef): the most common 1px border on the homepage in the light theme.</li>
+<li><strong>Light Input</strong> (<code>{colors.input-light}</code> — #f5f5f5): field fills in the light theme.</li>
+<li><strong>Light Input Line</strong> (<code>{colors.input-line-light}</code> — #dddddd): field borders in the light theme.</li>
+<li><strong>Light Text</strong> (<code>{colors.text-light}</code> — #000000): text, and the label on yellow buttons, in the light theme.</li>
+<li><strong>Light Secondary</strong> (<code>{colors.text-secondary-light}</code> — #757575): secondary text in the light theme.</li>
+<li><strong>Light Tertiary</strong> (<code>{colors.text-tertiary-light}</code> — #9c9c9c): tertiary text in the light theme.</li>
+<li><strong>Light Link</strong> (<code>{colors.link-light}</code> — #d89f00): links in the light theme, a darker yellow for contrast on white.</li>
+<li><strong>Light Secondary Button</strong> (<code>{colors.secondary-button-light}</code> — #e6e6e6): the Log In button in the light theme.</li>
+<li><strong>Light Disabled</strong> (<code>{colors.text-disabled-light}</code> — #bfbfbf): disabled text, such as the inactive Sell tab, in the light theme.</li>
+</ul>
+<h2>Typography</h2>
+<h3>Font Family</h3>
+<p><strong>BinanceNova</strong> sets the whole interface; the declared stack is <code>BinanceNova, Arial, sans-serif</code>. <strong>BinancePlex</strong> (<code>BinancePlex, Arial, sans-serif</code>) was found only on a few 14px numbers on the buy page.</p>
+<h3>Hierarchy</h3>
+<table>
+<thead>
+<tr>
+<th>Token</th>
+<th>Size</th>
+<th>Weight</th>
+<th>Line height</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>{typography.hero-number}</code></td>
+<td>72px</td>
+<td>700</td>
+<td>76px</td>
+<td>Homepage "339,126,705 USERS TRUST US" (32px at 390px)</td>
+</tr>
+<tr>
+<td><code>{typography.page-title}</code></td>
+<td>48px</td>
+<td>600</td>
+<td>56px</td>
+<td>Page h1, e.g. "Buy BTC with USD"</td>
+</tr>
+<tr>
+<td><code>{typography.section-title}</code></td>
+<td>40px</td>
+<td>600</td>
+<td>48px</td>
+<td>Section h2 (28px at 768px, 24px at 390px)</td>
+</tr>
+<tr>
+<td><code>{typography.hero-sub}</code></td>
+<td>24px</td>
+<td>600</td>
+<td>34px</td>
+<td>"The World's Leading Cryptocurrency Exchange"</td>
+</tr>
+<tr>
+<td><code>{typography.amount}</code></td>
+<td>24px</td>
+<td>500</td>
+<td>32px</td>
+<td>Amount fields on the buy card</td>
+</tr>
+<tr>
+<td><code>{typography.faq-question}</code></td>
+<td>20px</td>
+<td>500</td>
+<td>28px</td>
+<td>FAQ questions (600 on the buy page)</td>
+</tr>
+<tr>
+<td><code>{typography.button-lg}</code></td>
+<td>20px</td>
+<td>500</td>
+<td>28px</td>
+<td>The full-width Log In/Sign Up button</td>
+</tr>
+<tr>
+<td><code>{typography.footer-heading}</code></td>
+<td>18px</td>
+<td>500</td>
+<td>24px</td>
+<td>Footer column headings</td>
+</tr>
+<tr>
+<td><code>{typography.tab}</code></td>
+<td>16px</td>
+<td>600</td>
+<td>24px</td>
+<td>Card tabs (Popular, New Listing)</td>
+</tr>
+<tr>
+<td><code>{typography.button}</code></td>
+<td>16px</td>
+<td>500</td>
+<td>24px</td>
+<td>Large yellow buttons</td>
+</tr>
+<tr>
+<td><code>{typography.coin-symbol}</code></td>
+<td>16px</td>
+<td>500</td>
+<td>24px</td>
+<td>Coin symbols in market rows</td>
+</tr>
+<tr>
+<td><code>{typography.body-lg}</code></td>
+<td>16px</td>
+<td>400</td>
+<td>24px</td>
+<td>Field text, prices in rows</td>
+</tr>
+<tr>
+<td><code>{typography.button-sm}</code></td>
+<td>14px</td>
+<td>500</td>
+<td>22px</td>
+<td>Header buttons</td>
+</tr>
+<tr>
+<td><code>{typography.nav-link}</code></td>
+<td>14px</td>
+<td>500</td>
+<td>22px</td>
+<td>Top navigation</td>
+</tr>
+<tr>
+<td><code>{typography.number-sm}</code></td>
+<td>14px</td>
+<td>500</td>
+<td>19.6px</td>
+<td>BinancePlex numbers (buy page)</td>
+</tr>
+<tr>
+<td><code>{typography.body}</code></td>
+<td>14px</td>
+<td>400</td>
+<td>20px</td>
+<td>Default text; the most common style on every page</td>
+</tr>
+<tr>
+<td><code>{typography.caption}</code></td>
+<td>12px</td>
+<td>400</td>
+<td>16px</td>
+<td>Small labels</td>
+</tr>
+<tr>
+<td><code>{typography.badge}</code></td>
+<td>12px</td>
+<td>500</td>
+<td>16px</td>
+<td>The "New" badge</td>
+</tr>
+</tbody>
+</table>
+<h3>Principles</h3>
+<p>Size carries the hierarchy and weight stays moderate: 400 for reading, 500 for anything you press, 600 for headings and tabs, and 700 only for the hero number. No text is uppercase except the hero line, which is written in capitals.</p>
+<h2>Layout</h2>
+<h3>Spacing System</h3>
+<p>Values seen repeatedly: 4px (badge padding), 8px (tab padding), 10px (header button padding), 12px (field padding, card top padding), 16px (amount field padding, market row inset), 20px and 24px (card padding), 32px (large button padding), 64px (footer top padding).</p>
+<h3>Grid &amp; Container</h3>
+<p>The homepage hero splits into a text column on the left and a stack of two cards on the right (markets, then news), each about 530px wide at 1440px. Page content on the buy page sits in a 1200px column.</p>
+<h3>Whitespace Philosophy</h3>
+<p>Dense inside the cards (64px market rows, 20–24px card padding), generous between the hero blocks.</p>
+<h2>Elevation &amp; Depth</h2>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Treatment</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Flat</td>
+<td>No shadow</td>
+<td>Page, header, cards, buttons</td>
+</tr>
+<tr>
+<td>Surface step</td>
+<td><code>{colors.canvas}</code> → <code>{colors.card}</code></td>
+<td>Cards are lighter than the page instead of shadowed</td>
+</tr>
+<tr>
+<td>Floating</td>
+<td><code>rgba(0,0,0,0.4) -2px 0 14px, rgba(0,0,0,0.2) 0 0 6px, rgba(255,255,255,0.2) 0 0 2px inset</code></td>
+<td>The cookie card, dark theme</td>
+</tr>
+<tr>
+<td>Floating (light)</td>
+<td><code>rgba(17,17,26,0.05) 0 8px 32px, rgba(17,17,26,0.1) 0 4px 16px</code></td>
+<td>The cookie card, light theme</td>
+</tr>
+</tbody>
+</table>
+<h3>Decorative Depth</h3>
+<p>Laurel-wreath badges ("No.1 Customer Assets") and coin icons; no gradients on surfaces.</p>
+<h2>Shapes</h2>
+<h3>Border Radius Scale</h3>
+<table>
+<thead>
+<tr>
+<th>Token</th>
+<th>Value</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>{rounded.xs}</code></td>
+<td>2px</td>
+<td>Rare</td>
+</tr>
+<tr>
+<td><code>{rounded.sm}</code></td>
+<td>4px</td>
+<td>Header Log In and Sign Up, the "New" badge</td>
+</tr>
+<tr>
+<td><code>{rounded.md}</code></td>
+<td>8px</td>
+<td>Large yellow buttons; most common on the markets page</td>
+</tr>
+<tr>
+<td><code>{rounded.lg}</code></td>
+<td>10px</td>
+<td>Homepage sign-up field, cookie buttons</td>
+</tr>
+<tr>
+<td><code>{rounded.xl}</code></td>
+<td>12px</td>
+<td>Amount fields on the buy card</td>
+</tr>
+<tr>
+<td><code>{rounded.2xl}</code></td>
+<td>16px</td>
+<td>Buy card, cookie card</td>
+</tr>
+<tr>
+<td><code>{rounded.3xl}</code></td>
+<td>20px</td>
+<td>Homepage markets and news cards</td>
+</tr>
+<tr>
+<td><code>{rounded.pill}</code></td>
+<td>9999px</td>
+<td>Filter chips on the markets page</td>
+</tr>
+</tbody>
+</table>
+<p>Coin icons are circles, set as <code>border-radius: 50%</code> on the site.</p>
+<h2>Components</h2>
+<h3>Buttons</h3>
+<p><strong><code>button-primary</code></strong>: #FCD535 fill, #202630 label, 16px / 500, 48px tall, 32px side padding, 8px radius (the hero Sign Up).</p>
+<p><strong><code>button-primary-sm</code></strong> and <strong><code>button-secondary-sm</code></strong>: the header pair, 32px tall, 10px side padding, 4px radius, 14px / 500. Sign Up is yellow; Log In is #333B47 with #EAECEF text.</p>
+<p><strong><code>button-primary-lg</code></strong>: the full-width Log In/Sign Up on the buy card, 56px tall, 20px / 500, 8px radius.</p>
+<p><strong><code>badge-new</code></strong>: the yellow "New" tag in the navigation, 16px tall, 12px / 500, 4px radius.</p>
+<h3>Inputs &amp; Forms</h3>
+<p><strong><code>text-field</code></strong>: the homepage sign-up field, 48px tall, 1px #434C5A border, 10px radius, 12px side padding, 16px text.</p>
+<p><strong><code>amount-field</code></strong>: the Spend and Receive boxes on the buy card, 92px tall, 1px #333B47 border, 12px radius, 16px padding, a 14px label above a 24px / 500 amount.</p>
+<h3>Cards &amp; Lists</h3>
+<p><strong><code>market-card</code></strong>: #29313D, 20px radius, padding 12px 24px 20px, holding tabs (Popular, New Listing, Stocks) and coin rows.</p>
+<p><strong><code>tab</code></strong> / <strong><code>tab-active</code></strong>: 16px / 600, 40px tall; inactive #929AA5, active #EAECEF with a short yellow bar under it.</p>
+<p><strong><code>market-row</code></strong>: 64px tall on the markets page, coin icon and symbol on the left, price, then the change in <code>{colors.buy}</code> or <code>{colors.sell}</code>.</p>
+<p><strong><code>buy-card</code></strong>: the Buy / Sell card, #181A20 with 16px radius and padding 24px 28px 16px; the active tab is #EAECEF, the inactive one #4F5867.</p>
+<h3>Navigation</h3>
+<p><strong><code>header</code></strong>: 64px tall at every width, #181A20, the yellow wordmark, 14px / 500 links, then search, Log In, Sign Up and icons on the right.</p>
+<p><strong><code>footer</code></strong>: #181A20, 64px top padding, 18px / 500 column headings, 14px #929AA5 links.</p>
+<h2>Do's and Don'ts</h2>
+<h3>Do</h3>
+<ul>
+<li>Use #FCD535 with a dark #202630 label for every main action.</li>
+<li>Keep #F0B90B for numbers and links, not button fills.</li>
+<li>Separate cards from the page with the surface step (#181A20 → #29313D), not shadows.</li>
+<li>Show price direction with green #2EBD85 and red #F6465D text.</li>
+<li>Use 4px corners on small header buttons, 8px on large buttons, 16–20px on cards.</li>
+</ul>
+<h3>Don't</h3>
+<ul>
+<li>Don't put white text on yellow.</li>
+<li>Don't add a second accent color; yellow is the only one.</li>
+<li>Don't use green or red as card or button fills for general states.</li>
+<li>Don't use heavy weights for body text; 700 is only for the hero number.</li>
+</ul>
+<h2>Responsive Behavior</h2>
+<h3>Breakpoints</h3>
+<p>Measured on the homepage at each width (2026-12-10).</p>
+<table>
+<thead>
+<tr>
+<th>Width</th>
+<th>What changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>390px</td>
+<td>Desktop navigation links hidden; hero number 32px; section titles 24px; header stays 64px</td>
+</tr>
+<tr>
+<td>768px</td>
+<td>Navigation links shown; hero number 72px; section titles 28px</td>
+</tr>
+<tr>
+<td>1024px</td>
+<td>Section titles 40px</td>
+</tr>
+<tr>
+<td>1440px</td>
+<td>Same as 1024px; hero and cards side by side</td>
+</tr>
+</tbody>
+</table>
+<h2>Iteration Guide</h2>
+<ol>
+<li>Reference tokens by name (<code>{colors.primary}</code>, <code>{rounded.md}</code>) rather than hex values.</li>
+<li>Pick the theme first. Dark uses the <code>canvas</code>/<code>card</code>/<code>text</code> tokens; light uses the <code>-light</code> tokens. Yellow and green/red stay the same in both.</li>
+<li>Every value here was measured from the live site on 2026-12-10. When you add or correct one, re-measure it from the live site and note which page it came from.</li>
+</ol>
+<h2>Known Gaps</h2>
+<ul>
+<li><strong>Pages not scanned:</strong> trading (spot, futures), account, deposit and withdraw flows, Square, Earn.</li>
+<li><strong>Viewports:</strong> visual scan at 1440px; 390, 768 and 1024px were checked numerically on the homepage only.</li>
+<li><strong>States not observed:</strong> hover and pressed states of buttons, focus rings, form errors, the open navigation menus.</li>
+<li><strong>Light theme:</strong> scanned on all three pages at 1440px. Every component measured in the dark theme has the same size, radius and padding in the light theme; only colours change. Phone and tablet widths were checked in the dark theme only.</li>
+<li><strong>Tab underline:</strong> the active tab's short yellow bar was seen in screenshots but not measured.</li>
+<li><strong>BinancePlex:</strong> seen only on a few numbers on the buy page; where else it is used is unknown.</li>
+<li><strong>Market row on the homepage:</strong> rows were measured on the markets page (64px); the homepage card rows look shorter but were not measured.</li>
+<li><strong>Lint status:</strong> <code>@google/design.md</code> reports 0 errors and 13 warnings. Two are real and kept as measured: the inactive Sell tab is below WCAG AA in both themes (#4F5867 on #181A20 is 2.42:1 in dark; #BFBFBF on white in light). Seven are border and field colours that a component can't reference in this format (<code>line</code>, <code>divider</code>, <code>input-line</code>, <code>input-light</code>, <code>line-light</code>, <code>divider-light</code>, <code>input-line-light</code>). Two are light-theme text greys with no light component measured. Two are declared on the site but not seen on the scanned pages (<code>canvas-deep</code>, <code>emphasize</code>).</li>
+<li><strong>First-visit state:</strong> a cookie card covers the lower right of the page until a choice is made.</li>
+</ul></div></div>
+<h2>FAQ</h2>
+<div class="faq">
+<details><summary>How do I use it with Claude Code, Cursor or Copilot?</summary><p>Add DESIGN.md with the command for your tool above, then ask the tool to build or restyle a screen with it. Tokens are referenced by name, such as <code>{colors.primary}</code>.</p></details>
+<details><summary>Is this an official Binance file?</summary><p>No. It is an independent analysis of the public website. Brand names, logos, fonts and photography belong to their owners.</p></details>
+<details><summary>How accurate is it?</summary><p>Values come from the site's stylesheets and computed styles in a real browser. Sites change; the checks in the repository can be re-run at any time.</p></details>
+</div></main>
+<footer><span>Style Book · design systems measured from live websites</span><span>Third-party analyses. Not affiliated with the brands shown.</span></footer></div><script>const MD="---\nversion: alpha\nname: Binance-design-analysis\nanalyzedBy: Claude (extracted from the live site's CSS variables and computed styles)\n# Third-party analysis, not affiliated with Binance. A style reference only: do not reuse their logo, marks or name.\nsource: \"Live site, desktop 1440px, 2026-12-10, default (dark) theme, then all three pages again in the light theme after switching the site's header toggle. Pages scanned: homepage, /markets/overview, /crypto/buy (Buy BTC with USD). Breakpoints checked at 390, 768, 1024 and 1440px.\"\nsourceFiles: \"Theme tokens are CSS custom properties on body and :root named --color-* (for example --color-BtnBg, --color-BasicBg). The names in comments below are those variables.\"\ndescription: \"A dark trading interface: near-black canvas #181A20, cards one step lighter at #29313D, off-white text #EAECEF, and one yellow pair for action \u2014 #FCD535 button fills and #F0B90B for the big numbers and links. BinanceNova sets every word; prices and changes read in green #2EBD85 and red #F6465D. Corners are small on controls (4\u20138px) and soft on cards (16\u201320px). A light theme swaps the surfaces and text and keeps the same yellow.\"\n\ncolors:\n  primary: \"#fcd535\"          # --color-BtnBg; every yellow button fill\n  brand-yellow: \"#f0b90b\"     # --color-PrimaryYellow / --color-TextLink; hero number, links\n  on-primary: \"#202630\"       # --color-TextOnYellow; label on yellow buttons\n  canvas: \"#181a20\"           # --color-BasicBg; page, header, footer, buy card\n  canvas-deep: \"#0b0e11\"      # --color-SecondaryBg / --color-TradeBg (declared; not seen as a page surface)\n  card: \"#29313d\"             # --color-Vessel / --color-ContainerBg; markets and news cards on the homepage\n  card-alt: \"#202630\"         # --color-CardBg; dialogs and the cookie card on the buy page\n  secondary-button: \"#333b47\" # --color-SecondaryBtn; Log In button\n  line: \"#333b47\"             # --color-Line; field borders on the buy card\n  divider: \"#2b3139\"          # most common 1px border on the homepage (not a named variable)\n  input-line: \"#434c5a\"       # --color-InputLine; the homepage sign-up field border\n  text: \"#eaecef\"             # --color-PrimaryText; most used text color\n  text-secondary: \"#929aa5\"   # --color-SecondaryText; inactive tabs, coin names, footer links\n  text-tertiary: \"#707a8a\"    # --color-TertiaryText; \"View All\", inactive sub-nav\n  text-disabled: \"#4f5867\"    # --color-DisableText; the inactive Sell tab\n  buy: \"#2ebd85\"              # --color-Buy / --color-Success; price up\n  sell: \"#f6465d\"             # --color-Sell / --color-Error; price down, errors\n  emphasize: \"#ff693d\"        # --color-EmphasizeText (declared; not seen on the scanned pages)\n  canvas-light: \"#ffffff\"     # light theme --color-BasicBg\n  surface-light: \"#fafafa\"    # light theme --color-SecondaryBg / --color-Vessel\n  line-light: \"#ededed\"       # light theme --color-Line; buy card fields, markets page lines\n  divider-light: \"#eaecef\"    # light theme: most common 1px border on the homepage (not a named variable)\n  input-light: \"#f5f5f5\"      # light theme --color-Input\n  input-line-light: \"#dddddd\" # light theme --color-InputLine\n  text-light: \"#000000\"       # light theme --color-PrimaryText and --color-TextOnYellow\n  text-secondary-light: \"#757575\" # light theme --color-SecondaryText\n  text-tertiary-light: \"#9c9c9c\"  # light theme --color-TertiaryText\n  link-light: \"#d89f00\"       # light theme --color-TextLink\n  secondary-button-light: \"#e6e6e6\" # light theme --color-SecondaryBtn\n  text-disabled-light: \"#bfbfbf\"    # light theme --color-DisableText\n\ntypography:\n  hero-number:   { fontFamily: BinanceNova, fontSize: 72px, fontWeight: 700, lineHeight: 76px }   # \"339,126,705 USERS TRUST US\"; 32px at 390px\n  page-title:    { fontFamily: BinanceNova, fontSize: 48px, fontWeight: 600, lineHeight: 56px }   # h1 \"Buy BTC with USD\"\n  section-title: { fontFamily: BinanceNova, fontSize: 40px, fontWeight: 600, lineHeight: 48px }   # h2; 28px at 768px, 24px at 390px\n  hero-sub:      { fontFamily: BinanceNova, fontSize: 24px, fontWeight: 600, lineHeight: 34px }\n  amount:        { fontFamily: BinanceNova, fontSize: 24px, fontWeight: 500, lineHeight: 32px }   # amount field on the buy card\n  faq-question:  { fontFamily: BinanceNova, fontSize: 20px, fontWeight: 500, lineHeight: 28px }   # 600 on the buy page\n  button-lg:     { fontFamily: BinanceNova, fontSize: 20px, fontWeight: 500, lineHeight: 28px }\n  footer-heading: { fontFamily: BinanceNova, fontSize: 18px, fontWeight: 500, lineHeight: 24px }\n  tab:           { fontFamily: BinanceNova, fontSize: 16px, fontWeight: 600, lineHeight: 24px }\n  button:        { fontFamily: BinanceNova, fontSize: 16px, fontWeight: 500, lineHeight: 24px }\n  coin-symbol:   { fontFamily: BinanceNova, fontSize: 16px, fontWeight: 500, lineHeight: 24px }\n  body-lg:       { fontFamily: BinanceNova, fontSize: 16px, fontWeight: 400, lineHeight: 24px }\n  button-sm:     { fontFamily: BinanceNova, fontSize: 14px, fontWeight: 500, lineHeight: 22px }\n  nav-link:      { fontFamily: BinanceNova, fontSize: 14px, fontWeight: 500, lineHeight: 22px }\n  number-sm:     { fontFamily: BinancePlex, fontSize: 14px, fontWeight: 500, lineHeight: 19.6px }  # BinancePlex, seen on the buy page only\n  body:          { fontFamily: BinanceNova, fontSize: 14px, fontWeight: 400, lineHeight: 20px }   # most common style on every page\n  caption:       { fontFamily: BinanceNova, fontSize: 12px, fontWeight: 400, lineHeight: 16px }\n  badge:         { fontFamily: BinanceNova, fontSize: 12px, fontWeight: 500, lineHeight: 16px }\n\nrounded:\n  xs: 2px          # rare\n  sm: 4px          # header Log In / Sign Up, the yellow \"New\" badge\n  md: 8px          # large yellow buttons; most common radius on the markets page\n  lg: 10px         # homepage sign-up field, cookie buttons\n  xl: 12px         # amount fields on the buy card\n  2xl: 16px        # buy card, cookie card\n  3xl: 20px        # homepage markets and news cards\n  pill: 9999px     # markets page filter chips; coin icons are circles (border-radius 50%)\n\nspacing:\n  xxs: 4px         # badge side padding\n  xs: 8px          # tab top padding\n  sm: 10px         # header button side padding\n  md: 12px         # field side padding; card top padding\n  base: 16px       # amount field padding; market row inset\n  lg: 20px         # card padding\n  xl: 24px         # card side padding; footer side padding; large button side padding\n  2xl: 32px        # hero Sign Up side padding\n  section: 64px    # footer top padding\n\ncomponents:\n  button-primary:     { backgroundColor: \"{colors.primary}\", textColor: \"{colors.on-primary}\", typography: \"{typography.button}\", rounded: \"{rounded.md}\", padding: 0px 32px, height: 48px }\n  button-primary-sm:  { backgroundColor: \"{colors.primary}\", textColor: \"{colors.on-primary}\", typography: \"{typography.button-sm}\", rounded: \"{rounded.sm}\", padding: 0px 10px, height: 32px }\n  button-primary-lg:  { backgroundColor: \"{colors.primary}\", textColor: \"{colors.on-primary}\", typography: \"{typography.button-lg}\", rounded: \"{rounded.md}\", padding: 0px 24px, height: 56px }\n  button-secondary-sm: { backgroundColor: \"{colors.secondary-button}\", textColor: \"{colors.text}\", typography: \"{typography.button-sm}\", rounded: \"{rounded.sm}\", padding: 0px 10px, height: 32px }\n  badge-new:          { backgroundColor: \"{colors.primary}\", textColor: \"{colors.on-primary}\", typography: \"{typography.badge}\", rounded: \"{rounded.sm}\", padding: 0px 4px, height: 16px }\n  text-field:         { backgroundColor: \"{colors.canvas}\", textColor: \"{colors.text}\", typography: \"{typography.body-lg}\", rounded: \"{rounded.lg}\", padding: 0px 12px, height: 48px }\n  amount-field:       { backgroundColor: \"{colors.canvas}\", textColor: \"{colors.text}\", typography: \"{typography.amount}\", rounded: \"{rounded.xl}\", padding: 16px, height: 92px }\n  market-card:        { backgroundColor: \"{colors.card}\", textColor: \"{colors.text}\", typography: \"{typography.body}\", rounded: \"{rounded.3xl}\", padding: 12px 24px 20px }\n  market-row:         { backgroundColor: \"{colors.canvas}\", textColor: \"{colors.text}\", typography: \"{typography.coin-symbol}\", padding: 0px 0px 0px 16px, height: 64px }\n  tab:                { backgroundColor: \"{colors.card}\", textColor: \"{colors.text-secondary}\", typography: \"{typography.tab}\", padding: 8px 0px 0px, height: 40px }\n  tab-active:         { backgroundColor: \"{colors.card}\", textColor: \"{colors.text}\", typography: \"{typography.tab}\", padding: 8px 0px 0px, height: 40px }\n  price-up:           { textColor: \"{colors.buy}\", typography: \"{typography.body-lg}\" }\n  price-down:         { textColor: \"{colors.sell}\", typography: \"{typography.body-lg}\" }\n  buy-card:           { backgroundColor: \"{colors.canvas}\", textColor: \"{colors.text}\", rounded: \"{rounded.2xl}\", padding: 24px 28px 16px }\n  header:             { backgroundColor: \"{colors.canvas}\", textColor: \"{colors.text}\", typography: \"{typography.nav-link}\", height: 64px }\n  hero-number:        { textColor: \"{colors.brand-yellow}\", typography: \"{typography.hero-number}\" }\n  text-link:          { textColor: \"{colors.brand-yellow}\", typography: \"{typography.body}\" }\n  view-all:           { textColor: \"{colors.text-tertiary}\", typography: \"{typography.body}\" }\n  tab-disabled:       { backgroundColor: \"{colors.canvas}\", textColor: \"{colors.text-disabled}\", typography: \"{typography.faq-question}\" }\n  tab-disabled-light: { backgroundColor: \"{colors.canvas-light}\", textColor: \"{colors.text-disabled-light}\", typography: \"{typography.faq-question}\" }\n  dialog:             { backgroundColor: \"{colors.card-alt}\", textColor: \"{colors.text}\", rounded: \"{rounded.2xl}\" }\n  header-light:       { backgroundColor: \"{colors.canvas-light}\", textColor: \"{colors.text-light}\", typography: \"{typography.nav-link}\", height: 64px }\n  market-card-light:  { backgroundColor: \"{colors.surface-light}\", textColor: \"{colors.text-light}\", rounded: \"{rounded.3xl}\", padding: 12px 24px 20px }\n  button-primary-light: { backgroundColor: \"{colors.primary}\", textColor: \"{colors.text-light}\", typography: \"{typography.button}\", rounded: \"{rounded.md}\", padding: 0px 32px, height: 48px }\n  button-secondary-sm-light: { backgroundColor: \"{colors.secondary-button-light}\", textColor: \"{colors.text-light}\", typography: \"{typography.button-sm}\", rounded: \"{rounded.sm}\", padding: 0px 10px, height: 32px }\n  text-link-light:    { textColor: \"{colors.link-light}\", typography: \"{typography.body}\" }\n  footer:             { backgroundColor: \"{colors.canvas}\", textColor: \"{colors.text-secondary}\", typography: \"{typography.body}\", padding: 64px 24px }\n---\n\n# Binance\n\n## Overview\n\n> Third-party analysis. Not affiliated with or endorsed by Binance. Values were measured from the public website; the name, logo and marks belong to their owners.\n\nBinance opens dark by default: the page is `{colors.canvas}` (#181A20), the market and news cards sit one step lighter at `{colors.card}` (#29313D), and text is off-white `{colors.text}` (#EAECEF) with two quieter greys for secondary and tertiary text. Yellow is the only brand color, and it is split in two: `{colors.primary}` (#FCD535) fills every button that asks you to act (Sign Up, Log In/Sign Up, Accept Cookies), while `{colors.brand-yellow}` (#F0B90B) colors the big user-count number and links.\n\nEvery word is set in **BinanceNova**, with Arial as the declared fallback. **BinancePlex** appears only on a few numbers on the buy page. Market data reads through color: green `{colors.buy}` for prices going up and red `{colors.sell}` for prices going down, as plain text, never as a fill.\n\nThe header has a theme toggle. The light theme swaps the canvas to white, text to black and borders to light greys, and keeps the same yellow buttons. Both themes are described here; dark is what a first-time visitor sees.\n\n**Key characteristics:**\n- One yellow pair: #FCD535 for button fills, #F0B90B for numbers and links. Labels on yellow are dark (#202630), never white.\n- Depth comes from surface steps, not shadows: #181A20 page \u2192 #29313D cards.\n- BinanceNova at modest weights: 400 for body, 500 for buttons and nav, 600 for headings, 700 only for the hero number.\n- Small corners on controls (4px in the header, 8px on large buttons), soft corners on cards (16\u201320px), and pills for filter chips.\n- Green and red carry price direction as text color.\n\n## Colors\n\nSource: `--color-*` custom properties on `body` and `:root`, plus computed styles on the three scanned pages.\n\n### Brand & Action\n- **Button Yellow** (`{colors.primary}` \u2014 #fcd535): the fill of every yellow button and the \"New\" badge.\n- **Brand Yellow** (`{colors.brand-yellow}` \u2014 #f0b90b): the hero user-count number and text links.\n- **On Yellow** (`{colors.on-primary}` \u2014 #202630): labels on yellow buttons and badges.\n- **Secondary Button** (`{colors.secondary-button}` \u2014 #333b47): the Log In button in the header.\n\n### Surface\n- **Canvas** (`{colors.canvas}` \u2014 #181a20): the page, header, footer and the buy card. The most common background on every page.\n- **Card** (`{colors.card}` \u2014 #29313d): the markets and news cards on the homepage.\n- **Card Alt** (`{colors.card-alt}` \u2014 #202630): dialog surfaces such as the cookie card on the buy page.\n- **Deep Canvas** (`{colors.canvas-deep}` \u2014 #0b0e11): declared for trading backgrounds; not seen in use.\n\n### Lines\n- **Line** (`{colors.line}` \u2014 #333b47): 1px borders of the amount fields on the buy card.\n- **Divider** (`{colors.divider}` \u2014 #2b3139): the most common 1px border on the homepage.\n- **Input Line** (`{colors.input-line}` \u2014 #434c5a): the border of the homepage sign-up field.\n\n### Text\n- **Text** (`{colors.text}` \u2014 #eaecef): headings, body, prices. The most used text color on every page.\n- **Secondary** (`{colors.text-secondary}` \u2014 #929aa5): inactive tabs, coin names, footer links.\n- **Tertiary** (`{colors.text-tertiary}` \u2014 #707a8a): \"View All\" links and inactive sub-navigation.\n- **Disabled** (`{colors.text-disabled}` \u2014 #4f5867): the inactive Sell tab on the buy card.\n\n### Market & Status\n- **Buy / Up** (`{colors.buy}` \u2014 #2ebd85): rising prices and positive changes; also the success color.\n- **Sell / Down** (`{colors.sell}` \u2014 #f6465d): falling prices and negative changes; also the error color.\n- **Emphasize** (`{colors.emphasize}` \u2014 #ff693d): declared in the theme; not seen in use.\n\n### Light Theme\n- **Light Canvas** (`{colors.canvas-light}` \u2014 #ffffff): the page in the light theme.\n- **Light Surface** (`{colors.surface-light}` \u2014 #fafafa): cards and secondary backgrounds in the light theme.\n- **Light Line** (`{colors.line-light}` \u2014 #ededed): field borders on the buy card and lines on the markets page in the light theme.\n- **Light Divider** (`{colors.divider-light}` \u2014 #eaecef): the most common 1px border on the homepage in the light theme.\n- **Light Input** (`{colors.input-light}` \u2014 #f5f5f5): field fills in the light theme.\n- **Light Input Line** (`{colors.input-line-light}` \u2014 #dddddd): field borders in the light theme.\n- **Light Text** (`{colors.text-light}` \u2014 #000000): text, and the label on yellow buttons, in the light theme.\n- **Light Secondary** (`{colors.text-secondary-light}` \u2014 #757575): secondary text in the light theme.\n- **Light Tertiary** (`{colors.text-tertiary-light}` \u2014 #9c9c9c): tertiary text in the light theme.\n- **Light Link** (`{colors.link-light}` \u2014 #d89f00): links in the light theme, a darker yellow for contrast on white.\n- **Light Secondary Button** (`{colors.secondary-button-light}` \u2014 #e6e6e6): the Log In button in the light theme.\n- **Light Disabled** (`{colors.text-disabled-light}` \u2014 #bfbfbf): disabled text, such as the inactive Sell tab, in the light theme.\n\n## Typography\n\n### Font Family\n**BinanceNova** sets the whole interface; the declared stack is `BinanceNova, Arial, sans-serif`. **BinancePlex** (`BinancePlex, Arial, sans-serif`) was found only on a few 14px numbers on the buy page.\n\n### Hierarchy\n\n| Token | Size | Weight | Line height | Use |\n|---|---|---|---|---|\n| `{typography.hero-number}` | 72px | 700 | 76px | Homepage \"339,126,705 USERS TRUST US\" (32px at 390px) |\n| `{typography.page-title}` | 48px | 600 | 56px | Page h1, e.g. \"Buy BTC with USD\" |\n| `{typography.section-title}` | 40px | 600 | 48px | Section h2 (28px at 768px, 24px at 390px) |\n| `{typography.hero-sub}` | 24px | 600 | 34px | \"The World's Leading Cryptocurrency Exchange\" |\n| `{typography.amount}` | 24px | 500 | 32px | Amount fields on the buy card |\n| `{typography.faq-question}` | 20px | 500 | 28px | FAQ questions (600 on the buy page) |\n| `{typography.button-lg}` | 20px | 500 | 28px | The full-width Log In/Sign Up button |\n| `{typography.footer-heading}` | 18px | 500 | 24px | Footer column headings |\n| `{typography.tab}` | 16px | 600 | 24px | Card tabs (Popular, New Listing) |\n| `{typography.button}` | 16px | 500 | 24px | Large yellow buttons |\n| `{typography.coin-symbol}` | 16px | 500 | 24px | Coin symbols in market rows |\n| `{typography.body-lg}` | 16px | 400 | 24px | Field text, prices in rows |\n| `{typography.button-sm}` | 14px | 500 | 22px | Header buttons |\n| `{typography.nav-link}` | 14px | 500 | 22px | Top navigation |\n| `{typography.number-sm}` | 14px | 500 | 19.6px | BinancePlex numbers (buy page) |\n| `{typography.body}` | 14px | 400 | 20px | Default text; the most common style on every page |\n| `{typography.caption}` | 12px | 400 | 16px | Small labels |\n| `{typography.badge}` | 12px | 500 | 16px | The \"New\" badge |\n\n### Principles\nSize carries the hierarchy and weight stays moderate: 400 for reading, 500 for anything you press, 600 for headings and tabs, and 700 only for the hero number. No text is uppercase except the hero line, which is written in capitals.\n\n## Layout\n\n### Spacing System\nValues seen repeatedly: 4px (badge padding), 8px (tab padding), 10px (header button padding), 12px (field padding, card top padding), 16px (amount field padding, market row inset), 20px and 24px (card padding), 32px (large button padding), 64px (footer top padding).\n\n### Grid & Container\nThe homepage hero splits into a text column on the left and a stack of two cards on the right (markets, then news), each about 530px wide at 1440px. Page content on the buy page sits in a 1200px column.\n\n### Whitespace Philosophy\nDense inside the cards (64px market rows, 20\u201324px card padding), generous between the hero blocks.\n\n## Elevation & Depth\n\n| Level | Treatment | Use |\n|---|---|---|\n| Flat | No shadow | Page, header, cards, buttons |\n| Surface step | `{colors.canvas}` \u2192 `{colors.card}` | Cards are lighter than the page instead of shadowed |\n| Floating | `rgba(0,0,0,0.4) -2px 0 14px, rgba(0,0,0,0.2) 0 0 6px, rgba(255,255,255,0.2) 0 0 2px inset` | The cookie card, dark theme |\n| Floating (light) | `rgba(17,17,26,0.05) 0 8px 32px, rgba(17,17,26,0.1) 0 4px 16px` | The cookie card, light theme |\n\n### Decorative Depth\nLaurel-wreath badges (\"No.1 Customer Assets\") and coin icons; no gradients on surfaces.\n\n## Shapes\n\n### Border Radius Scale\n\n| Token | Value | Use |\n|---|---|---|\n| `{rounded.xs}` | 2px | Rare |\n| `{rounded.sm}` | 4px | Header Log In and Sign Up, the \"New\" badge |\n| `{rounded.md}` | 8px | Large yellow buttons; most common on the markets page |\n| `{rounded.lg}` | 10px | Homepage sign-up field, cookie buttons |\n| `{rounded.xl}` | 12px | Amount fields on the buy card |\n| `{rounded.2xl}` | 16px | Buy card, cookie card |\n| `{rounded.3xl}` | 20px | Homepage markets and news cards |\n| `{rounded.pill}` | 9999px | Filter chips on the markets page |\n\nCoin icons are circles, set as `border-radius: 50%` on the site.\n\n## Components\n\n### Buttons\n\n**`button-primary`**: #FCD535 fill, #202630 label, 16px / 500, 48px tall, 32px side padding, 8px radius (the hero Sign Up).\n\n**`button-primary-sm`** and **`button-secondary-sm`**: the header pair, 32px tall, 10px side padding, 4px radius, 14px / 500. Sign Up is yellow; Log In is #333B47 with #EAECEF text.\n\n**`button-primary-lg`**: the full-width Log In/Sign Up on the buy card, 56px tall, 20px / 500, 8px radius.\n\n**`badge-new`**: the yellow \"New\" tag in the navigation, 16px tall, 12px / 500, 4px radius.\n\n### Inputs & Forms\n\n**`text-field`**: the homepage sign-up field, 48px tall, 1px #434C5A border, 10px radius, 12px side padding, 16px text.\n\n**`amount-field`**: the Spend and Receive boxes on the buy card, 92px tall, 1px #333B47 border, 12px radius, 16px padding, a 14px label above a 24px / 500 amount.\n\n### Cards & Lists\n\n**`market-card`**: #29313D, 20px radius, padding 12px 24px 20px, holding tabs (Popular, New Listing, Stocks) and coin rows.\n\n**`tab`** / **`tab-active`**: 16px / 600, 40px tall; inactive #929AA5, active #EAECEF with a short yellow bar under it.\n\n**`market-row`**: 64px tall on the markets page, coin icon and symbol on the left, price, then the change in `{colors.buy}` or `{colors.sell}`.\n\n**`buy-card`**: the Buy / Sell card, #181A20 with 16px radius and padding 24px 28px 16px; the active tab is #EAECEF, the inactive one #4F5867.\n\n### Navigation\n\n**`header`**: 64px tall at every width, #181A20, the yellow wordmark, 14px / 500 links, then search, Log In, Sign Up and icons on the right.\n\n**`footer`**: #181A20, 64px top padding, 18px / 500 column headings, 14px #929AA5 links.\n\n## Do's and Don'ts\n\n### Do\n- Use #FCD535 with a dark #202630 label for every main action.\n- Keep #F0B90B for numbers and links, not button fills.\n- Separate cards from the page with the surface step (#181A20 \u2192 #29313D), not shadows.\n- Show price direction with green #2EBD85 and red #F6465D text.\n- Use 4px corners on small header buttons, 8px on large buttons, 16\u201320px on cards.\n\n### Don't\n- Don't put white text on yellow.\n- Don't add a second accent color; yellow is the only one.\n- Don't use green or red as card or button fills for general states.\n- Don't use heavy weights for body text; 700 is only for the hero number.\n\n## Responsive Behavior\n\n### Breakpoints\nMeasured on the homepage at each width (2026-12-10).\n\n| Width | What changes |\n|---|---|\n| 390px | Desktop navigation links hidden; hero number 32px; section titles 24px; header stays 64px |\n| 768px | Navigation links shown; hero number 72px; section titles 28px |\n| 1024px | Section titles 40px |\n| 1440px | Same as 1024px; hero and cards side by side |\n\n## Iteration Guide\n\n1. Reference tokens by name (`{colors.primary}`, `{rounded.md}`) rather than hex values.\n2. Pick the theme first. Dark uses the `canvas`/`card`/`text` tokens; light uses the `-light` tokens. Yellow and green/red stay the same in both.\n3. Every value here was measured from the live site on 2026-12-10. When you add or correct one, re-measure it from the live site and note which page it came from.\n\n## Known Gaps\n\n- **Pages not scanned:** trading (spot, futures), account, deposit and withdraw flows, Square, Earn.\n- **Viewports:** visual scan at 1440px; 390, 768 and 1024px were checked numerically on the homepage only.\n- **States not observed:** hover and pressed states of buttons, focus rings, form errors, the open navigation menus.\n- **Light theme:** scanned on all three pages at 1440px. Every component measured in the dark theme has the same size, radius and padding in the light theme; only colours change. Phone and tablet widths were checked in the dark theme only.\n- **Tab underline:** the active tab's short yellow bar was seen in screenshots but not measured.\n- **BinancePlex:** seen only on a few numbers on the buy page; where else it is used is unknown.\n- **Market row on the homepage:** rows were measured on the markets page (64px); the homepage card rows look shorter but were not measured.\n- **Lint status:** `@google/design.md` reports 0 errors and 13 warnings. Two are real and kept as measured: the inactive Sell tab is below WCAG AA in both themes (#4F5867 on #181A20 is 2.42:1 in dark; #BFBFBF on white in light). Seven are border and field colours that a component can't reference in this format (`line`, `divider`, `input-line`, `input-light`, `line-light`, `divider-light`, `input-line-light`). Two are light-theme text greys with no light component measured. Two are declared on the site but not seen on the scanned pages (`canvas-deep`, `emphasize`).\n- **First-visit state:** a cookie card covers the lower right of the page until a choice is made.\n";
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+$$('[data-p]').forEach(b=>b.onclick=()=>{$$('[data-p]').forEach(x=>x.setAttribute('aria-selected',x===b));$$('.pane').forEach(p=>p.hidden=p.id!==b.dataset.p)});
+const flash=(b,t)=>{const o=b.textContent;b.textContent=t;setTimeout(()=>b.textContent=o,1600)};
+const copy=(txt,b)=>navigator.clipboard.writeText(txt).then(()=>flash(b,'Copied'),()=>flash(b,'Press Ctrl+C'));
+$$('.copy').forEach(b=>b.onclick=()=>copy(b.previousElementSibling.innerText,b));
+$('#cpmd').onclick=e=>copy(MD,e.target);
+const fr=$('#frame'),fit=()=>{try{const d=fr.contentDocument;if(d&&d.body){fr.style.height=d.documentElement.scrollHeight+'px'}}catch(e){}};
+fr.addEventListener('load',()=>{fit();try{new ResizeObserver(fit).observe(fr.contentDocument.body)}catch(e){}});addEventListener('resize',fit);
+const th=$('#theme');if(th)th.onclick=()=>{const lt=!fr.src.includes('preview-light');fr.src=lt?'preview-light.html':'preview.html';th.innerHTML=lt?th.dataset.moon:th.dataset.sun;const t=lt?'Show the dark theme':'Show the light theme';th.setAttribute('aria-label',t);th.title=t;$$('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v==='live'));fr.hidden=false;$('#doc').hidden=true};
+$$('[data-v]').forEach(b=>b.onclick=()=>{$$('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x===b));const l=b.dataset.v==='live';$('#frame').hidden=!l;$('#doc').hidden=l});
+</script></body></html>
