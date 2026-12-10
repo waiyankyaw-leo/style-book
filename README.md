@@ -40,23 +40,15 @@ A plain-text design system that AI agents read to build consistent UI. It is jus
 
 ### Finance & Crypto
 
-<img src=".github/readme/binance.png" alt="Binance preview" width="100%" />
-
 - [**Binance**](design-md/binance/DESIGN.md) - Dark trading screen. Near-black page, cards one shade lighter, one yellow for every action, green and red for price direction. Light theme included.
 
 ### Retail & E-commerce
 
-<img src=".github/readme/nike.png" alt="Nike preview" width="100%" />
-
 - [**Nike**](design-md/nike/DESIGN.md) - White store where the product photo is the colour. Near-black ink, two greys, full-pill buttons, one medium weight, two oranges for badges and offers.
-
-<img src=".github/readme/charleskeith.png" alt="Charles & Keith preview" width="100%" />
 
 - [**Charles & Keith**](design-md/charleskeith/DESIGN.md) - Quiet fashion storefront. Near-black type on white, square photos on flat grey tiles, one red kept for sale prices.
 
 ### Media & Consumer Tech
-
-<img src=".github/readme/tiktok.png" alt="TikTok preview" width="100%" />
 
 - [**TikTok**](design-md/tiktok/DESIGN.md) - White page that hands the screen to the videos. See-through greys, soft grey pills behind quiet controls, one pink-red for Log in and Follow. Dark theme included.
 
