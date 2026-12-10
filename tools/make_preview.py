@@ -331,6 +331,7 @@ code{{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:var
 .topnav .links a{{color:var(--fg);text-decoration:none;font-size:14px;white-space:nowrap;padding:6px 0;border-bottom:2px solid transparent}}
 .topnav .links a:hover,.topnav .links a.on{{border-bottom-color:currentColor}}
 {TABCSS}
+{B.hover_css(C, theme_now) if hasattr(B, 'hover_css') else ''}
 .topnav .cta{{text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center}}
 h2{{scroll-margin-top:84px}}
 h2 .n{{color:var(--muted);font-weight:400;letter-spacing:.06em}}

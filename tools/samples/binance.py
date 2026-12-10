@@ -49,15 +49,15 @@ def parts(comp, tstyle, C, R, S, esc):
                 f"<div style='display:flex;gap:20px'><span style=\"{tstyle('faq-question')};font-weight:600;color:{C['text']}\">Buy</span>"
                 f"<span style=\"{tstyle('faq-question')};font-weight:600;color:{C['text-disabled']}\">Sell</span></div>"
                 f"{field('Spend', '15 - 20000', 'USD')}{field('Receive', '0.00', 'BTC')}"
-                f"<button class='b' style=\"{comp('button-primary-lg')};border:0;width:100%\">Log In/Sign Up</button></div>")
+                f"<button class='b bp' style=\"{comp('button-primary-lg')};border:0;width:100%\">Log In/Sign Up</button></div>")
 
     comps = f"""
     <h3>Buttons</h3>
     <div class='crow' style='align-items:center'>
-      <button class='b' style="{comp('button-primary')};border:0">Sign Up</button>
-      <button class='b' style="{comp('button-primary-sm')};border:0">Sign Up</button>
+      <button class='b bp' style="{comp('button-primary')};border:0">Sign Up</button>
+      <button class='b bp' style="{comp('button-primary-sm')};border:0">Sign Up</button>
       <button class='b' style="{comp('button-secondary-sm')};border:0">Log In</button>
-      <button class='b' style="{comp('button-primary-lg')};border:0;width:280px">Log In/Sign Up</button>
+      <button class='b bp' style="{comp('button-primary-lg')};border:0;width:280px">Log In/Sign Up</button>
     </div>
     <h3>Inputs</h3>
     <div class='crow'>
@@ -79,7 +79,7 @@ def parts(comp, tstyle, C, R, S, esc):
       <span class='navl'>Buy Crypto</span><span class='navl'>Markets</span><span class='navl'>Trade</span>
       <span style='margin-left:auto'></span>
       <button class='b' style="{comp('button-secondary-sm')};border:0">Log In</button>
-      <button class='b' style="{comp('button-primary-sm')};border:0">Sign Up</button>
+      <button class='b bp' style="{comp('button-primary-sm')};border:0">Sign Up</button>
     </div>
     <div style="{comp('footer')};padding:32px 24px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;border:1px solid {C['line']};border-top:0">
       {''.join(f"<div><div style=\"{tstyle('footer-heading')};color:{C['text']};margin-bottom:10px\">{h}</div><div style='line-height:2'>{l}</div></div>" for h, l in (("About", "About us<br>Careers"), ("Products", "Exchange<br>Buy Crypto"), ("Support", "Help Center<br>Fees")))}
@@ -92,7 +92,7 @@ def parts(comp, tstyle, C, R, S, esc):
       <div style="{comp('header')};display:flex;align-items:center;gap:24px;padding:0 24px">
         <b style="color:{C['brand-yellow']};font-size:20px">BRAND</b><span class='navl'>Buy Crypto</span><span class='navl'>Markets</span><span class='navl'>Trade</span>
         <span style='margin-left:auto'></span>
-        <button class='b' style="{comp('button-secondary-sm')};border:0">Log In</button><button class='b' style="{comp('button-primary-sm')};border:0">Sign Up</button>
+        <button class='b' style="{comp('button-secondary-sm')};border:0">Log In</button><button class='b bp' style="{comp('button-primary-sm')};border:0">Sign Up</button>
       </div>
       <div class='phero'>
         <div>
@@ -101,7 +101,7 @@ def parts(comp, tstyle, C, R, S, esc):
           <div style="{tstyle('hero-sub')};margin:16px 0 32px">A place to buy and trade crypto</div>
           <div style='display:flex;gap:12px;flex-wrap:wrap'>
             <div class='inp' style="{comp('text-field')};border:1px solid {C['input-line']};color:{C['text-tertiary']};width:281px">Email/Phone number</div>
-            <button class='b' style="{comp('button-primary')};border:0;width:180px">Sign Up</button>
+            <button class='b bp' style="{comp('button-primary')};border:0;width:180px">Sign Up</button>
           </div>
         </div>
         {market_card}
@@ -153,7 +153,7 @@ def hero(comp, tstyle, C, R, S, esc, f):
     <div style='display:flex;gap:28px;flex-wrap:wrap;margin-bottom:40px'>{stat(f['type'], 'Type styles')}{stat(f['components'], 'Components')}</div>
     <div style='display:flex;gap:12px;flex-wrap:wrap'>
       <div class='inp' style="{comp('text-field')};border:1px solid {C['input-line']};color:{C['text-secondary']};width:281px;max-width:100%;{tstyle('body')}">Add DESIGN.md to your project</div>
-      <a href='index.html#apply' target='_top' class='b' style="{comp('button-primary')};text-decoration:none;width:180px">Use this design</a>
+      <a href='index.html#apply' target='_top' class='b bp' style="{comp('button-primary')};text-decoration:none;width:180px">Use this design</a>
     </div>
   </div>
   <div style='display:flex;flex-direction:column;gap:16px;min-width:0'>
@@ -164,3 +164,10 @@ def hero(comp, tstyle, C, R, S, esc, f):
     </div>
   </div>
 </header>"""
+
+
+def hover_css(C, theme):
+    """Measured hover and focus states, so the preview reacts the way the site does."""
+    link = C.get("link-light", C["brand-yellow"]) if theme == "light" else C["brand-yellow"]
+    return (f".b:hover{{opacity:.8}}.b.bp:focus-visible{{background:{C['brand-yellow']} !important;outline:none}}"
+            f".inp:hover,.inp:focus-within{{border-color:{C['brand-yellow']} !important}}.navl{{cursor:pointer}}.navl:hover{{color:{link}}}")

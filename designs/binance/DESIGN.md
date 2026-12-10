@@ -108,6 +108,18 @@ components:
   button-secondary-sm-light: { backgroundColor: "{colors.secondary-button-light}", textColor: "{colors.text-light}", typography: "{typography.button-sm}", rounded: "{rounded.sm}", padding: 0px 10px, height: 32px }
   text-link-light:    { textColor: "{colors.link-light}", typography: "{typography.body}" }
   footer:             { backgroundColor: "{colors.canvas}", textColor: "{colors.text-secondary}", typography: "{typography.body}", padding: 64px 24px }
+  button-primary-focus: { backgroundColor: "{colors.brand-yellow}", textColor: "{colors.on-primary}", typography: "{typography.button}", rounded: "{rounded.md}", padding: 0px 32px, height: 48px }
+  nav-link:           { textColor: "{colors.text}", typography: "{typography.nav-link}" }
+  nav-link-hover:     { textColor: "{colors.brand-yellow}", typography: "{typography.nav-link}" }
+  nav-link-light:     { textColor: "{colors.text-light}", typography: "{typography.nav-link}" }
+  nav-link-hover-light: { textColor: "{colors.link-light}", typography: "{typography.nav-link}" }
+  tab-hover:          { backgroundColor: "{colors.card}", textColor: "{colors.text}", typography: "{typography.tab}", padding: 8px 0px 0px, height: 40px }
+  tab-light:          { backgroundColor: "{colors.surface-light}", textColor: "{colors.text-secondary-light}", typography: "{typography.tab}", padding: 8px 0px 0px, height: 40px }
+  tab-hover-light:    { backgroundColor: "{colors.surface-light}", textColor: "{colors.text-light}", typography: "{typography.tab}", padding: 8px 0px 0px, height: 40px }
+  footer-link-hover:  { textColor: "{colors.text}", typography: "{typography.body}" }
+  view-all-hover:     { textColor: "{colors.text-secondary}", typography: "{typography.body}" }
+  view-all-light:     { textColor: "{colors.text-tertiary-light}", typography: "{typography.body}" }
+  view-all-hover-light: { textColor: "{colors.text-secondary-light}", typography: "{typography.body}" }
 ---
 
 # Binance
@@ -258,11 +270,15 @@ Coin icons are circles, set as `border-radius: 50%` on the site.
 
 **`badge-new`**: the yellow "New" tag in the navigation, 16px tall, 12px / 500, 4px radius.
 
+**Hover and focus:** every yellow and grey button fades to 80% opacity under the pointer; the colour itself does not change. When a yellow button has keyboard focus, its fill deepens to the brand yellow (`button-primary-focus`). The same holds in both themes.
+
 ### Inputs & Forms
 
 **`text-field`**: the homepage sign-up field, 48px tall, 1px #434C5A border, 10px radius, 12px side padding, 16px text.
 
 **`amount-field`**: the Spend and Receive boxes on the buy card, 92px tall, 1px #333B47 border, 12px radius, 16px padding, a 14px label above a 24px / 500 amount.
+
+**Field hover and focus:** the field's 1px border turns brand yellow (#F0B90B) on hover and stays yellow while the field has focus, in both themes. There is no glow or outline ring; the border colour is the only signal.
 
 ### Cards & Lists
 
@@ -279,6 +295,8 @@ Coin icons are circles, set as `border-radius: 50%` on the site.
 **`header`**: 64px tall at every width, #181A20, the yellow wordmark, 14px / 500 links, then search, Log In, Sign Up and icons on the right.
 
 **`footer`**: #181A20, 64px top padding, 18px / 500 column headings, 14px #929AA5 links.
+
+**Hover in the navigation:** header links (`nav-link`) turn brand yellow in the dark theme and the deeper gold link colour in the light theme (`nav-link-hover`, `nav-link-hover-light`). Tabs, footer links and View All step one shade brighter (`tab-hover`, `footer-link-hover`, `view-all-hover`): grey text becomes the main text colour, and the faintest grey becomes the secondary grey.
 
 ## Do's and Don'ts
 
@@ -316,11 +334,11 @@ Measured on the homepage at each width (2026-12-10).
 ## Known Gaps
 
 - **Pages not scanned:** trading (spot, futures), account, deposit and withdraw flows, Square, Earn.
-- **Viewports:** visual scan at 1440px; 390, 768 and 1024px were checked numerically on the homepage only.
-- **States not observed:** hover and pressed states of buttons, focus rings, form errors, the open navigation menus.
-- **Light theme:** scanned on all three pages at 1440px. Every component measured in the dark theme has the same size, radius and padding in the light theme; only colours change. Phone and tablet widths were checked in the dark theme only.
+- **Viewports:** visual scan at 1440px; 390, 768 and 1024px were checked numerically on the homepage only, in both themes.
+- **States not observed:** the pressed (mouse-down) state of buttons, focus on links and tabs, form errors, the open navigation menus. Hover and focus of buttons and fields, and hover of links and tabs, are measured.
+- **Light theme:** scanned on all three pages at 1440px. Every component measured in the dark theme has the same size, radius and padding in the light theme; only colours change. At 390 and 768px the light theme uses the same colours as at 1440px, with no overflow.
 - **Tab underline:** the active tab's short yellow bar was seen in screenshots but not measured.
 - **BinancePlex:** seen only on a few numbers on the buy page; where else it is used is unknown.
 - **Market row on the homepage:** rows were measured on the markets page (64px); the homepage card rows look shorter but were not measured.
-- **Lint status:** `@google/design.md` reports 0 errors and 13 warnings. Two are real and kept as measured: the inactive Sell tab is below WCAG AA in both themes (#4F5867 on #181A20 is 2.42:1 in dark; #BFBFBF on white in light). Seven are border and field colours that a component can't reference in this format (`line`, `divider`, `input-line`, `input-light`, `line-light`, `divider-light`, `input-line-light`). Two are light-theme text greys with no light component measured. Two are declared on the site but not seen on the scanned pages (`canvas-deep`, `emphasize`).
+- **Lint status:** `@google/design.md` reports 0 errors and 12 warnings. Three are real and kept as measured: the inactive Sell tab is below WCAG AA in both themes (2.42:1 in dark; the pale grey on white in light), and the inactive market tab in the light theme is just under it (4.41:1). Seven are border and field colours that a component can't reference in this format (`line`, `divider`, `input-line`, `line-light`, `divider-light`, `input-light`, `input-line-light`). Two are declared on the site but not seen in use (`canvas-deep`, `emphasize`).
 - **First-visit state:** a cookie card covers the lower right of the page until a choice is made.
