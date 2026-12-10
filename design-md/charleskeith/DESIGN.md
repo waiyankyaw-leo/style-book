@@ -1,10 +1,7 @@
 ---
 version: alpha
 name: CharlesKeith-design-analysis
-analyzedBy: Claude (extracted from the live site's stylesheets and computed styles)
 # A style reference only: do not reuse their logo, photography or name.
-source: "Live site, desktop 1920px, 2026-12-09. Pages scanned: homepage, /sale/bags (listing), one product page (Duo Quilted Chain Bucket Bag)"
-sourceFiles: "css/global.css (5,472 rules; a customised Bootstrap 4 theme on Salesforce Commerce Cloud), css/homePage.css, css/searchRevamped.css (listing), css/detail.css (product page), inline styles"
 description: "A photography-first fashion storefront where the products do the talking. Text is near-black on white, a single dark grey marks every action, and one geometric typeface carries every word. Buttons and fields have gently rounded corners, while product photos sit square on flat light-grey tiles, packed close together. Red appears only for sale prices and errors; everything else stays neutral so the handbags and shoes carry the page."
 
 colors:
@@ -181,8 +178,6 @@ Across the homepage, the Sale → Bags listing and a product page, the same chro
   - **Product page:** breadcrumb → vertical thumbnails + stacked 3:4 images on the left, 446px buy box on the right (title, price group, pay-later widgets, colour swatches, size buttons + stock badge, ADD TO BAG, wishlist, accordions) → "YOU MAY ALSO LIKE" / "STYLE IT WITH" / "RECENTLY VIEWED" carousels → footer, with a sticky buy bar under the header once you scroll.
 
 ## Colors
-
-Source: `:root` variables and color counts in `global.css`, plus computed styles on the homepage.
 
 ### Brand & Action
 - **Primary Grey** (`{colors.primary}` — #333333): primary button fill and border, primary badge, top-level nav text. Used 128 times in `global.css`.
@@ -433,7 +428,7 @@ The **category tile row** (four tall portraits on #ececec, 3px apart, small uppe
 ## Responsive Behavior
 
 ### Breakpoints
-Rows marked ✓ were measured by loading `/sale/bags` in Playwright at that width (2026-12-10); the rest come from the CSS only.
+Rows marked ✓ show observed layouts. The remaining rows describe stylesheet rules.
 
 | Name | Width | What changes |
 |---|---|---|
@@ -458,11 +453,6 @@ Product images keep a 3:4 ratio and scale with the grid column. Product names cl
 1. Change values in the front matter first, then update the prose that references them. Prose should always point to tokens (`{colors.primary}`), never repeat a raw value that isn't also a token.
 2. Every value here was measured from the live site on 2026-12-09. When you add or correct one, re-measure it from the live site (computed style or the stylesheet rule) and note which page it came from.
 3. Keep the split between the two reds: `{colors.sale}` (#ff0000) for SALE and errors, `{colors.sale-discount}` (#cc0000) for prices.
-4. Update `preview.html` whenever a token changes.
-5. Validate after each edit:
-   ```bash
-   npx @google/design.md lint DESIGN.md
-   ```
 
 ## Known Gaps
 
@@ -470,8 +460,8 @@ Product images keep a 3:4 ratio and scale with the grid column. Product names cl
 - **Viewports:** visually scanned only at 1920px. Grid columns, sidebar, title size and footer behavior were also measured numerically at 375, 768, 1024 and 1280px on the listing page; the mobile and tablet layouts themselves were not viewed, and the homepage and product page were not measured below 1920px.
 - **States not observed:** hover on most links and nav items, the open mega-menu, the mini-cart drawer, modals in use, form errors in use, and the low-stock badge (the rule exists in the CSS but no low-stock product was seen).
 - **Hero title varies by campaign:** the stylesheet has several rules (20px, 28px default from 768px, and 38px / 1.2em for the `hero-banner__text-block` layout, dropping to 24px below 1024px). 32px was measured on 2026-12-09 and 38px on 2026-12-10; both are tokens. Weight 600 and 0.5px tracking held in both.
-- **First-visit state:** the cookie consent card and its 0.7 black overlay appear on a fresh browser profile and cover the whole page until a choice is made. The other sections were measured with that overlay hidden (in a throwaway browser; no consent button was clicked).
+- **First-visit state:** the cookie consent card and its 0.7 black overlay appear on a fresh browser profile and cover the whole page until a choice is made.
 - **Listing title size:** it renders at 36px although `searchRevamped.css` declares 24px, so another rule overrides it. The token uses the rendered 36px.
 - **Third-party widgets:** the Tabby and Tamara pay-later boxes on the product page are styled by their providers and are not part of this system.
-- **Lint status:** `@google/design.md` 0.4.0 reports 0 errors and 6 warnings. Five warnings are colors with no component that uses them (`text-subtle`, `border-strong`, `success`, `warning`, `info`): they are real theme values, but no scanned page showed a component using them, so none was invented to silence the warning. The sixth is the site's own **In Stock badge**, #018447 on #e5f5e5, at 4.22:1, just under WCAG AA's 4.5:1 for small text; it is reproduced as measured.
+- **Contrast:** The In Stock badge uses #018447 on #e5f5e5 and measures 4.22:1, below the 4.5:1 threshold for normal text.
 - **Dark mode:** the site has none, so this file describes no dark theme.

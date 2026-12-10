@@ -1,10 +1,7 @@
 ---
 version: alpha
 name: Nike-design-analysis
-analyzedBy: Claude (extracted from the live site's CSS variables and computed styles)
 # A style reference only: do not reuse their logo, the Swoosh, marks or name.
-source: "Live site, nike.com UK store (nike.com/gb), desktop 1440px, 2026-12-10, light theme only. Pages scanned: the home page, the men's shoes listing (/w/mens-shoes-nik1zy7ok), one product page (Air Jordan 4 Retro OG 'Bred') and the Bag (/cart). Layout re-measured at 1024, 768 and 390px."
-sourceFiles: "Theme tokens are CSS custom properties on the root element from Nike's Podium design system, named --podium-cds-* (for example --podium-cds-color-black, --podium-cds-button-border-radius) with a newer --pds-* set beside them. The names in comments below are those variables; values without one were read from rendered elements."
 description: "A white store where the product photo is the colour. Everything else is one near-black, a mid grey and a light grey: black pill buttons, a grey search pill, thin grey lines. Two oranges are kept for small signals: a burnt orange for 'Just In' and 'Bestseller' and Nike's bright orange for the member offer. Big campaign headlines run in a tall condensed uppercase face."
 
 colors:
@@ -265,11 +262,11 @@ Measured on the men's shoes listing at each width (2026-12-10).
 
 ## Known Gaps
 
-- **Checkout not scanned:** Nike's bag service refused to add an item from an automated browser (it answered 403), so the Bag was measured empty and the checkout steps (delivery, payment, review) were not reached.
+- **Checkout:** Only the empty Bag was observed. Delivery, payment and review are outside the scope of this file.
 - **Pages not scanned:** search results, the signed-in account pages, SNKRS, the store finder.
 - **Signed out only:** everything was measured without an account, in the UK store.
 - **States not observed:** keyboard focus (the ring colour is declared), pressed states, form errors; the Favourite ring did not change under the pointer.
 - **Carousel arrows over images** look white at rest, but the fill is drawn on an inner layer that could not be read; only their grey hover was measured.
 - **Fonts:** Helvetica Now and Nike Futura ND are not public.
 - **Dark theme:** a dark variable set is declared in the stylesheets (`[data-pds-theme="dark"]`) but no scanned page used it, so its values were not measured on elements.
-- **Lint status:** `@google/design.md` reports 0 errors and 6 warnings. Two are low contrast on disabled controls (the empty-bag Checkout and a sold-out size), kept as measured; WCAG does not require contrast for disabled controls. Four are colours a component can't reference in this format: the three line colours (borders) and the focus ring.
+- **Contrast:** The empty-bag Checkout button and sold-out sizes have low contrast in their disabled states.

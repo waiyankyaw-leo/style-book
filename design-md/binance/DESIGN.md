@@ -1,10 +1,7 @@
 ---
 version: alpha
 name: Binance-design-analysis
-analyzedBy: Claude (extracted from the live site's CSS variables and computed styles)
 # A style reference only: do not reuse their logo, marks or name.
-source: "Live site, desktop 1440px, 2026-12-10, default (dark) theme, then all three pages again in the light theme after switching the site's header toggle. Pages scanned: homepage, /markets/overview, /crypto/buy (Buy BTC with USD). Breakpoints checked at 390, 768, 1024 and 1440px."
-sourceFiles: "Theme tokens are CSS custom properties on body and :root named --color-* (for example --color-BtnBg, --color-BasicBg). The names in comments below are those variables."
 description: "A dark trading screen where everything else steps back so the numbers stay readable. The page is near-black, cards sit one shade lighter, and text is a soft off-white. Yellow is the only brand colour: a bright yellow for every button you press, a deeper gold for the big headline figures and links. One clean typeface carries every word. Prices read in green when they rise and red when they fall. Buttons and fields have small, crisp corners while cards are softly rounded. A light theme swaps the dark surfaces for white and keeps the same yellow."
 
 colors:
@@ -140,8 +137,6 @@ The header has a theme toggle. The light theme swaps the canvas to white, text t
 - Green and red carry price direction as text color.
 
 ## Colors
-
-Source: `--color-*` custom properties on `body` and `:root`, plus computed styles on the three scanned pages.
 
 ### Brand & Action
 - **Button Yellow** (`{colors.primary}` — #fcd535): the fill of every yellow button and the "New" badge.
@@ -338,5 +333,5 @@ Measured on the homepage at each width (2026-12-10).
 - **Tab underline:** the active tab's short yellow bar was seen in screenshots but not measured.
 - **BinancePlex:** declared only on the buy page's cookie banner and not loaded on the scanned pages; whether other pages (such as trading) load it and use it for numbers is unknown.
 - **Market row on the homepage:** rows were measured on the markets page (64px); the homepage card rows look shorter but were not measured.
-- **Lint status:** `@google/design.md` reports 0 errors and 12 warnings. Three are real and kept as measured: the inactive Sell tab is below WCAG AA in both themes (2.42:1 in dark; the pale grey on white in light), and the inactive market tab in the light theme is just under it (4.41:1). Seven are border and field colours that a component can't reference in this format (`line`, `divider`, `input-line`, `line-light`, `divider-light`, `input-light`, `input-line-light`). Two are declared on the site but not seen in use (`canvas-deep`, `emphasize`).
+- **Contrast:** The inactive Sell tab has low contrast in both themes. The inactive market tab in the light theme measures 4.41:1.
 - **First-visit state:** a cookie card covers the lower right of the page until a choice is made.

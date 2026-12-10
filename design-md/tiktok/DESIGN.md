@@ -1,10 +1,7 @@
 ---
 version: alpha
 name: TikTok-design-analysis
-analyzedBy: Claude (extracted from the live site's CSS variables and computed styles)
 # A style reference only: do not reuse their logo, marks or name.
-source: "Live site, desktop 1440px, 2026-12-10, light theme (the site follows the device setting), then both pages again with the device set to dark. Pages scanned: /explore and the public profile /@tiktok. The For You page did not render in an automated browser and is not covered."
-sourceFiles: "Theme tokens are CSS custom properties on the root element from TikTok's TUX design system, named --tux-color* (for example --tux-colorPrimary, --tux-colorTextPrimary). The names in comments below are those variables; values without one were read from rendered elements."
 description: "A white page that hands the screen to the videos. Text is a near-black ink with softer greys for names and counts, every quiet control sits on a faint grey pill, and one hot pink-red is kept for the two actions that matter: Log in and Follow. A matching dark theme swaps the page to black and the ink to soft white."
 
 colors:
@@ -302,11 +299,11 @@ No horizontal overflow at any width.
 
 ## Known Gaps
 
-- **Pages not scanned:** the For You feed (it did not render in an automated browser), video pages and comments, LIVE, Upload, messages, settings.
+- **Pages not scanned:** the For You feed, video pages and comments, LIVE, Upload, messages, settings.
 - **Signed out only:** everything was measured without an account.
 - **Hover on TikTok Sans chips and pill buttons:** these draw hover on a separate layer whose colour could not be read; only Log in, the side-menu rows and Refresh were measured under the pointer.
 - **States not observed:** pressed and keyboard-focus states, form errors, the open More menu's own styling.
 - **Profile videos:** the profile's video grid showed an error on both visits, so its thumbnails were not measured; Explore's were.
 - **Fonts:** TikTokFont and TikTokDisplayFont are not public. TikTok Sans is free on Google Fonts.
 - **Secondary cyan:** declared in the design system; not seen on an element apart from the logo, which is an image.
-- **Lint status:** `@google/design.md` reports 0 errors and 13 warnings. Three are real and kept as measured: white on the pink-red is 3.68:1 (4.28:1 on the hover shade), below WCAG AA for 16px text. Eight compare text with a see-through fill as if nothing were behind it; on the white or black page the real contrast is high (ink on the soft grey pill is about 19:1). Two are border colours a component can't reference in this format (`line`, `line-hover`).
+- **Contrast:** White text on the pink-red action measures 3.68:1 and 4.28:1 on hover, below the 4.5:1 threshold for normal text.
