@@ -15,3 +15,15 @@
 6. **Build the site:** `python tools/build_site.py` (adds the brand to the gallery automatically).
 
 Rules: every value measured, nothing guessed; list what you could not measure under Known Gaps; never click consent buttons on the scanned site.
+
+## Preview headlines (optional)
+
+Each preview section opens with a short headline and one or two sentences, like a design review. Add them to `meta.json` as `"preview"`, using only facts from your DESIGN.md. Keys: `colors`, `typography`, `buttons`, `forms`, `sale`, `swatches`, `tile`, `header`, `spacing`, `radius`, `elevation`, `responsive`, `sample`.
+
+```json
+"preview": {
+  "colors": ["One grey for every action, red only for sale", "Dark grey #333333 fills every primary button…"]
+}
+```
+
+A section without an entry shows just its name.

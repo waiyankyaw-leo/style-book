@@ -6,5 +6,59 @@
   "scanned": "2026-12-09",
   "verified": "82 of 82 computed-style checks passed",
   "verifiedOn": "2026-12-10",
-  "summary": "Charles & Keith builds on a quiet fashion-retail storefront and carries it with near-black type on white, square product photography on flat grey tiles, and one red kept for sale prices. It works best for fashion and accessories e-commerce, product listing grids, and minimal catalogue sites where the products carry the colour."
+  "summary": "Charles & Keith builds on a quiet fashion-retail storefront and carries it with near-black type on white, square product photography on flat grey tiles, and one red kept for sale prices. It works best for fashion and accessories e-commerce, product listing grids, and minimal catalogue sites where the products carry the colour.",
+  "preview": {
+    "colors": [
+      "One grey for every action, red only for sale",
+      "Dark grey #333333 fills every primary button and the top navigation. White canvas and line grey #cccccc are the two most used colors on the site. Red is split: #ff0000 for the SALE link and errors, #cc0000 for sale prices."
+    ],
+    "typography": [
+      "Futura PT for every word",
+      "One typeface from 38px hero titles down to 9px badges. Hierarchy comes from size steps and weight (400 → 600 → 700), and display text is never light. Uppercase is for navigation, buttons and labels, never product names."
+    ],
+    "buttons": [
+      "Dark grey, 5px corners, uppercase labels",
+      "The primary button is #333333 with a white uppercase label, 10px × 15px padding and a 5px radius, and turns #1a1a1a when pressed. A later CSS rule overrides its hover, so hovering changes nothing."
+    ],
+    "forms": [
+      "Grey hairline, black on focus, no glow",
+      "Fields are white with a 1px #cccccc border, a 5px radius and a 41.5px height. Focus turns the border black with no glow ring; invalid fields and their message turn #ff0000; disabled fields fill #e9ecef."
+    ],
+    "sale": [
+      "The three-part sale price",
+      "A struck-through original price in black, the bold sale price in #cc0000, then a small \"% OFF\" label in the same red. The product page sets the sale price at 18px."
+    ],
+    "swatches": [
+      "Selection is a ring, never a fill",
+      "Color swatches are 20px circles and sizes are 50×30px boxes. The selected one gets a 2px black ring drawn 2px outside it. Stock badges are 9px uppercase pills: #018447 on #e5f5e5 and #bb4d00 on #fff5e5."
+    ],
+    "tile": [
+      "Square photography on flat grey",
+      "Product shots are 3:4 on a flat #ececec tile with square corners. The centered name and price sit 10px below the image, and tiles have 5px side padding."
+    ],
+    "header": [
+      "A thin white header under a grey announcement bar",
+      "A 40px #f0f0f0 announcement bar sits above the white header, which carries a light 0 3px 3px shadow at 10% black. SALE is the one red item in the navigation."
+    ],
+    "spacing": [
+      "No base unit: a 15px gutter and fixed steps",
+      "The theme uses Bootstrap's 15px gutter plus fixed values from 3px to 31px. Image grids touch at 3px gaps; the whitespace sits around the typography instead."
+    ],
+    "radius": [
+      "Small corners on controls, none on images",
+      "5px is the working radius for buttons, inputs, cards and modals (57 uses). Every product, category and campaign image stays square; pills appear only on a few floating controls."
+    ],
+    "elevation": [
+      "Flat, except the header and one floating button",
+      "Almost nothing casts a shadow. The sticky header and the floating search button are the only two, and dialogs dim the page with black at 0.7 opacity. Inputs show focus with a black border, not a glow."
+    ],
+    "responsive": [
+      "Four product columns down to two",
+      "From 1024px a 315px filter sidebar sits beside a 4-up grid. Below 768px the grid drops to 2-up with 3px gaps and the footer headings become accordions."
+    ],
+    "sample": [
+      "The tokens put together as a storefront",
+      "A mock page built only from the values above. Product names, prices and images are placeholders, not taken from the site."
+    ]
+  }
 }

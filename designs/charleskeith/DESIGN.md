@@ -190,15 +190,20 @@ Source: `:root` variables and color counts in `global.css`, plus computed styles
 - **Primary Grey** (`{colors.primary}` — #333333): primary button fill and border, primary badge, top-level nav text. Used 128 times in `global.css`.
 - **Primary Active** (`{colors.primary-active}` — #1a1a1a): pressed primary button.
 - **White** (`{colors.on-primary}` — #ffffff): text on primary buttons and over photography.
+- **Secondary Hover** (`{colors.secondary-hover}` — #b9b9b9): secondary button fill on hover.
+- **Secondary Text** (`{colors.on-secondary}` — #212529): label on secondary buttons.
 
 ### Surface
 - **Canvas** (`{colors.canvas}` — #ffffff): page, header, footer, inputs. The most used color (340 times).
 - **Promo Grey** (`{colors.surface-promo}` — #f0f0f0): the 40px announcement bar.
 - **Soft Grey** (`{colors.surface-soft}` — #f8f8f8): the uppercase category strip above the footer.
 - **Tile Grey** (`{colors.tile}` — #ececec): behind category imagery.
+- **Disabled Field** (`{colors.input-disabled}` — #e9ecef): background of disabled form fields.
+- **Strong Border** (`{colors.border-strong}` — #999999): filter checkbox outline and the active product-page thumbnail.
 
 ### Text
 - **Ink** (`{colors.ink}` — #000000): body text, links, headings, product names.
+- **Nav Ink** (`{colors.ink-nav}` — #333333): nav links, filter options, toolbar labels and accordion titles.
 - **Muted** (`{colors.text-muted}` — #666666): copyright and secondary text.
 - **Subtle** (`{colors.text-subtle}` — #999999): tertiary text.
 - **Line Grey** (`{colors.secondary}` — #cccccc): borders, dividers, placeholders, strip separators. Second most used color (295 times).
@@ -207,6 +212,8 @@ Source: `:root` variables and color counts in `global.css`, plus computed styles
 - **Sale / Danger** (`{colors.sale}` — #ff0000): SALE nav item, invalid field borders, error messages.
 - **Discount** (`{colors.sale-discount}` — #cc0000): sale price and "% OFF" label on product tiles and the product page, plus search suggestions and the mini-cart. Note the split: #ff0000 for the SALE nav item and errors, #cc0000 for prices.
 - **In Stock** (`{colors.stock-ok}` #018447 on `{colors.stock-ok-bg}` #e5f5e5) and **Low Stock** (`{colors.stock-low}` #bb4d00 on `{colors.stock-low-bg}` #fff5e5): availability badges next to the size selector.
+- **In Stock Background** (`{colors.stock-ok-bg}` — #e5f5e5): fill behind the In Stock badge.
+- **Low Stock Background** (`{colors.stock-low-bg}` — #fff5e5): fill behind the Low Stock badge.
 - **Success** (`{colors.success}` — #009900), **Warning** (`{colors.warning}` — #ffc107), **Info** (`{colors.info}` — #17a2b8): Bootstrap states, used in alerts and badges.
 
 ### Brand Gradient

@@ -129,6 +129,24 @@
         ],
         "createdAt": "2026-12-10T06:52:27.651Z",
         "reason": "agent decided: false positive; rendered sizes measured in Chromium are h1 66px/800 vs body 16-18px (4x); the static parser reads every role as 16px"
+      },
+      {
+        "rule": "kicker-above-heading",
+        "value": "*",
+        "files": [
+          "designs/*/preview.html"
+        ],
+        "createdAt": "2026-12-10T07:05:54.445Z",
+        "reason": "user decided: the brand preview deliberately matches getdesign.md's preview layout (numbered 'NN — Name' label above each section headline)"
+      },
+      {
+        "rule": "numbered-section-labels",
+        "value": "*",
+        "files": [
+          "designs/*/preview.html"
+        ],
+        "createdAt": "2026-12-10T07:05:54.546Z",
+        "reason": "user decided: the brand preview deliberately matches getdesign.md's preview layout (numbered 'NN — Name' label above each section headline)"
       }
     ]
   }
