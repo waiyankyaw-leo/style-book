@@ -1,5 +1,6 @@
-<!-- banner: add assets/readme/banner.png (1500 × 500) and uncomment the next line -->
-<!-- <img width="1500" alt="Style Book" src="assets/readme/banner.png" /> -->
+<a href="https://waiyankyaw-leo.github.io/style-book/">
+  <img width="1500" alt="Style Book: real design systems, cut from live websites" src="assets/readme/banner.svg" />
+</a>
 
 <div align="center">
 
