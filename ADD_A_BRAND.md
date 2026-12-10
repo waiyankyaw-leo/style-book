@@ -1,9 +1,9 @@
 # Adding a brand
 
 1. **Scan the site** (real values only: stylesheets + computed styles in a browser). Write `designs/<slug>/DESIGN.md` in the same format as `designs/charleskeith/DESIGN.md`.
-2. **Add `designs/<slug>/meta.json`:**
+2. **Add `designs/<slug>/meta.json`** (take the next free accession number; never reuse or renumber one):
    ```json
-   {"title": "Brand Name", "category": "Fashion & Retail", "source": "https://...", "scanned": "YYYY-MM-DD", "verified": "what you checked"}
+   {"accession": "SB-0002", "title": "Brand Name", "category": "Fashion & Retail", "source": "https://...", "scanned": "YYYY-MM-DD", "summary": "<Brand> builds on … It works best for …", "verified": "what you checked"}
    ```
 3. **Lint and check references:**
    ```

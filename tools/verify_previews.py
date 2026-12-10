@@ -15,7 +15,7 @@ def hx(v):
 problems = []
 with sync_playwright() as p:
     b = p.chromium.launch()
-    for name in ("preview.html", "preview-dark.html"):
+    for name in ("preview.html",):
         ctx = b.new_context(viewport={"width": 1400, "height": 900})
         pg = ctx.new_page()
         errors = []

@@ -1,0 +1,447 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-10T06:50:23+00:00",
+  "title": "Design System: Style Book",
+  "extensions": {
+    "colorMeta": {
+      "notch-red": {
+        "role": "primary",
+        "displayName": "Notch Red",
+        "canonical": "oklch(50.4% 0.176 29.1)",
+        "tonalRamp": [
+          "#2a0000",
+          "#520000",
+          "#7c0202",
+          "#a9231a",
+          "#ca5042",
+          "#e77a6b",
+          "#ffa799",
+          "#ffd8cc"
+        ]
+      },
+      "notch-red-deep": {
+        "role": "primary",
+        "displayName": "Deep Notch",
+        "canonical": "oklch(42.9% 0.147 28.9)",
+        "tonalRamp": [
+          "#290000",
+          "#4f0000",
+          "#78110c",
+          "#9d362c",
+          "#ba5e52",
+          "#d78579",
+          "#f6b0a5",
+          "#ffe0d7"
+        ]
+      },
+      "grainline-blue": {
+        "role": "secondary",
+        "displayName": "Grainline Blue",
+        "canonical": "oklch(46.7% 0.089 249.8)",
+        "tonalRamp": [
+          "#000b22",
+          "#032544",
+          "#1a4268",
+          "#33618d",
+          "#5981aa",
+          "#7fa2c7",
+          "#aac8e7",
+          "#daf1ff"
+        ]
+      },
+      "tape-yellow": {
+        "role": "tertiary",
+        "displayName": "Tape Yellow",
+        "canonical": "oklch(87.1% 0.142 94.8)",
+        "tonalRamp": [
+          "#100b00",
+          "#2b2406",
+          "#4a3f12",
+          "#6c5d21",
+          "#907c30",
+          "#b59d40",
+          "#e0c353",
+          "#ffee84"
+        ]
+      },
+      "kraft-counter": {
+        "role": "neutral",
+        "displayName": "Kraft Counter",
+        "canonical": "oklch(74.9% 0.076 77.1)",
+        "tonalRamp": [
+          "#110a01",
+          "#2e2210",
+          "#4d3d24",
+          "#6f5a3b",
+          "#927952",
+          "#b8996b",
+          "#debf91",
+          "#ffeac3"
+        ]
+      },
+      "envelope-stock": {
+        "role": "neutral",
+        "displayName": "Envelope Stock",
+        "canonical": "oklch(92.1% 0.035 87.1)",
+        "tonalRamp": [
+          "#0d0b07",
+          "#26241f",
+          "#433f38",
+          "#625d52",
+          "#837d6e",
+          "#a59e8c",
+          "#cdc3ae",
+          "#f8eed5"
+        ]
+      },
+      "pattern-tissue": {
+        "role": "neutral",
+        "displayName": "Pattern Tissue",
+        "canonical": "oklch(94.5% 0.031 86.5)",
+        "tonalRamp": [
+          "#0d0b08",
+          "#262420",
+          "#423f39",
+          "#615d54",
+          "#827d71",
+          "#a59e8f",
+          "#ccc3b1",
+          "#f8eed8"
+        ]
+      },
+      "print-ink": {
+        "role": "neutral",
+        "displayName": "Print Ink",
+        "canonical": "oklch(22.0% 0.009 75.1)",
+        "tonalRamp": [
+          "#0d0b08",
+          "#262320",
+          "#423f3b",
+          "#605d5a",
+          "#7f7d7a",
+          "#a09e9b",
+          "#c5c4c2",
+          "#efeeed"
+        ]
+      },
+      "print-ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "oklch(38.4% 0.020 73.3)",
+        "tonalRamp": [
+          "#0f0a05",
+          "#29231b",
+          "#463e35",
+          "#645c53",
+          "#837c74",
+          "#a39d96",
+          "#c8c3bd",
+          "#f2eee9"
+        ]
+      },
+      "print-ink-lift": {
+        "role": "neutral",
+        "displayName": "Lifted Ink",
+        "canonical": "oklch(32.6% 0.017 70.9)",
+        "tonalRamp": [
+          "#0f0a06",
+          "#29231c",
+          "#453e37",
+          "#635c55",
+          "#827c76",
+          "#a29d98",
+          "#c7c3bf",
+          "#f1eeeb"
+        ]
+      },
+      "placeholder-ink": {
+        "role": "neutral",
+        "displayName": "Placeholder Ink",
+        "canonical": "oklch(49.8% 0.025 76.3)",
+        "tonalRamp": [
+          "#0f0a05",
+          "#29231a",
+          "#463e33",
+          "#665c4e",
+          "#857c6f",
+          "#a69d91",
+          "#cac3b9",
+          "#f3eee5"
+        ]
+      },
+      "cutting-white": {
+        "role": "neutral",
+        "displayName": "Cutting White",
+        "canonical": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#7d7d7d",
+          "#9e9e9e",
+          "#c4c4c4",
+          "#eeeeee"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The one page headline."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings."
+      },
+      "envelope-name": {
+        "displayName": "Envelope Name",
+        "purpose": "Brand name printed on an envelope, uppercase."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Step headings and small section titles."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "STYLE BOOK on the ink block in the masthead."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text."
+      },
+      "offer": {
+        "displayName": "Offer",
+        "purpose": "Hero one-line offer, max 32ch."
+      },
+      "control": {
+        "displayName": "Control",
+        "purpose": "Buttons, tabs, nav and acting links."
+      },
+      "band": {
+        "displayName": "Band",
+        "purpose": "Envelope band: pattern number, collected date, colour count."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Printed captions on a sheet, plain words."
+      },
+      "data": {
+        "displayName": "Data",
+        "purpose": "Measured values, hex codes, commands, search input."
+      }
+    },
+    "shadows": [
+      {
+        "name": "outline-thicken",
+        "value": "inset 0 0 0 1px #1d1a16",
+        "purpose": "Doubles an envelope outline on hover/focus; the only box-shadow, and an outline rather than a cast shadow."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "Expo-out for every lift, unfold, disclosure and view transition."
+      },
+      {
+        "name": "envelope-lift",
+        "value": "transform .45s, translateY(-8px)",
+        "purpose": "Hovered/focused envelope steps forward."
+      },
+      {
+        "name": "tissue-unfold",
+        "value": "1s clip-path inset(0 0 100% 0) to inset(0)",
+        "purpose": "Tissue sheet unfolds top to bottom on load."
+      },
+      {
+        "name": "button-fill",
+        "value": "background .2s",
+        "purpose": "Button hover fill change."
+      },
+      {
+        "name": "faq-notch",
+        "value": "transform .25s, rotate(90deg)",
+        "purpose": "FAQ triangle opens."
+      },
+      {
+        "name": "page-transition",
+        "value": "view-transition .55s",
+        "purpose": "Cross-document navigation carrying the envelope by pattern number."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "No unfold, no lift, instant scroll."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "band-compact",
+        "value": "1200px"
+      },
+      {
+        "name": "pieces-stack",
+        "value": "1100px"
+      },
+      {
+        "name": "columns-stack",
+        "value": "960px"
+      },
+      {
+        "name": "band-small",
+        "value": "900px"
+      },
+      {
+        "name": "phone",
+        "value": "600px"
+      },
+      {
+        "name": "phone-narrow",
+        "value": "420px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one action per view, notch red with an optional scissors icon.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" aria-hidden=\"true\"><circle cx=\"6\" cy=\"6\" r=\"3\"/><circle cx=\"6\" cy=\"18\" r=\"3\"/><path d=\"M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12\"/></svg><span>Browse patterns</span></a>",
+      "css": ":host{--counter:#c9a877;--env:#efe4cb;--tissue:#f6ecd6;--ink:#1d1a16;--ink-soft:#4a4238;--notch:#b3291f;--grain:#2f5d8a;--tape:#f2d35b;--type:'Courier Prime',ui-monospace,Consolas,monospace;--sans:'Archivo',system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);--line:2px solid var(--ink)}.ds-btn{display:inline-flex;align-items:center;gap:8px;border:var(--line);border-radius:0;font:700 17px var(--sans);padding:14px 20px;cursor:pointer;text-decoration:none;transition:background .2s}.ds-btn:focus-visible{outline:3px solid var(--grain);outline-offset:3px}.ds-btn-primary{background:var(--notch);color:#fff}.ds-btn-primary:hover{background:#8f2119}"
+    },
+    {
+      "name": "Ink Button",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "Copy action beside a command well.",
+      "html": "<button class=\"ds-btn ds-btn-ink\" type=\"button\">Copy</button>",
+      "css": ":host{--counter:#c9a877;--env:#efe4cb;--tissue:#f6ecd6;--ink:#1d1a16;--ink-soft:#4a4238;--notch:#b3291f;--grain:#2f5d8a;--tape:#f2d35b;--type:'Courier Prime',ui-monospace,Consolas,monospace;--sans:'Archivo',system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);--line:2px solid var(--ink)}.ds-btn{display:inline-flex;align-items:center;gap:8px;border:var(--line);border-radius:0;font:700 17px var(--sans);padding:14px 20px;cursor:pointer;text-decoration:none;transition:background .2s}.ds-btn:focus-visible{outline:3px solid var(--grain);outline-offset:3px}.ds-btn-ink{background:var(--ink);color:#fff;min-width:88px;justify-content:center}.ds-btn-ink:hover{background:#3a332b}"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary action; fills tape yellow on hover.",
+      "html": "<a class=\"ds-btn ds-btn-ghost\" href=\"#\">Add a brand</a>",
+      "css": ":host{--counter:#c9a877;--env:#efe4cb;--tissue:#f6ecd6;--ink:#1d1a16;--ink-soft:#4a4238;--notch:#b3291f;--grain:#2f5d8a;--tape:#f2d35b;--type:'Courier Prime',ui-monospace,Consolas,monospace;--sans:'Archivo',system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);--line:2px solid var(--ink)}.ds-btn{display:inline-flex;align-items:center;gap:8px;border:var(--line);border-radius:0;font:700 17px var(--sans);padding:14px 20px;cursor:pointer;text-decoration:none;transition:background .2s}.ds-btn:focus-visible{outline:3px solid var(--grain);outline-offset:3px}.ds-btn-ghost{background:transparent;color:var(--ink)}.ds-btn-ghost:hover{background:var(--tape)}"
+    },
+    {
+      "name": "Pattern Envelope",
+      "kind": "card",
+      "refersTo": "envelope",
+      "description": "A brand on the rack: band, name, pinked swatches, open link; lifts and thickens on hover.",
+      "html": "<a class=\"ds-env\" href=\"#\"><div class=\"ds-band\"><span>Pattern <b>SB-0001</b></span><span>2026-12-09</span><span>14 colors</span></div><div class=\"ds-nm\">Brand name</div><p class=\"ds-meta\">Fashion &amp; Retail · example.com</p><div class=\"ds-sw\"><i style=\"background:#1d1a16\"></i><i style=\"background:#ffffff\"></i><i style=\"background:#efe4cb\"></i><i style=\"background:#b3291f\"></i></div><span class=\"ds-open\">View design</span></a>",
+      "css": ":host{--counter:#c9a877;--env:#efe4cb;--tissue:#f6ecd6;--ink:#1d1a16;--ink-soft:#4a4238;--notch:#b3291f;--grain:#2f5d8a;--tape:#f2d35b;--type:'Courier Prime',ui-monospace,Consolas,monospace;--sans:'Archivo',system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);--line:2px solid var(--ink)}.ds-env{display:block;width:320px;background:var(--env);border:var(--line);padding:20px 24px 24px;color:var(--ink);text-decoration:none;font:16px/1.55 var(--sans);transition:transform .45s var(--ease)}.ds-env:hover,.ds-env:focus-visible{transform:translateY(-8px);outline:none;box-shadow:inset 0 0 0 1px var(--ink)}.ds-band{display:flex;justify-content:space-between;gap:10px;white-space:nowrap;border-bottom:var(--line);padding-bottom:9px;font:700 13.5px var(--type);letter-spacing:.04em;text-transform:uppercase}.ds-band b{color:var(--notch)}.ds-nm{font:800 28px/1.05 var(--sans);text-transform:uppercase;margin:16px 0 4px}.ds-meta{font:14.5px var(--type);color:var(--ink-soft);margin:0}.ds-sw{display:flex;gap:8px;margin:18px 0 20px}.ds-sw i{display:block;width:46px;height:56px;border:var(--line);clip-path:polygon(0 0,100% 0,100% 92%,92% 100%,84% 92%,76% 100%,68% 92%,60% 100%,52% 92%,44% 100%,36% 92%,28% 100%,20% 92%,12% 100%,4% 92%,0 100%)}.ds-open{font:700 15px var(--sans);border-bottom:2px solid var(--ink)}.ds-env:hover .ds-open{color:var(--notch);border-color:var(--notch)}"
+    },
+    {
+      "name": "Tissue Sheet",
+      "kind": "custom",
+      "refersTo": "tissue-sheet",
+      "description": "A DESIGN.md laid out as pattern pieces on gridded tissue, closed by a grainline.",
+      "html": "<div class=\"ds-tissue\"><p class=\"ds-lbl\">What's inside every DESIGN.md</p><div class=\"ds-piece\"><h4>Colors</h4><div class=\"ds-r\"><span>values</span><span>measured hex</span></div><div class=\"ds-r\"><span>contrast</span><span>noted per pair</span></div></div><div class=\"ds-grain\">Grainline · your AI tool follows the tokens by name<span></span></div></div>",
+      "css": ":host{--counter:#c9a877;--env:#efe4cb;--tissue:#f6ecd6;--ink:#1d1a16;--ink-soft:#4a4238;--notch:#b3291f;--grain:#2f5d8a;--tape:#f2d35b;--type:'Courier Prime',ui-monospace,Consolas,monospace;--sans:'Archivo',system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);--line:2px solid var(--ink)}.ds-tissue{width:360px;background:var(--tissue);border:var(--line);padding:26px 30px 30px;color:var(--ink);background-image:linear-gradient(rgba(47,93,138,.11) 1px,transparent 1px),linear-gradient(90deg,rgba(47,93,138,.11) 1px,transparent 1px);background-size:24px 24px}.ds-lbl{font:700 14px var(--type);letter-spacing:.06em;text-transform:uppercase;margin:0 0 22px}.ds-piece{position:relative;border:2px dashed var(--ink);background:rgba(239,228,203,.9);padding:14px 16px 16px;font:14.5px/1.75 var(--type)}.ds-piece::before{content:'';position:absolute;left:-10px;top:26px;border:8px solid transparent;border-right-color:var(--ink);border-left:0}.ds-piece h4{font:800 20px var(--sans);text-transform:uppercase;margin:0 0 6px}.ds-r{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dotted rgba(29,26,22,.35);padding:2px 0 3px}.ds-grain{margin-top:30px;color:var(--grain);font:700 13px var(--type);letter-spacing:.04em;text-transform:uppercase;padding-right:24px}.ds-grain span{display:block;position:relative;height:2px;background:var(--grain);margin:10px -24px 0 0}.ds-grain span::after{content:'';position:absolute;right:-2px;top:-6px;border:7px solid transparent;border-left:12px solid var(--grain);border-right:0}"
+    },
+    {
+      "name": "Tape Masthead",
+      "kind": "nav",
+      "refersTo": "masthead",
+      "description": "Sticky tape-measure bar: ink wordmark block and numbered nav.",
+      "html": "<header class=\"ds-tape\"><a class=\"ds-wm\" href=\"#\">Style Book</a><nav><a href=\"#\"><b>10</b>Patterns</a><a href=\"#\"><b>20</b>How it works</a><a href=\"#\"><b>30</b>Contribute</a></nav></header>",
+      "css": ":host{--counter:#c9a877;--env:#efe4cb;--tissue:#f6ecd6;--ink:#1d1a16;--ink-soft:#4a4238;--notch:#b3291f;--grain:#2f5d8a;--tape:#f2d35b;--type:'Courier Prime',ui-monospace,Consolas,monospace;--sans:'Archivo',system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);--line:2px solid var(--ink)}.ds-tape{display:flex;align-items:center;gap:24px;min-height:62px;padding:0 24px;background:var(--tape);border-bottom:var(--line);color:var(--ink);background-image:repeating-linear-gradient(90deg,var(--ink) 0 1px,transparent 1px 12px),repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 60px);background-size:100% 9px,100% 18px;background-repeat:no-repeat}.ds-wm{background:var(--ink);color:var(--tape);font:800 21px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;padding:9px 14px;text-decoration:none;margin-top:8px}.ds-tape nav{margin-left:auto;display:flex;gap:30px;padding-top:14px}.ds-tape nav a{color:var(--ink);font:700 15.5px var(--sans);text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}.ds-tape nav a:hover{border-bottom-color:var(--ink)}.ds-tape nav a:focus-visible{outline:3px solid var(--grain);outline-offset:3px}.ds-tape nav b{font:700 12px var(--type);margin-right:6px;color:var(--ink-soft)}"
+    },
+    {
+      "name": "Search Field",
+      "kind": "input",
+      "refersTo": "search-field",
+      "description": "Tissue strip with a notch-red label and underlined typewriter input.",
+      "html": "<div class=\"ds-index\"><label for=\"ds-q\">Search</label><input id=\"ds-q\" type=\"search\" placeholder=\"Brand, category or site\"></div>",
+      "css": ":host{--counter:#c9a877;--env:#efe4cb;--tissue:#f6ecd6;--ink:#1d1a16;--ink-soft:#4a4238;--notch:#b3291f;--grain:#2f5d8a;--tape:#f2d35b;--type:'Courier Prime',ui-monospace,Consolas,monospace;--sans:'Archivo',system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);--line:2px solid var(--ink)}.ds-index{display:flex;align-items:center;gap:10px;background:var(--tissue);border:var(--line);padding:6px 14px;width:360px}.ds-index label{font:700 13px var(--type);letter-spacing:.08em;text-transform:uppercase;color:var(--notch)}.ds-index input{flex:1;min-width:0;border:0;border-bottom:1px solid var(--ink);background:transparent;font:16px var(--type);padding:7px 2px;color:var(--ink)}.ds-index input::placeholder{color:#6b6153}.ds-index input:focus{outline:none;border-bottom:2px solid var(--grain)}"
+    },
+    {
+      "name": "Tool Tabs",
+      "kind": "nav",
+      "refersTo": "tab",
+      "description": "Envelope-stock tabs; the selected one inverts to ink with tape lettering.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\"><button role=\"tab\" aria-selected=\"true\">Claude Code</button><button role=\"tab\" aria-selected=\"false\">Cursor</button><button role=\"tab\" aria-selected=\"false\">Windows</button></div>",
+      "css": ":host{--counter:#c9a877;--env:#efe4cb;--tissue:#f6ecd6;--ink:#1d1a16;--ink-soft:#4a4238;--notch:#b3291f;--grain:#2f5d8a;--tape:#f2d35b;--type:'Courier Prime',ui-monospace,Consolas,monospace;--sans:'Archivo',system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);--line:2px solid var(--ink)}.ds-tabs{display:flex;border:var(--line)}.ds-tabs button{font:700 15px var(--sans);background:var(--env);color:var(--ink);border:0;border-right:var(--line);padding:13px 18px;cursor:pointer}.ds-tabs button:last-child{border-right:0}.ds-tabs button[aria-selected=true]{background:var(--ink);color:var(--tape)}.ds-tabs button:focus-visible{outline:3px solid var(--grain);outline-offset:3px}"
+    },
+    {
+      "name": "Command Well",
+      "kind": "custom",
+      "refersTo": "command-well",
+      "description": "White dashed well holding a real command, with its Copy button.",
+      "html": "<div class=\"ds-cmd\"><pre>curl -fsSL https://raw.githubusercontent.com/…/DESIGN.md -o DESIGN.md</pre><button type=\"button\">Copy</button></div>",
+      "css": ":host{--counter:#c9a877;--env:#efe4cb;--tissue:#f6ecd6;--ink:#1d1a16;--ink-soft:#4a4238;--notch:#b3291f;--grain:#2f5d8a;--tape:#f2d35b;--type:'Courier Prime',ui-monospace,Consolas,monospace;--sans:'Archivo',system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);--line:2px solid var(--ink)}.ds-cmd{display:flex;gap:10px;align-items:stretch;width:520px}.ds-cmd pre{flex:1;margin:0;background:#fff;border:2px dashed var(--ink);padding:12px 14px;font:14px/1.5 var(--type);white-space:pre-wrap;overflow-wrap:anywhere;color:var(--ink)}.ds-cmd button{background:var(--ink);color:#fff;border:var(--line);font:700 17px var(--sans);padding:14px 20px;min-width:88px;cursor:pointer;transition:background .2s}.ds-cmd button:hover{background:#3a332b}.ds-cmd button:focus-visible{outline:3px solid var(--grain);outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Pattern Counter",
+    "overview": "**Creative North Star: \"The Pattern Counter\"**\n\nStyle Book is a fabric-store pattern counter. Every measured brand is a sewing pattern: an envelope on the rack, banded with its pattern number, the date it was collected and how many colours it holds, its colours cut as pinked fabric swatches, and its DESIGN.md unfolded as tissue pieces on a faint blue grid. A visitor browses the rack, opens one envelope, holds a test strip of the brand's button and type up to the light, and cuts the pattern by copying one real command.\n\nThe whole world is printed matter on paper stock. Kraft counter underneath, cream envelope stock and paler pattern tissue on top, everything drawn with one 2px print-ink outline and no cast shadow. Depth is state, not lighting: the envelope you point at lifts toward you and its outline thickens. A tape measure runs along the top of every page and holds the numbered navigation. Two faces do all the talking: Archivo Heavy for names and headlines, Courier Prime for anything printed as pattern data.\n\nThe frame stays out of the brands' way. Style Book's own colours sit in warm paper and ink so a brand's palette, shown as swatches and chips, reads as the fabric on the counter, not as decoration of the counter.",
+    "keyCharacteristics": [
+      "One construction rule: flat paper fill, 2px print-ink outline, square corners, no cast shadow.",
+      "Three paper layers (kraft counter, envelope stock, pattern tissue) carry all hierarchy.",
+      "Notch red is the one action colour and the pattern mark; grainline blue is for guides and focus.",
+      "Archivo 800 for names, Courier Prime for printed data, uppercase only where the paper is printed.",
+      "Every value on screen is real: measured brand colours, real commands, real counts.",
+      "Light only; there is no dark mode."
+    ],
+    "rules": [
+      {
+        "name": "The One Notch Rule",
+        "body": "Notch red marks the one action per view and the pattern's printed marks. It never fills a surface larger than a button, and no second action colour exists.",
+        "section": "colors"
+      },
+      {
+        "name": "The Paper Stack Rule",
+        "body": "Hierarchy is which paper something is printed on (counter, envelope, tissue, white for copyable text), never a tint, gradient or translucent glass.",
+        "section": "colors"
+      },
+      {
+        "name": "The Brand Fabric Rule",
+        "body": "Brand colours appear only as swatches, chips and the test strip, always outlined in print ink. Style Book never borrows a brand colour for its own frame.",
+        "section": "colors"
+      },
+      {
+        "name": "The Printed Data Rule",
+        "body": "Anything that is a value, a code, a command or a printed mark is set in Courier Prime; anything that is a name or a sentence is Archivo. Never swap them.",
+        "section": "typography"
+      },
+      {
+        "name": "The Plain Label Rule",
+        "body": "Labels say what the thing is in everyday words (\"Search\", \"View design\", \"Copy file\", \"How to use\"). The pattern metaphor lives in the materials, not in vocabulary the visitor has to decode.",
+        "section": "typography"
+      },
+      {
+        "name": "The Outline, Not Shadow Rule",
+        "body": "Every object is a printed outline. State steps forward and thickens the line; nothing ever floats on a blur.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Still Counter Rule",
+        "body": "Under reduced motion the tissue does not unfold, envelopes do not lift and scrolling is instant.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do draw every object with the 2px print-ink outline on a flat paper fill and square corners.",
+      "Do keep notch red to one action per view plus the printed marks (pattern number, step numbers, list markers, notches).",
+      "Do set every measured value, hex code, command and band in Courier Prime, and every name and sentence in Archivo.",
+      "Do show only real values: measured brand colours, the real copy command, true counts and dates from the pattern's own data.",
+      "Do express state as depth: lift 8px and thicken the outline, on the expo-out curve (cubic-bezier(.16,1,.3,1)).",
+      "Do pink the bottom edge of every fabric swatch and colour chip.",
+      "Do use grainline blue for focus rings and guides only.",
+      "Do honour reduced motion: no unfold, no lift, instant scroll."
+    ],
+    "donts": [
+      "Don't cast shadows, blur backgrounds or add gradients beyond the counter's dot weave, the tissue's grid and the tape's ticks.",
+      "Don't round corners; the step badge is the only circle.",
+      "Don't add verification stamps, check counts, badges or seals; the band carries pattern number, collected date and colour count, nothing else.",
+      "Don't use archive or museum jargon in labels; say what the thing is.",
+      "Don't let brand colours tint Style Book's own frame, buttons or text.",
+      "Don't ship a dark mode; the counter is printed paper under daylight.",
+      "Don't add raster imagery, stock photos or brand assets; the world is drawn in CSS and inline SVG."
+    ]
+  }
+}

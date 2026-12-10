@@ -3,7 +3,7 @@ version: alpha
 name: CharlesKeith-design-analysis
 analyzedBy: Claude (extracted from the live site's stylesheets and computed styles)
 # Third-party analysis, not affiliated with Charles & Keith. A style reference only: do not reuse their logo, photography or name.
-source: "https://www.charleskeith.ae/ae-en (charleskeith.com redirects here), desktop 1920px, 2026-12-09. Pages scanned: homepage, /sale/bags (listing), one product page (Duo Quilted Chain Bucket Bag)"
+source: "Live site, desktop 1920px, 2026-12-09. Pages scanned: homepage, /sale/bags (listing), one product page (Duo Quilted Chain Bucket Bag)"
 sourceFiles: "css/global.css (5,472 rules; a customised Bootstrap 4 theme on Salesforce Commerce Cloud), css/homePage.css, css/searchRevamped.css (listing), css/detail.css (product page), inline styles"
 description: "A photography-first fashion storefront built on a customised Bootstrap 4 theme: near-black text on white, one dark-grey (#333) action color, Futura PT for every word, softly rounded 5px controls, square product imagery on flat light-grey tiles packed 3px apart, and a three-part red sale price as the only moment of color in the chrome. Red is reserved for SALE, sale prices and errors; everything else is neutral so the handbags and shoes carry the page."
 
@@ -250,9 +250,6 @@ None. Surfaces are flat.
 ### Principles
 Hierarchy comes from size steps between 15px and 32px and from weight (400 → 600 → 700). Display text is 600–700 and never light. Uppercase is used for UI chrome (navigation, buttons, footer headings, category labels), not for product names.
 
-### Note on Font Substitutes
-Futura PT needs an Adobe Fonts licence. **Jost** (Google Fonts, free) is a close geometric substitute; keep the same sizes and line heights.
-
 ## Layout
 
 ### Spacing System
@@ -413,7 +410,7 @@ The **category tile row** (four tall portraits on #ececec, 3px apart, small uppe
 
 ### Do
 - Keep chrome to `{colors.ink}` on `{colors.canvas}` and use `{colors.primary}` (#333), not pure black, for buttons.
-- Set everything in Futura PT (or Jost) at a 15px base; use uppercase for navigation, buttons and labels.
+- Set everything in Futura PT at a 15px base; use uppercase for navigation, buttons and labels.
 - Round controls at 5px and keep imagery square.
 - Pack image grids with 3px gaps; put product shots on flat light grey.
 - Show focus as a black border on inputs.
@@ -454,9 +451,9 @@ Product images keep a 3:4 ratio and scale with the grid column. Product names cl
 ## Iteration Guide
 
 1. Change values in the front matter first, then update the prose that references them. Prose should always point to tokens (`{colors.primary}`), never repeat a raw value that isn't also a token.
-2. Every value here was measured from charleskeith.ae on 2026-12-09. When you add or correct one, re-measure it from the live site (computed style or the stylesheet rule) and note which page it came from.
+2. Every value here was measured from the live site on 2026-12-09. When you add or correct one, re-measure it from the live site (computed style or the stylesheet rule) and note which page it came from.
 3. Keep the split between the two reds: `{colors.sale}` (#ff0000) for SALE and errors, `{colors.sale-discount}` (#cc0000) for prices.
-4. Update `preview.html` and `preview-dark.html` whenever a token changes.
+4. Update `preview.html` whenever a token changes.
 5. Validate after each edit:
    ```bash
    npx @google/design.md lint DESIGN.md
@@ -472,4 +469,4 @@ Product images keep a 3:4 ratio and scale with the grid column. Product names cl
 - **Listing title size:** it renders at 36px although `searchRevamped.css` declares 24px, so another rule overrides it. The token uses the rendered 36px.
 - **Third-party widgets:** the Tabby and Tamara pay-later boxes on the product page are styled by their providers and are not part of this system.
 - **Lint status:** `@google/design.md` 0.4.0 reports 0 errors and 6 warnings. Five warnings are colors with no component that uses them (`text-subtle`, `border-strong`, `success`, `warning`, `info`): they are real theme values, but no scanned page showed a component using them, so none was invented to silence the warning. The sixth is the site's own **In Stock badge**, #018447 on #e5f5e5, at 4.22:1, just under WCAG AA's 4.5:1 for small text; it is reproduced as measured.
-- **Dark mode:** the site has none. `preview-dark.html` only shows the real tokens on a dark page for contrast checking; it does not describe a real dark theme.
+- **Dark mode:** the site has none, so this file describes no dark theme.

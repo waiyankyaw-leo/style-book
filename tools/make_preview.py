@@ -177,6 +177,53 @@ def build(dark):
     <div style="{comp('shopping-strip')};text-transform:uppercase;margin-top:12px;display:flex;gap:15px;justify-content:center">New in <span style='color:{C['secondary']}'>|</span> Shoes <span style='color:{C['secondary']}'>|</span> Bags <span style='color:{C['secondary']}'>|</span> Wallets</div>
     """
 
+    # sample storefront built from the tokens (synthetic content, labelled)
+    def ph(label, ratio="1/1", tone=None):
+        return f"<div class='ph' style='aspect-ratio:{ratio};background:{tone or C['tile']}'><span>{esc(label)}</span></div>"
+    prods = [("Duo Quilted Chain Bucket Bag", "500.00", "350.00", "30% OFF"), ("Metallic Accent Tote", "420.00", None, None),
+             ("Stitch-Trim Shoulder Bag", "380.00", "266.00", "30% OFF"), ("Chunky Platform Loafers", "310.00", None, None)]
+    grid = ""
+    for name, was, now, off in prods:
+        price = (f"<span style=\"{comp('price')};text-decoration:line-through;color:{C['ink']}\">{was}</span> <span style=\"{comp('price-sale')}\">{now}</span> <span style=\"{comp('discount-label')}\">{off}</span>"
+                 if now else f"<span style=\"{comp('price')};color:{C['ink']}\">{was}</span>")
+        grid += f"<div>{ph('product photo')}<div style=\"{comp('product-tile')};text-align:center;color:{C['ink']}\"><div style=\"{tstyle('product-name')}\">{name}</div><div>{price}</div></div></div>"
+    cats = "".join(f"<div>{ph('category photo')}<div style=\"{tstyle('body')};text-transform:uppercase;text-align:center;padding-top:8px;color:{C['ink']}\">{c}</div></div>" for c in ("Shoulder bags", "Totes", "Heels", "Wallets"))
+    sample = f"""
+    <p class='note' style='margin-top:0'>Sample storefront assembled from this file's tokens. Product names, prices and photos are synthetic placeholders, not the brand's content.</p>
+    <div class='site' style="background:{C['canvas']};color:{C['ink']}">
+      <div style="{comp('announcement-bar')};display:flex;align-items:center;justify-content:center;text-align:center">Free standard delivery on orders over 350</div>
+      <div class='hdr' style="background:{C['canvas']};color:{C['ink']};box-shadow:0 3px 3px 0 rgba(0,0,0,.1);border:0;margin:0">
+        <span style="{comp('nav-link')};text-transform:uppercase">New in</span><span style="{comp('nav-link')};text-transform:uppercase">Bags</span><span style="{comp('nav-link')};text-transform:uppercase">Shoes</span>
+        <span style="{comp('nav-link-sale')};text-transform:uppercase;padding:0 10px">Sale</span>
+        <b style='flex:1;text-align:center;letter-spacing:3px;font-size:20px'>BRAND</b>
+        <span style='font-size:13px;color:{C['text-muted']}'>Search · Wishlist · Bag (0)</span>
+      </div>
+      <div class='hero' style="background:{C['tile']}">
+        <div class='herotext'><div style="{tstyle('hero-title')};text-transform:uppercase">The Weekend Edit</div>
+        <div style="{tstyle('body')};margin:8px 0 16px">New-season shoulder bags and loafers.</div>
+        <button class='b' style="{comp('button-primary')};border:1px solid {C['primary']};text-transform:uppercase">Shop now</button></div>
+        <span class='phlabel'>campaign photo</span>
+      </div>
+      <div class='sec'><div style="{tstyle('section-title')};text-align:center;text-transform:uppercase;margin-bottom:{S.get('heading-gap','18px')}">Shop by category</div><div class='g4' style='gap:{S.get('image-gap','3px')}'>{cats}</div></div>
+      <div class='sec'><div style="{tstyle('plp-title')};text-transform:uppercase">Sale / Bags</div>
+        <div style="display:flex;justify-content:space-between;border-top:1px solid {C['secondary']};border-bottom:1px solid {C['secondary']};padding:10px 0;margin:14px 0 18px;{tstyle('body')};color:{C['ink-nav']}"><span>FILTER</span><span style='color:{C['text-muted']}'>4 results</span><span>SORT BY: RECOMMENDED</span></div>
+        <div class='g4' style='column-gap:{S.get('image-gap','3px')};row-gap:30px'>{grid}</div></div>
+      <div class='sec pdp'>
+        <div class='g2' style='gap:{S.get('image-gap','3px')}'>{ph('product photo')}{ph('detail photo')}</div>
+        <div>
+          <div style="{tstyle('pdp-title')}">Duo Quilted Chain Bucket Bag - Black</div>
+          <div style='margin:8px 0 14px'><span style="{comp('price')};text-decoration:line-through;color:{C['ink']}">500.00</span> <span style="{comp('pdp-price-sale')}">350.00</span> <span style="{comp('discount-label')}">30% OFF</span></div>
+          <div style="{tstyle('body')};margin-bottom:8px">Colour: Black</div>
+          <div style='display:flex;gap:12px;margin-bottom:16px'><span class='dot ring' style="width:20px;height:20px;border-radius:{R['swatch']};background:#222;--ring:#000"></span><span class='dot' style="width:20px;height:20px;border-radius:{R['swatch']};background:#e8e0d0;border:1px solid {C['secondary']}"></span></div>
+          <span style="{comp('availability-in-stock')};text-transform:uppercase;display:inline-flex;align-items:center;gap:4px"><i style='width:5px;height:5px;border-radius:50%;background:currentColor'></i>In stock</span>
+          <button class='b' style="{comp('button-primary')};border:1px solid {C['primary']};width:100%;text-transform:uppercase;margin-top:16px">Add to bag</button>
+          <div style="{tstyle('accordion-title')};border-top:1px solid {C['secondary']};border-bottom:1px solid {C['secondary']};padding:12px 0;margin-top:20px;display:flex;justify-content:space-between">Details <span>+</span></div>
+        </div>
+      </div>
+      <div class='foot' style="background:{C['surface-soft']}">
+        {''.join(f"<div><div style=\"{tstyle('footer-heading')};margin-bottom:10px\">{h}</div><div style=\"{tstyle('body')};color:{C['ink-nav']};line-height:2\">{l}</div></div>" for h,l in (("Customer care","Contact us<br>Shipping<br>Returns"),("About","Our story<br>Careers<br>Stores"),("Newsletter","Sign up for new arrivals")))}
+      </div>
+    </div>"""
     note = ("<p class='note'><b>Dark preview.</b> The real site has no dark theme. This page keeps every real token and "
             "only swaps the page surface and default text so contrast can be checked. The Components section sits on a light panel because every component token is a light-theme value.</p>") if dark else ""
 
@@ -208,27 +255,56 @@ code{{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:var
 .crow{{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start}}
 .b{{font-family:inherit}}
 .inp{{display:inline-flex;align-items:center;justify-content:flex-start !important}}
-.tile{{width:230px}} .img{{height:306px;display:flex;align-items:center;justify-content:center;color:#888;font-size:12px}}
+.tile{{width:230px}} .img{{height:306px;display:flex;align-items:center;justify-content:center;color:#5c5c5c;font-size:12px}}
 .hdr{{display:flex;align-items:center;gap:6px;padding:0 20px;height:48px;margin-top:10px;border:1px solid var(--line)}}
 .panel{{background:{C['canvas']};color:{C['ink']};padding:8px 24px 28px;border-radius:5px;border:1px solid var(--line)}}
 .panel h3{{color:{C['ink']}}}
+.site{{border:1px solid var(--line);overflow:hidden}}
+.ph{{display:flex;align-items:center;justify-content:center;color:#5c5c5c;font-size:12px;width:100%}}
+.hero{{position:relative;min-height:420px;display:flex;align-items:flex-end;padding:48px}}.herotext{{background:{C['canvas']};padding:28px 32px;max-width:420px}}.phlabel{{position:absolute;top:16px;right:20px;color:#5c5c5c;font-size:12px}}
+.sec{{padding:40px 28px}}.g4{{display:grid;grid-template-columns:repeat(4,1fr)}}.g2{{display:grid;grid-template-columns:1fr 1fr}}
+.pdp{{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:start}}
+.foot{{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:36px 28px}}
+@media(max-width:760px){{.trow{{grid-template-columns:1fr;gap:4px}}.sprow{{grid-template-columns:110px 60px 1fr}}main{{padding:24px 14px 60px}}.tile{{width:100%}}.sw-row{{grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}}.g4{{grid-template-columns:1fr 1fr}}.pdp{{grid-template-columns:1fr}}.foot{{grid-template-columns:1fr}}.hero{{padding:20px;min-height:340px}}.hdr span:not(:last-child){{display:none}}}}
+.topnav{{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}}
+.topnav .in{{max-width:1180px;margin:0 auto;padding:0 24px;height:64px;display:flex;align-items:center;gap:18px}}
+.topnav .wm{{font-weight:700;font-size:17px;letter-spacing:.04em;text-transform:uppercase;color:var(--fg);text-decoration:none;white-space:nowrap}}
+.topnav .chip-gh{{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:{R['base']};padding:4px 9px;font-size:12px;color:var(--muted);text-decoration:none;white-space:nowrap}}
+.topnav .chip-gh:hover{{color:var(--fg);border-color:var(--fg)}}
+.topnav .links{{display:flex;gap:26px;margin:0 auto;overflow-x:auto;scrollbar-width:none}}
+.topnav .links a{{color:var(--fg);text-decoration:none;font-size:15px;white-space:nowrap;padding:6px 0;border-bottom:2px solid transparent}}
+.topnav .links a:hover,.topnav .links a.on{{border-bottom-color:currentColor}}
+.topnav .cta{{text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center}}
+h2{{scroll-margin-top:84px}}
+h2 .n{{color:var(--muted);font-weight:400;letter-spacing:.06em}}
+@media(max-width:760px){{.topnav .in{{flex-wrap:wrap;height:auto;padding:10px 14px;gap:10px}}.topnav .chip-gh{{display:none}}.topnav .links{{order:3;width:100%;gap:20px;margin:0}}.topnav .cta{{margin-left:auto}}}}
 .dot.ring{{position:relative}}
 .dot.ring::after{{content:"";position:absolute;inset:-2px;border:2px solid var(--ring);border-radius:50%}}
 </style></head>
-<body><main>
+<body><nav class="topnav" aria-label="Sections"><div class="in">
+<a class="wm" href="#top">Charles &amp; Keith</a>
+<a class="chip-gh" href="https://github.com/waiyankyaw-leo/style-book" target="_top"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>style-book</a>
+<div class="links"><a href="#colors">Colors</a><a href="#typography">Typography</a><a href="#layout">Layout</a><a href="#components">Components</a><a href="#sample">Sample</a></div>
+<a class="cta" href="index.html#apply" target="_top" style="{comp('button-primary')};background:{C['canvas'] if dark else C['primary']};color:{C['ink'] if dark else C['on-primary']};text-transform:uppercase">Use this design</a>
+</div></nav><main id="top">
 <h1>Charles &amp; Keith Analysis</h1>
-<p class="lead">Design tokens from <code>DESIGN.md</code> · measured from charleskeith.ae on 2026-12-09 · third-party analysis, not affiliated.</p>
-<p class="lead">Font: Futura PT (Adobe Fonts, licensed). This page shows <b>Jost</b>, a free close match, when Futura PT isn't installed.</p>
+<p class="lead">Design tokens from <code>DESIGN.md</code> · third-party analysis, not affiliated.</p>
+<p class="lead">Font: Futura PT.</p>
 {note}
-<h2>Colors</h2>{sw}
-<h2>Typography</h2>{tr}
-<h2>Rounded</h2><div class="rad-grid">{rr}</div>
-<h2>Spacing</h2>{sp}
-<h2>Components</h2><div class="panel">{comps}</div>
-</main></body></html>"""
+<h2 id="colors"><span class="n">01 —</span> Colors</h2>{sw}
+<h2 id="typography"><span class="n">02 —</span> Typography</h2>{tr}
+<h2 id="layout"><span class="n">03 —</span> Layout</h2><h3>Spacing</h3>{sp}<h3>Rounded</h3><div class="rad-grid">{rr}</div>
+<h2 id="components"><span class="n">04 —</span> Components</h2><div class="panel">{comps}</div>
+<h2 id="sample"><span class="n">05 —</span> Sample page</h2>{sample}
+</main>
+<script>const L=[...document.querySelectorAll('.topnav .links a')],M={{}};
+const io=new IntersectionObserver(es=>es.forEach(e=>{{if(!e.isIntersecting)return;const id=M[e.target.id]||e.target.id;L.forEach(a=>a.classList.toggle('on',a.hash==='#'+id))}}),{{rootMargin:'-90px 0px -70% 0px'}});
+document.querySelectorAll('main h2[id]').forEach(h=>io.observe(h));
+if(window.top!==window){{L.forEach(a=>a.addEventListener('click',e=>{{const t=document.querySelector(a.hash);if(!t)return;e.preventDefault();try{{const f=window.frameElement.getBoundingClientRect();window.parent.scrollTo({{top:window.parent.scrollY+f.top+t.getBoundingClientRect().top-80,behavior:'smooth'}})}}catch(_){{t.scrollIntoView()}}}}))}}</script>
+</body></html>"""
 
 
 outdir.mkdir(parents=True, exist_ok=True)
-for name, dark in (("preview.html", False), ("preview-dark.html", True)):
+for name, dark in (("preview.html", False),):
     (outdir / name).write_text(build(dark), encoding="utf-8")
     print("wrote", outdir / name)

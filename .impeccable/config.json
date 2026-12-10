@@ -1,0 +1,135 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "designs/charleskeith/preview.html"
+        ],
+        "createdAt": "2026-12-10T06:04:36.860Z",
+        "reason": "agent decided: this preview renders the scanned brand's measured tokens verbatim (documentation of a third-party site); altering them would falsify the specimen"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "designs/charleskeith/preview.html"
+        ],
+        "createdAt": "2026-12-10T06:04:36.970Z",
+        "reason": "agent decided: this preview renders the scanned brand's measured tokens verbatim (documentation of a third-party site); altering them would falsify the specimen"
+      },
+      {
+        "rule": "tiny-text",
+        "value": "*",
+        "files": [
+          "designs/charleskeith/preview.html"
+        ],
+        "createdAt": "2026-12-10T06:04:37.090Z",
+        "reason": "agent decided: this preview renders the scanned brand's measured tokens verbatim (documentation of a third-party site); altering them would falsify the specimen"
+      },
+      {
+        "rule": "undersized-ui-text",
+        "value": "*",
+        "files": [
+          "designs/charleskeith/preview.html"
+        ],
+        "createdAt": "2026-12-10T06:04:37.213Z",
+        "reason": "agent decided: this preview renders the scanned brand's measured tokens verbatim (documentation of a third-party site); altering them would falsify the specimen"
+      },
+      {
+        "rule": "design-system-color",
+        "value": "*",
+        "files": [
+          "designs/charleskeith/preview.html"
+        ],
+        "createdAt": "2026-12-10T06:04:37.341Z",
+        "reason": "agent decided: this preview renders the scanned brand's measured tokens verbatim (documentation of a third-party site); altering them would falsify the specimen"
+      },
+      {
+        "rule": "design-system-radius",
+        "value": "*",
+        "files": [
+          "designs/charleskeith/preview.html"
+        ],
+        "createdAt": "2026-12-10T06:04:37.466Z",
+        "reason": "agent decided: this preview renders the scanned brand's measured tokens verbatim (documentation of a third-party site); altering them would falsify the specimen"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "designs/charleskeith/preview-dark.html"
+        ],
+        "createdAt": "2026-12-10T06:04:37.582Z",
+        "reason": "agent decided: this preview renders the scanned brand's measured tokens verbatim (documentation of a third-party site); altering them would falsify the specimen"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "designs/charleskeith/preview-dark.html"
+        ],
+        "createdAt": "2026-12-10T06:04:37.702Z",
+        "reason": "agent decided: this preview renders the scanned brand's measured tokens verbatim (documentation of a third-party site); altering them would falsify the specimen"
+      },
+      {
+        "rule": "tiny-text",
+        "value": "*",
+        "files": [
+          "designs/charleskeith/preview-dark.html"
+        ],
+        "createdAt": "2026-12-10T06:04:37.827Z",
+        "reason": "agent decided: this preview renders the scanned brand's measured tokens verbatim (documentation of a third-party site); altering them would falsify the specimen"
+      },
+      {
+        "rule": "undersized-ui-text",
+        "value": "*",
+        "files": [
+          "designs/charleskeith/preview-dark.html"
+        ],
+        "createdAt": "2026-12-10T06:04:37.945Z",
+        "reason": "agent decided: this preview renders the scanned brand's measured tokens verbatim (documentation of a third-party site); altering them would falsify the specimen"
+      },
+      {
+        "rule": "design-system-color",
+        "value": "*",
+        "files": [
+          "designs/charleskeith/preview-dark.html"
+        ],
+        "createdAt": "2026-12-10T06:04:38.062Z",
+        "reason": "agent decided: this preview renders the scanned brand's measured tokens verbatim (documentation of a third-party site); altering them would falsify the specimen"
+      },
+      {
+        "rule": "design-system-radius",
+        "value": "*",
+        "files": [
+          "designs/charleskeith/preview-dark.html"
+        ],
+        "createdAt": "2026-12-10T06:04:38.182Z",
+        "reason": "agent decided: this preview renders the scanned brand's measured tokens verbatim (documentation of a third-party site); altering them would falsify the specimen"
+      },
+      {
+        "rule": "organic-clip-path",
+        "value": "*",
+        "files": [
+          "designs/*/index.html",
+          "index.html"
+        ],
+        "createdAt": "2026-12-10T06:36:25.176Z",
+        "reason": "agent decided: the 16-vertex polygon is a regular pinking-shears zigzag (fabric swatch edge), repeating geometry, not an organic contour or a replaced photo"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "designs/charleskeith/index.html"
+        ],
+        "createdAt": "2026-12-10T06:52:27.651Z",
+        "reason": "agent decided: false positive; rendered sizes measured in Chromium are h1 66px/800 vs body 16-18px (4x); the static parser reads every role as 16px"
+      }
+    ]
+  }
+}

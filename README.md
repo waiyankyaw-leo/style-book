@@ -1,4 +1,4 @@
-# Stylebook · DESIGN.md library
+# Style Book · DESIGN.md library
 
 **Website:** https://waiyankyaw-leo.github.io/style-book/ (after GitHub Pages is turned on)
 
@@ -20,7 +20,7 @@ Design systems extracted from real websites as `DESIGN.md` files (Google Stitch 
 
 ## Designs
 
-- [Charles & Keith](designs/charleskeith/DESIGN.md): Fashion & Retail, scanned 2026-12-10, 82 of 82 live checks passed, lint 0 errors
+- [Charles & Keith](designs/charleskeith/DESIGN.md): Fashion & Retail, scanned 2026-12-09
 
 ## Use a design
 

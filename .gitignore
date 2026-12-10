@@ -2,3 +2,8 @@ tools/_head.tmp
 shots/
 __pycache__/
 node_modules/
+.claude/
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/hook.cache.json
