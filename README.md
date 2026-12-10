@@ -7,7 +7,7 @@
 <strong>Real design systems as DESIGN.md files, measured from live websites.</strong>
 <br /><br />
 
-![DESIGN.md count](https://img.shields.io/badge/DESIGN.md%20count-4-c9a877?style=classic)
+![DESIGN.md count](https://img.shields.io/badge/DESIGN.md%20count-5-c9a877?style=classic)
 [![Last update](https://img.shields.io/github/last-commit/waiyankyaw-leo/style-book?label=Last%20update&style=classic)](https://github.com/waiyankyaw-leo/style-book/commits/main)
 ![Free](https://img.shields.io/badge/price-free-2f7d4f?style=classic)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2f5d8a?style=classic)](LICENSE)
@@ -51,6 +51,10 @@ A plain-text design system that AI agents read to build consistent UI. It is jus
 ### Media & Consumer Tech
 
 - [**TikTok**](design-md/tiktok/DESIGN.md) · Short-form video platform. Video-first grids, quiet controls, pink-red actions.
+
+### Gaming & Entertainment
+
+- [**Nintendo**](design-md/nintendo/DESIGN.md) · Game and console maker. Red buttons, illustrated game cards, compact filters.
 
 ## What's inside each DESIGN.md
 
