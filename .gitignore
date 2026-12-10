@@ -1,0 +1,4 @@
+tools/_head.tmp
+shots/
+__pycache__/
+node_modules/

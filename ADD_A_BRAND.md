@@ -1,0 +1,17 @@
+# Adding a brand
+
+1. **Scan the site** (real values only: stylesheets + computed styles in a browser). Write `designs/<slug>/DESIGN.md` in the same format as `designs/charleskeith/DESIGN.md`.
+2. **Add `designs/<slug>/meta.json`:**
+   ```json
+   {"title": "Brand Name", "category": "Fashion & Retail", "source": "https://...", "scanned": "YYYY-MM-DD", "verified": "what you checked"}
+   ```
+3. **Lint and check references:**
+   ```
+   node tools/lint.mjs <folder with node_modules/@google/design.md> designs/<slug>/DESIGN.md
+   python tools/refs.py designs/<slug>/DESIGN.md
+   ```
+4. **Generate previews:** `python tools/make_preview.py designs/<slug>/DESIGN.md designs/<slug>`
+5. **Verify against the live site:** copy `designs/charleskeith/checks/verify_live.py` to `designs/<slug>/checks/` and change its URLs, selectors and CHECKS list. Run it until every check passes.
+6. **Build the site:** `python tools/build_site.py` (adds the brand to the gallery automatically).
+
+Rules: every value measured, nothing guessed; list what you could not measure under Known Gaps; never click consent buttons on the scanned site.
