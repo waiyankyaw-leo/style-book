@@ -166,21 +166,43 @@ def gallery(items):
 <ol class="use"><li><b>Pick a pattern</b> from the rack below.</li><li><b>Cut it:</b> copy one command into your project folder.<code>curl -fsSL …/designs/&lt;brand&gt;/DESIGN.md -o DESIGN.md</code></li><li><b>Ask your AI tool</b> to build with it.</li></ol>
 <div class="cut"><a class="btn" href="#patterns">{SCISSORS}<span>Browse patterns</span></a><a class="btn ghost" href="{REPO}/blob/main/ADD_A_BRAND.md">Add a brand</a></div></div>
 </div>{anatomy()}</section>"""
+    # The rack: compact cards that scale to hundreds of patterns, with category filters, sort and Show more.
+    order = sorted(items, key=lambda it: (it[2].get("scanned", ""), it[2]["title"].lower()), reverse=True)
+    cats = {}
+    for _, _, meta, _ in items:
+        cats[meta["category"]] = cats.get(meta["category"], 0) + 1
     cells = ""
-    for acc, d, meta, fm in items:
-        cells += f"""<a class="env" href="designs/{d.name}/index.html" data-s="{E((meta['title'] + ' ' + meta['category']).lower())}">
-{band(acc, meta, fm)}<div class="nm">{E(meta['title'])}</div><p class="meta">{E(meta['category'])}</p>{swatches(fm, 7)}<span class="open">View design</span></a>"""
-    cells += f"""<div class="env empty" data-empty><div class="band"><span>Add a pattern</span></div><div class="nm">Your brand here</div>
-<p>Know a site worth measuring? <a href="{REPO}/issues/new?title=Pattern%20request%3A%20">Propose it</a> or <a href="{REPO}/blob/main/ADD_A_BRAND.md">add it yourself</a>.</p></div>"""
+    for acc, d, meta, fm in order:
+        date = E(meta.get("scanned", ""))
+        cells += (f'<a class="env card" href="designs/{d.name}/index.html" data-s="{E((meta["title"] + " " + meta["category"]).lower())}" '
+                  f'data-cat="{E(meta["category"])}" data-date="{date}" data-name="{E(meta["title"].lower())}">'
+                  f'<div class="band"><span><b>DESIGN.md</b></span><span>{date}</span></div>'
+                  f'<div class="nm" title="{E(meta["title"])}">{E(meta["title"])}</div><p class="meta">{E(meta["category"])}</p>{swatches(fm, 6)}</a>')
+    cells += (f'<div class="env card empty" data-empty><div class="band"><span>Add a pattern</span></div><div class="nm">Your brand here</div>'
+              f'<p>Know a site worth measuring? <a href="{REPO}/issues/new?title=Pattern%20request%3A%20">Propose it</a> or '
+              f'<a href="{REPO}/blob/main/ADD_A_BRAND.md">add it yourself</a>.</p></div>')
     n = len(items)
-    inner = hero + f"""<section id="patterns" aria-label="All patterns"><div class="rackhead"><h2>All patterns <span style="font:15px var(--type)">· {n} on the rack</span></h2>
-<div class="index"><label for="q">Search</label><input id="q" type="search" placeholder="Brand or category" autocomplete="off"></div></div>
-<div class="rack">{cells}</div><p class="none" id="none" hidden>No pattern matches that search.</p></section>
+    chips = f'<button type="button" data-cat="" aria-pressed="true">All <span>{n}</span></button>' + "".join(
+        f'<button type="button" data-cat="{E(c)}" aria-pressed="false">{E(c)} <span>{k}</span></button>' for c, k in sorted(cats.items()))
+    inner = hero + f"""<section id="patterns" aria-label="All patterns"><div class="rackhead"><h2>All patterns <span class="count" id="count">· {n} on the rack</span></h2>
+<div class="finder"><div class="index"><label for="q">Search</label><input id="q" type="search" placeholder="Brand or category" autocomplete="off"></div>
+<div class="sort" role="group" aria-label="Sort"><span>Sort</span><button type="button" data-sort="new" aria-pressed="true">Newest</button><button type="button" data-sort="az" aria-pressed="false">A–Z</button></div></div></div>
+<div class="filters"><div class="seg chips" role="group" aria-label="Category">{chips}</div></div>
+<div class="rack" id="rack">{cells}</div><p class="none" id="none" hidden>No pattern matches that search.</p>
+<div class="more"><button class="btn" type="button" id="more" hidden>Show more</button></div></section>
 <section id="how"><h2>How it works</h2><div class="steps">
 <div><b>1</b><h3>Collected</h3><p>The live site is opened in a real browser. Stylesheets and computed styles are read on the home, listing and product pages.</p></div>
 <div><b>2</b><h3>Measured</h3><p>Colors, type, spacing, radii and components are written into DESIGN.md in Google's format, with what was not measured listed as gaps.</p></div>
 <div><b>3</b><h3>Applied</h3><p>Copy the file into your project and ask your AI coding tool to follow it. Each brand page has the exact commands.</p></div></div></section>"""
-    script = """<script>const q=document.getElementById('q');q.oninput=()=>{const v=q.value.toLowerCase().trim();let n=0;document.querySelectorAll('a.env[data-s]').forEach(c=>{const m=c.dataset.s.includes(v);c.hidden=!m;n+=m});document.querySelectorAll('[data-empty]').forEach(c=>c.hidden=!!v);document.getElementById('none').hidden=n>0};</script>"""
+    script = """<script>(()=>{const $=i=>document.getElementById(i),q=$('q'),rack=$('rack'),more=$('more'),none=$('none'),count=$('count');
+const cards=[...rack.querySelectorAll('a.card')],empty=rack.querySelector('[data-empty]'),chips=[...document.querySelectorAll('.chips button')],PAGE=24;let cat='',limit=PAGE;
+function apply(){const v=q.value.toLowerCase().trim(),az=document.querySelector('.sort [aria-pressed=true]').dataset.sort==='az';
+cards.sort((a,b)=>az?a.dataset.name.localeCompare(b.dataset.name):(b.dataset.date.localeCompare(a.dataset.date)||a.dataset.name.localeCompare(b.dataset.name))).forEach(c=>rack.insertBefore(c,empty));
+let m=0;cards.forEach(c=>{const ok=(!cat||c.dataset.cat===cat)&&c.dataset.s.includes(v);if(ok)m++;c.hidden=!ok||m>limit});
+empty.hidden=!!(v||cat)||m>limit;more.hidden=m<=limit;none.hidden=m>0;
+count.textContent=(v||cat)?'· '+m+' of '+cards.length+' match':'· '+cards.length+' on the rack'}
+q.oninput=()=>{limit=PAGE;apply()};document.querySelectorAll('.sort button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.sort button').forEach(x=>x.setAttribute('aria-pressed',x===b));apply()});more.onclick=()=>{limit+=PAGE;apply()};
+chips.forEach(b=>b.onclick=()=>{cat=b.dataset.cat;chips.forEach(x=>x.setAttribute('aria-pressed',x===b));limit=PAGE;apply()});apply()})();</script>"""
     (ROOT / "index.html").write_text(shell(f"{site['name']} · design systems measured from live websites", site["tagline"], inner, script, 0), encoding="utf-8")
 
 items = []

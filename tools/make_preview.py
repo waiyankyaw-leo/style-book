@@ -14,8 +14,20 @@ fm = yaml.safe_load(text.split("---", 2)[1])
 C, T, R, S, K = fm["colors"], fm["typography"], fm["rounded"], fm["spacing"], fm["components"]
 esc = html.escape
 # brand-specific component samples live in tools/samples/<folder>.py; everything else on the page is generic
-_spec = importlib.util.spec_from_file_location("brand_samples", pathlib.Path(__file__).parent / "samples" / f"{outdir.name}.py")
-B = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(B)
+_sp = pathlib.Path(__file__).parent / "samples" / f"{outdir.name}.py"
+if _sp.exists():
+    _spec = importlib.util.spec_from_file_location("brand_samples", _sp)
+    B = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(B)
+else:  # a new brand with no samples file yet: every component token is drawn as a labelled sample
+    import types
+    _fam = next(iter(T.values()), {}).get("fontFamily", "")
+    def _parts(comp, tstyle, C, R, S, esc):
+        cells = "".join(f"<div style='display:flex;flex-direction:column;gap:6px;min-width:0'><div style=\"{comp(k)};min-height:36px;display:flex;align-items:center;padding:{K[k].get('padding', '8px 12px')}\">{esc(k.replace('-', ' ').capitalize())}</div><code>{esc(k)}</code></div>" for k in K)
+        return {"comps": f"<h3>Components</h3><div class='crow' style='display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))'>{cells}</div>",
+                "sample": "", "sections": [("buttons", "Components", "Components")]}
+    B = types.SimpleNamespace(FONT_LABEL=_fam or "Not recorded", FONT_STACK=(f"'{_fam}'," if _fam else "") + "Arial,sans-serif",
+                              FONT_CSS="", TYPE_SAMPLES=(TITLE_RAW := json.loads(_mp.read_text(encoding="utf-8")).get("title", outdir.name) if _mp.exists() else outdir.name, "The quick brown fox", "Label and caption"),
+                              UPPER=False, parts=_parts)
 BRAND_PARTS = B.parts
 def role(*ks):
     """First colour token that exists: brands name the same job differently (ink vs text)."""
@@ -88,6 +100,20 @@ def tstyle(name):
     if "letterSpacing" in t:
         parts.append(f"letter-spacing:{t['letterSpacing']}")
     return ";".join(parts)
+
+
+def generic_intro(comp, f):
+    """Intro for a brand whose samples file has no hero(): its largest type style, its primary button and its
+    own surfaces and lines, so every new brand opens in its own look before anyone writes a custom hero."""
+    big = max(T, key=lambda k: float(str(T[k].get("fontSize", "0")).replace("px", "") or 0))
+    btn = comp("button-primary") if "button-primary" in K else f"background:{C.get('primary', INK)};color:{C.get('on-primary', '#fff')};padding:10px 16px"
+    rows = [("Collected", f["scanned"]), ("Font", B.FONT_LABEL), ("Theme", f["theme"].capitalize() + (f"; {f['other']} theme behind the sun/moon icon above" if f["other"] else "") if f["theme"] else "Single theme"),
+            ("Inside", f"{f['colors']} colors, {f['type']} type styles, {f['components']} components"), ("Not measured", "Listed under Known Gaps in the file")]
+    facts = "".join(f"<div style='display:flex;gap:16px;padding:12px 0;border-bottom:1px solid {LINE}'><span style='width:120px;flex:none;color:{MUTED}'>{a}</span><span>{b}</span></div>" for a, b in rows)
+    return (f"<header class='phero' style='padding:32px 0 8px'><div><div style=\"{tstyle(big)};color:{INK}\">{f['title']}</div>"
+            f"<p style='font-size:18px;color:{INK};margin:12px 0 24px'>Every colour, type style and component in the file, drawn with the brand's own tokens.</p>"
+            f"<a href='index.html#apply' target='_top' class='b' style=\"{btn};text-decoration:none\">Use this design</a></div>"
+            f"<div style='border-top:1px solid {LINE}'>{facts}</div></header>")
 
 
 def build(dark, theme_label=""):
@@ -220,7 +246,7 @@ def build(dark, theme_label=""):
     section("radius", "Border Radius Scale", f"<div class='rad-grid'>{rr}</div>")
     if ev: section("elevation", "Elevation &amp; Depth".replace("&amp;", "&"), f"<div class='evgrid'>{ev}</div>")
     if bp_table: section("responsive", "Responsive Behavior", bp_table, "Responsive")
-    section("sample", "Sample Page", sample, "Sample")
+    if sample: section("sample", "Sample Page", sample, "Sample")
     body = "\n".join(blocks)
     navlinks = "".join(f"<a href='#{a}'>{esc(b)}</a>" for a, b in nav)
 
@@ -250,8 +276,7 @@ def build(dark, theme_label=""):
     if hasattr(B, "hero"):
         INTRO = B.hero(comp, tstyle, C, R, S, esc, facts)
     else:
-        INTRO = (f'<h1>{TITLE} Analysis</h1><p class="lead">Design tokens from <code>DESIGN.md</code>.</p><p class="lead">Font: {B.FONT_LABEL}.</p>'
-                 + (f'<p class="lead">Theme: {theme_now}. The site also ships a {OTHER} theme; switch with the sun/moon icon above the preview.</p>' if theme_label else ""))
+        INTRO = generic_intro(comp, facts)
     note = ("<p class='note'><b>Dark preview.</b> The real site has no dark theme. This page keeps every real token and "
             "only swaps the page surface and default text so contrast can be checked. The Components section sits on a light panel because every component token is a light-theme value.</p>") if dark else ""
 
@@ -293,10 +318,10 @@ code{{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:var
 .site{{border:1px solid var(--line);overflow:hidden}}
 .ph{{display:flex;align-items:center;justify-content:center;color:#5c5c5c;font-size:12px;width:100%}}
 .hero{{position:relative;min-height:420px;display:flex;align-items:flex-end;padding:48px}}.herotext{{background:{C['canvas']};padding:28px 32px;max-width:420px}}.phlabel{{position:absolute;top:16px;right:20px;color:#5c5c5c;font-size:12px}}
-.bnhero{{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:start;padding:56px 28px}}@media(max-width:1000px){{.bnhero{{grid-template-columns:1fr}}}}@media(max-width:760px){{.cn{{display:none}}}}.sec{{padding:40px 28px}}.g4{{display:grid;grid-template-columns:repeat(4,1fr)}}.g2{{display:grid;grid-template-columns:1fr 1fr}}
+.ckacc summary::-webkit-details-marker{{display:none}}.ckacc[open] summary span{{transform:rotate(45deg)}}.ckacc summary span{{transition:transform .2s}}.ckban{{padding:32px}}@media(max-width:760px){{.ckban{{padding:14px;min-height:0 !important}}}}.phero{{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:start;padding:56px 28px}}@media(max-width:1000px){{.phero{{grid-template-columns:1fr}}}}@media(max-width:760px){{.cn{{display:none}}}}.sec{{padding:40px 28px}}.g4{{display:grid;grid-template-columns:repeat(4,1fr)}}.g2{{display:grid;grid-template-columns:1fr 1fr}}
 .pdp{{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:start}}
 .foot{{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:36px 28px}}
-@media(max-width:760px){{.navl{{display:none}}.bnhero{{grid-template-columns:1fr;padding:32px 16px}}.hn{{font-size:32px !important;line-height:1.15 !important}}.tgrid.two{{grid-template-columns:1fr}}.trow{{grid-template-columns:1fr;gap:2px}}.sprow{{grid-template-columns:110px 60px 1fr}}main{{padding:24px 14px 60px}}.tile{{width:100%}}.sw-row{{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}}.g4{{grid-template-columns:1fr 1fr}}.pdp{{grid-template-columns:1fr}}.foot{{grid-template-columns:1fr}}.hero{{padding:20px;min-height:340px}}.hdr span:not(:last-child){{display:none}}}}
+@media(max-width:760px){{.navl{{display:none}}.phero{{grid-template-columns:1fr;padding:32px 16px}}.hn{{font-size:32px !important;line-height:1.15 !important}}.tgrid.two{{grid-template-columns:1fr}}.trow{{grid-template-columns:1fr;gap:2px}}.sprow{{grid-template-columns:110px 60px 1fr}}main{{padding:24px 14px 60px}}.tile{{width:100%}}.sw-row{{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}}.g4{{grid-template-columns:1fr 1fr}}.pdp{{grid-template-columns:1fr}}.foot{{grid-template-columns:1fr}}.hero{{padding:20px;min-height:340px}}.hdr span:not(:last-child){{display:none}}}}
 .topnav{{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}}
 .topnav .in{{max-width:1180px;margin:0 auto;padding:0 24px;height:64px;display:flex;align-items:center;gap:18px}}
 .topnav .wm{{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:17px;letter-spacing:.04em;{UP}color:var(--fg);text-decoration:none;white-space:nowrap}}

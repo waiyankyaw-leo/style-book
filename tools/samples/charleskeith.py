@@ -131,3 +131,37 @@ def parts(comp, tstyle, C, R, S, esc):
                 ("sale", "Sale Price Group", "Sale price group"), ("swatches", "Swatches & Badges", "Swatches &amp; badges"),
                 ("tile", "Product Tile", "Product tile"), ("header", "Header & Strips", "Header &amp; strips")]
     return {"comps": comps, "sample": sample, "sections": sections}
+
+
+def hero(comp, tstyle, C, R, S, esc, f):
+    """The preview's intro, laid out like the storefront: the announcement bar, a campaign banner with the
+    capital hero title and the shop's two button styles, and the product page's accordion for the facts. Our words."""
+    def row(title, body, open_=False):
+        return (f"<details{' open' if open_ else ''} class='ckacc' style=\"border-bottom:1px solid {C['secondary']}\">"
+                f"<summary style=\"{comp('accordion-title')};display:flex;justify-content:space-between;align-items:center;padding:14px 0;cursor:pointer;list-style:none\">{title}<span aria-hidden='true'>+</span></summary>"
+                f"<p style=\"{tstyle('body')};color:{C['ink']};margin:0 0 14px\">{body}</p></details>")
+    facts = (row("Collected", f"{f['scanned']}", True)
+             + row("Font", "Futura PT sets every word, from the largest campaign title to the smallest badge.")
+             + row("Theme", "Light only. The storefront has no dark theme.")
+             + row("What is inside", f"{f['colors']} colors, {f['type']} type styles and {f['components']} components.")
+             + row("Not measured", "Listed under Known Gaps at the end of the file."))
+    return f"""<header style="margin:0 0 8px">
+  <div style="{comp('announcement-bar')};display:flex;align-items:center;justify-content:center;text-align:center;height:auto;min-height:40px;padding:8px 16px">Every colour, type style and component, in one DESIGN.md</div>
+  <div class='phero' style="padding:28px 0 0">
+    <div class='ckban' style="background:{C['tile']};min-height:420px;display:flex;align-items:flex-end">
+      <div style="background:{C['canvas']};padding:28px 32px;max-width:440px">
+        <div style="{tstyle('hero-title-lg')};text-transform:uppercase;color:{C['ink']}">{f['title']}</div>
+        <div style="{tstyle('h5')};text-transform:uppercase;color:{C['ink']};margin:4px 0 14px">Design analysis</div>
+        <p style="{tstyle('body')};color:{C['ink']};margin:0 0 20px">The storefront's colours, type and components, drawn with its own tokens.</p>
+        <div style='display:flex;gap:10px;flex-wrap:wrap'>
+          <a href='index.html#apply' target='_top' class='b' style="{comp('button-primary')};border:1px solid {C['primary']};text-transform:uppercase;text-decoration:none">Use this design</a>
+          <a href='#sample' class='b' style="{comp('button-outline')};border:1px solid {C['primary']};text-transform:uppercase;text-decoration:none;display:inline-flex;align-items:center">See it together</a>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div style="{comp('section-title')};text-transform:uppercase;border-bottom:1px solid {C['secondary']};padding-bottom:8px">About this file</div>
+      {facts}
+    </div>
+  </div>
+</header>"""

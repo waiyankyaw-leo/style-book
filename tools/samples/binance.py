@@ -94,7 +94,7 @@ def parts(comp, tstyle, C, R, S, esc):
         <span style='margin-left:auto'></span>
         <button class='b' style="{comp('button-secondary-sm')};border:0">Log In</button><button class='b' style="{comp('button-primary-sm')};border:0">Sign Up</button>
       </div>
-      <div class='bnhero'>
+      <div class='phero'>
         <div>
           <div class='hn' style="{tstyle('hero-number')};color:{C['brand-yellow']}">120,000,000</div>
           <div class='hn' style="{tstyle('hero-number')}">USERS TRUST US</div>
@@ -145,7 +145,7 @@ def hero(comp, tstyle, C, R, S, esc, f):
         return (f"<div style='text-align:center'>"
                 f"<div style=\"{tstyle('section-title')};font-weight:700;line-height:1;color:{C['brand-yellow']}\">{n}</div>"
                 f"<div style=\"{tstyle('button')};color:{C['brand-yellow']}\">{label}</div></div>")
-    return f"""<header class='bnhero' style="padding:32px 0 8px">
+    return f"""<header class='phero' style="padding:32px 0 8px">
   <div>
     <div class='hn' style="{tstyle('hero-number')};color:{C['brand-yellow']}">{f['colors']}</div>
     <div class='hn' style="{tstyle('hero-number')};color:{C['text']}">COLORS<br>MEASURED</div>
