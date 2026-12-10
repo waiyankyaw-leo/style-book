@@ -143,8 +143,7 @@ def hero(comp, tstyle, C, R, S, esc, f):
     facts = (row("Collected", f"{f['scanned']}", True)
              + row("Font", "Futura PT sets every word, from the largest campaign title to the smallest badge.")
              + row("Theme", "Light only. The storefront has no dark theme.")
-             + row("What is inside", f"{f['colors']} colors, {f['type']} type styles and {f['components']} components.")
-             + row("Not measured", "Listed under Known Gaps at the end of the file."))
+             + row("What is inside", f"{f['colors']} colors, {f['type']} type styles and {f['components']} components."))
     return f"""<header style="margin:0 0 8px">
   <div style="{comp('announcement-bar')};display:flex;align-items:center;justify-content:center;text-align:center;height:auto;min-height:40px;padding:8px 16px">Every colour, type style and component, in one DESIGN.md</div>
   <div class='phero' style="padding:28px 0 0">

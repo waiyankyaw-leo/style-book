@@ -138,8 +138,7 @@ def hero(comp, tstyle, C, R, S, esc, f):
               + crow("canvas", "Page", "Surface") + crow("buy", "Up", "+ Up", True) + crow("sell", "Down", "− Down", False))
     notes = [f"Collected {f['scanned']}",
              f"Font: BinanceNova is not public, so this page uses Arial, the site's own fallback",
-             (f"The site ships a {f['other']} theme too: switch with the sun/moon icon above" if f["other"] else ""),
-             "What was not measured is listed under Known Gaps in the file"]
+             (f"The site ships a {f['other']} theme too: switch with the sun/moon icon above" if f["other"] else "")]
     news = "".join(f"<p style=\"{tstyle('body-lg')};color:{C['text']};margin:0 0 14px\">{n}</p>" for n in notes if n)
     def stat(n, label):
         return (f"<div style='text-align:center'>"

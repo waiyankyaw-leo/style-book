@@ -905,6 +905,6 @@ $$('.copy').forEach(b=>b.onclick=()=>copy(b.previousElementSibling.innerText,b))
 $('#cpmd').onclick=e=>copy(MD,e.target);
 const fr=$('#frame'),fit=()=>{try{const d=fr.contentDocument;if(d&&d.body){fr.style.height=d.documentElement.scrollHeight+'px'}}catch(e){}};
 fr.addEventListener('load',()=>{fit();try{new ResizeObserver(fit).observe(fr.contentDocument.body)}catch(e){}});addEventListener('resize',fit);
-const th=$('#theme');if(th)th.onclick=()=>{const lt=!fr.src.includes('preview-light');fr.src=lt?'preview-light.html':'preview.html';th.innerHTML=lt?th.dataset.moon:th.dataset.sun;const t=lt?'Show the dark theme':'Show the light theme';th.setAttribute('aria-label',t);th.title=t;$$('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v==='live'));fr.hidden=false;$('#doc').hidden=true};
+const th=$('#theme');if(th)th.onclick=()=>{const o=th.dataset.other,on=!fr.src.includes('preview-'+o);fr.src=on?'preview-'+o+'.html':'preview.html';const nxt=on?th.dataset.first:o;th.innerHTML=nxt==='light'?th.dataset.sun:th.dataset.moon;const t='Show the '+nxt+' theme';th.setAttribute('aria-label',t);th.title=t;$$('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v==='live'));fr.hidden=false;$('#doc').hidden=true};
 $$('[data-v]').forEach(b=>b.onclick=()=>{$$('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x===b));const l=b.dataset.v==='live';$('#frame').hidden=!l;$('#doc').hidden=l});
 </script></body></html>

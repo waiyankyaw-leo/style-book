@@ -34,7 +34,7 @@ Every preview is drawn in the brand's own look, built only from its DESIGN.md to
 
 - **Top bar:** the section links use the brand's tabs when the file has `tab` and `tab-active` components, otherwise its `nav-link` component.
 - **Intro:** a brand with no custom intro still opens with its largest type style, its primary button and its own surfaces.
-- **Two themes:** if the site ships light and dark, scan both and add the second theme's colours with a `-light` (or `-dark`) suffix. The brand page then shows a sun/moon switch over the preview.
+- **Two themes:** if the site ships light and dark, scan both and add the second theme's colours with a `-light` (or `-dark`) suffix. A site that follows the device setting can be scanned in dark by opening it with the browser's colour scheme set to dark. The brand page then shows a sun/moon switch over the preview.
 
 For a preview as close to the brand as Binance's or Charles & Keith's, add `tools/samples/<slug>.py` (copy one of those two):
 
@@ -46,5 +46,7 @@ For a preview as close to the brand as Binance's or Charles & Keith's, add `tool
 | `THEMES`, `DEFAULT_THEME` | Which token replaces which in the other theme |
 | `WORDMARK` | The colour token for the brand name in the top bar (no logos) |
 | `UPPER` | `True` if the brand sets navigation and buttons in capitals |
+| `TAB_BAR` | Optional `(width, height, colour token)` for the bar under the active tab, when the brand's own bar is not the default short one |
+| `hover_css()` | Optional measured hover and focus states, so the preview reacts like the site |
 
 Never copy the brand's logo or artwork into the preview.

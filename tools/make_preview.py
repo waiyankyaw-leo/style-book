@@ -38,8 +38,8 @@ def set_theme(theme):
     global INK, MUTED, LINE, SOFT, TILE
     swap = getattr(B, "THEMES", {}).get(theme, {}) if theme else {}
     C.clear(); C.update({k: C0[swap.get(k, k)] for k in C0})
-    INK, MUTED, LINE = role("ink", "text"), role("text-muted", "text-secondary"), role("secondary", "line")
-    SOFT, TILE = role("surface-soft", "card"), role("tile", "card")
+    INK, MUTED, LINE = role("ink", "text"), role(*([B.MUTED] if hasattr(B, "MUTED") else []), "text-muted", "text-secondary"), role("line", "secondary")
+    SOFT, TILE = role("surface-soft", "card"), role("tile", "card", "placeholder", "surface-soft")
 set_theme(None)
 UP = "text-transform:uppercase;" if getattr(B, "UPPER", False) else ""
 
@@ -108,7 +108,7 @@ def generic_intro(comp, f):
     big = max(T, key=lambda k: float(str(T[k].get("fontSize", "0")).replace("px", "") or 0))
     btn = comp("button-primary") if "button-primary" in K else f"background:{C.get('primary', INK)};color:{C.get('on-primary', '#fff')};padding:10px 16px"
     rows = [("Collected", f["scanned"]), ("Font", B.FONT_LABEL), ("Theme", f["theme"].capitalize() + (f"; {f['other']} theme behind the sun/moon icon above" if f["other"] else "") if f["theme"] else "Single theme"),
-            ("Inside", f"{f['colors']} colors, {f['type']} type styles, {f['components']} components"), ("Not measured", "Listed under Known Gaps in the file")]
+            ("Inside", f"{f['colors']} colors, {f['type']} type styles, {f['components']} components")]
     facts = "".join(f"<div style='display:flex;gap:16px;padding:12px 0;border-bottom:1px solid {LINE}'><span style='width:120px;flex:none;color:{MUTED}'>{a}</span><span>{b}</span></div>" for a, b in rows)
     return (f"<header class='phero' style='padding:32px 0 8px'><div><div style=\"{tstyle(big)};color:{INK}\">{f['title']}</div>"
             f"<p style='font-size:18px;color:{INK};margin:12px 0 24px'>Every colour, type style and component in the file, drawn with the brand's own tokens.</p>"
@@ -123,7 +123,7 @@ def build(dark, theme_label=""):
     page_fg = "#ffffff" if dark else INK
     page_muted = "#b3b3b3" if dark else MUTED
     page_line = "#444444" if dark else LINE
-    card_bg = "#1b1b1b" if dark else C.get("card", "#ffffff")
+    card_bg = "#1b1b1b" if dark else C.get("card", C["canvas"])
     on_what = "white" if C["canvas"].lower() in ("#fff", "#ffffff") else "the page"
 
     # colors: groups follow the file's own ### headings under ## Colors
@@ -261,7 +261,8 @@ def build(dark, theme_label=""):
         TABCSS = (f".topnav .links{{gap:24px}}.topnav .links a{{font-size:{_t['fontSize']};font-weight:{_t['fontWeight']};color:{ref(K['tab']['textColor'])};"
                   f"border:0;padding:8px 0 10px;position:relative}}"
                   f".topnav .links a:hover,.topnav .links a.on{{color:{ref(K['tab-active']['textColor'])};font-weight:{_ta['fontWeight']}}}"
-                  f".topnav .links a.on::after{{content:'';position:absolute;left:50%;bottom:0;width:16px;height:3px;margin-left:-8px;background:{C['primary']}}}")
+                  + (f".topnav .links a.on::after{{content:'';position:absolute;left:0;right:0;bottom:0;height:{B.TAB_BAR[1]};background:{C[B.TAB_BAR[2]]}}}" if hasattr(B, "TAB_BAR") else
+                     f".topnav .links a.on::after{{content:'';position:absolute;left:50%;bottom:0;width:16px;height:3px;margin-left:-8px;background:{C['primary']}}}"))
     elif "nav-link" in K:  # no measured tabs: use the brand's own navigation link
         _n = K["nav-link"]; _t = T[_n["typography"][len("{typography."):-1]]
         TABCSS = (f".topnav .links a{{font-size:{_t['fontSize']};font-weight:{_t['fontWeight']};color:{ref(_n['textColor'])};{UP}"

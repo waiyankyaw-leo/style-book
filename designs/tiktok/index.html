@@ -1,0 +1,597 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TikTok DESIGN.md · Style Book</title><meta name="description" content="A white page that hands the screen to the videos. Text is a near-black ink with softer greys for names and counts, every quiet control sits on a faint grey pill, and one hot pink-red is kept for the two actions that matter: Log in and Follow. A matching dark theme swaps the page to black and the ink to soft white."><style>@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../../assets/fonts/archivo-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../../assets/fonts/archivo-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../../assets/fonts/archivo-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../../assets/fonts/archivo-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../../assets/fonts/archivo-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../../assets/fonts/archivo-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("../../assets/fonts/archivo-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("../../assets/fonts/archivo-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Courier Prime";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../../assets/fonts/courier-prime-400-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Courier Prime";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../../assets/fonts/courier-prime-400-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Courier Prime";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../../assets/fonts/courier-prime-700-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Courier Prime";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../../assets/fonts/courier-prime-700-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root{--counter:#c9a877;--env:#efe4cb;--tissue:#f6ecd6;--ink:#1d1a16;--ink-soft:#4a4238;--notch:#b3291f;--grain:#2f5d8a;--tape:#f2d35b;--type:"Courier Prime",ui-monospace,Consolas,monospace;--sans:"Archivo",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1);--line:2px solid var(--ink)}
+*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth;scrollbar-color:var(--ink) var(--counter)}
+body{margin:0;background:var(--counter);background-image:radial-gradient(rgba(60,40,10,.09) 1px,transparent 1px);background-size:5px 5px;color:var(--ink);font:16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:var(--tape);color:var(--ink)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--grain);outline-offset:3px}
+.wrap{max-width:1344px;margin:0 auto;padding:0 48px}
+/* tape-measure masthead */
+.tape{position:sticky;top:0;z-index:20;background:var(--tape);border-bottom:var(--line);
+ background-image:repeating-linear-gradient(90deg,var(--ink) 0 1px,transparent 1px 12px),repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 60px);background-size:100% 9px,100% 18px;background-repeat:no-repeat}
+.tape .wrap{display:flex;align-items:center;min-height:62px;gap:24px}
+.wm{background:var(--ink);color:var(--tape);font:800 21px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;padding:9px 14px;text-decoration:none;margin-top:8px}
+.tape nav{margin-left:auto;display:flex;gap:30px;padding-top:14px}
+.tape nav a{font:700 15.5px var(--sans);text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}
+.tape nav a:hover{border-bottom-color:var(--ink)}
+.tape nav b{font:700 12px var(--type);margin-right:6px;color:var(--ink-soft)}
+/* type */
+h1{font:800 clamp(40px,4.7vw,66px)/1.02 var(--sans);letter-spacing:-.02em;margin:0;text-wrap:balance}
+section[id],#preview,#apply,h2[id]{scroll-margin-top:calc(var(--mast,62px) + 22px)}
+h2{font:800 clamp(28px,2.6vw,36px)/1.1 var(--sans);letter-spacing:-.01em;margin:96px 0 22px}
+.data,code,pre,.band,.meta,dt{font-family:var(--type)}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:56px;padding:48px 0 0;align-items:stretch}
+.hero .tissue{display:flex;flex-direction:column}.hero .grainline{margin-top:auto;padding-top:30px}
+.offer{font-size:19px;max-width:32ch;margin:16px 0 28px}
+/* envelope */
+.env{background:var(--env);border:var(--line);padding:20px 24px 24px;position:relative;transition:transform .45s var(--ease),border-width .2s}
+.band{display:flex;justify-content:space-between;gap:10px;flex-wrap:nowrap;white-space:nowrap;border-bottom:var(--line);padding-bottom:9px;font-weight:700;font-size:13.5px;letter-spacing:.04em;text-transform:uppercase}
+.band b{color:var(--notch)}.band em{font-style:normal}.rack .band em{display:none}@media(max-width:1200px){.band em{display:none}}@media(max-width:900px){.band{font-size:12px;letter-spacing:.02em}}
+.env .nm{font:800 clamp(28px,3vw,40px)/1.05 var(--sans);text-transform:uppercase;margin:16px 0 4px;letter-spacing:-.005em}
+.meta{font-size:14.5px;color:var(--ink-soft);margin:0}
+.help{font:14.5px/1.5 var(--sans);color:var(--ink-soft);margin:14px 0 0}
+.swatches{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 20px}
+.swatches i{display:block;width:62px;height:74px;border:var(--line);clip-path:polygon(0 0,100% 0,100% 92%,92% 100%,84% 92%,76% 100%,68% 92%,60% 100%,52% 92%,44% 100%,36% 92%,28% 100%,20% 92%,12% 100%,4% 92%,0 100%)}
+.cut{display:flex;gap:10px;align-items:stretch;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--notch);color:#fff;border:var(--line);font:700 17px var(--sans);padding:14px 20px;cursor:pointer;text-decoration:none;transition:background .2s}
+.btn:hover{background:#8f2119}
+.btn.ink{background:var(--ink)}.btn.ink:hover{background:#3a332b}
+.cut code{flex:1;min-width:0;background:#fff;border:2px dashed var(--ink);padding:13px 12px;font-size:13.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.use{margin:6px 0 22px;padding-left:22px;font-size:16px}.use li{margin:0 0 8px}.use li::marker{font:700 15px var(--type);color:var(--notch)}
+.use code{display:block;margin-top:6px;background:#fff;border:2px dashed var(--ink);padding:9px 11px;font-size:13px;overflow-wrap:anywhere}
+.btn.ghost{background:transparent;color:var(--ink)}.btn.ghost:hover{background:var(--tape)}
+/* tissue sheet with pattern pieces */
+.tissue{background:var(--tissue);border:var(--line);padding:26px 30px 30px;position:relative;
+ background-image:linear-gradient(rgba(47,93,138,.11) 1px,transparent 1px),linear-gradient(90deg,rgba(47,93,138,.11) 1px,transparent 1px);background-size:24px 24px;transform-origin:50% 0;animation:unfold 1s var(--ease) both}
+@keyframes unfold{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
+.tissue .lbl{font:700 14px var(--type);letter-spacing:.06em;text-transform:uppercase;margin:0 0 22px}
+.pieces{display:grid;grid-template-columns:1fr 1fr;gap:26px 30px;position:relative}
+.pieces::before{content:"";position:absolute;left:50%;top:-8px;height:calc(100% - 150px);border-left:3px dotted var(--notch)}
+.piece{border:2px dashed var(--ink);background:rgba(239,228,203,.9);padding:14px 16px 16px;position:relative;font:14.5px/1.75 var(--type)}
+.piece:nth-child(2){margin-top:44px}.piece:nth-child(3){margin-top:-20px}
+.piece::before{content:"";position:absolute;left:-10px;top:26px;border:8px solid transparent;border-right-color:var(--ink);border-left:0}
+.def .piece .r{display:block;padding:5px 0 6px}.def .piece .r span{display:block}.def .piece .r span:first-child{font:700 14px var(--type)}.def .piece .r span:last-child{font:15.5px/1.4 var(--sans);color:var(--ink-soft);text-align:left}
+.piece.wide{grid-column:1/-1;margin-top:0!important}.piece.wide .cols{display:grid;grid-template-columns:1fr 1fr;column-gap:30px}
+.piece h2{font:800 20px var(--sans);text-transform:uppercase;margin:0 0 6px;letter-spacing:.02em}
+.piece .r{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dotted rgba(29,26,22,.35);padding:2px 0 3px}
+.piece .r span:last-child{text-align:right}.piece .r span:first-child{flex:none}
+.piece .dot{display:inline-block;width:11px;height:11px;border:1px solid var(--ink);margin-right:6px;vertical-align:-1px}
+.grainline{margin-top:30px;color:var(--grain);font:700 13px var(--type);letter-spacing:.04em;text-transform:uppercase;padding-right:24px}
+.grainline span{display:block;position:relative;height:2px;background:var(--grain);margin:10px -24px 0 0}
+.grainline span::after{content:"";position:absolute;right:-2px;top:-6px;border:7px solid transparent;border-left:12px solid var(--grain);border-right:0}
+/* rack */
+.rackhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin:96px 0 22px}
+.rackhead h2{margin:0}
+.index{display:flex;align-items:center;gap:10px;background:var(--tissue);border:var(--line);padding:6px 14px;width:min(380px,100%)}
+.index label{font:700 13px var(--type);letter-spacing:.08em;text-transform:uppercase;color:var(--notch)}
+.index input{flex:1;min-width:0;border:0;border-bottom:1px solid var(--ink);background:transparent;font:16px var(--type);padding:7px 2px;color:var(--ink)}
+.index input::placeholder{color:#6b6153}
+.index input:focus{outline:none;border-bottom:2px solid var(--grain)}
+.rack{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px;align-items:stretch}
+.card{padding:16px 18px 18px;display:flex;flex-direction:column;min-width:0}
+.card .band{font-size:12px;letter-spacing:.03em;padding-bottom:8px}
+.card .nm{font-size:24px;margin:14px 0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .meta{font-size:13.5px}
+.card .swatches{flex-wrap:nowrap;gap:6px;margin:14px 0 0}.card .swatches i{flex:1 1 0;width:auto;height:46px;min-width:0}
+.card.empty p{font-size:15px}
+.rack [hidden]{display:none}
+.count{font:15px var(--type)}
+.finder{display:flex;align-items:stretch;gap:12px;flex-wrap:nowrap}
+.filters{margin:0 0 20px}
+@media(max-width:600px){.finder{width:100%;flex-wrap:wrap}.finder .index{flex:1 1 220px}.seg.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px 4px}.seg.chips button{flex:none}}
+.chips button{font-weight:600}.chips button span{font:12px var(--type);opacity:.75;margin-left:4px}
+.sort{display:flex;flex:none;align-items:stretch;gap:4px;min-height:46px;padding:4px;background:var(--tissue);border:var(--line)}
+.sort span{display:flex;align-items:center;padding:0 8px 0 10px;font:700 13px var(--type);letter-spacing:.08em;text-transform:uppercase;color:var(--notch)}
+.sort button{white-space:nowrap;font:600 15px var(--sans);color:var(--ink);background:transparent;border:0;padding:0 14px;cursor:pointer}
+.sort button:hover{background:var(--tape)}.sort [aria-pressed=true],.sort [aria-pressed=true]:hover{background:var(--ink);color:var(--tape)}
+.sort button:focus-visible{outline:2px solid var(--notch);outline-offset:-4px}
+.more{display:flex;justify-content:center;margin-top:28px}.more .btn[hidden]{display:none}
+a.env{text-decoration:none;display:block}
+a.env:hover,a.env:focus-visible{transform:translateY(-8px);outline:none;box-shadow:inset 0 0 0 1px var(--ink)}
+a.env .open{display:inline-block;margin-top:2px;font:700 15px var(--sans);border-bottom:2px solid var(--ink)}
+a.env:hover .open{color:var(--notch);border-color:var(--notch)}
+.env.empty{background:transparent;border:2px dashed var(--ink);color:var(--ink)}
+.env.empty .nm{color:var(--ink)}
+.env.empty p{margin:12px 0 0;font:16px/1.55 var(--sans)}
+.env.empty a{font-weight:700}
+.none{font:15px var(--type);margin-top:16px}
+/* how it works: instruction sheet */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);background:var(--tissue);border:var(--line)}
+.steps div{padding:24px 26px 28px;border-right:2px dashed var(--ink)}.steps div:last-child{border-right:0}
+.steps b{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--notch);color:#fff;font:700 16px var(--type);margin-bottom:12px}
+.steps h3{font:800 21px var(--sans);margin:0 0 6px}
+.steps p{margin:0;color:var(--ink-soft)}
+/* record */
+.crumb{font:15px var(--sans);margin:30px 0 18px}
+.top{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;align-items:start;margin:0 0 40px}.top .intro h1{margin:0 0 20px}.top .intro p{font-size:18px;line-height:1.6;margin:0 0 18px;max-width:62ch}.best{font-size:16px!important;color:var(--ink-soft)}.best b{display:block;font:700 13.5px var(--type);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);margin-bottom:4px}.top .env .meta{margin:14px 0 16px}.getit{margin-top:20px;border-top:var(--line);padding-top:16px}.getit .lbl{font:700 13px var(--type);letter-spacing:.06em;text-transform:uppercase;display:block}.getit pre.cmd{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.getit .help{margin:10px 0 0}.tissue.wide .chips{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}.crumb a{font-weight:700}
+.record{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px;align-items:start}
+.record .env .nm{font-size:30px;margin-top:16px}
+.desc{margin:18px 0 0;max-width:62ch}
+.strip{margin-top:22px;border-top:var(--line);padding-top:16px}
+.strip .lbl{font:700 13px var(--type);letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px;display:block}
+.strip .row{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.strip .aa{font-size:34px;line-height:1}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:12px}
+.chip{font:12.5px/1.4 var(--type);word-break:break-word}
+.chip i{display:block;height:54px;border:var(--line);margin-bottom:6px;clip-path:polygon(0 0,100% 0,100% 90%,90% 100%,80% 90%,70% 100%,60% 90%,50% 100%,40% 90%,30% 100%,20% 90%,10% 100%,0 90%)}
+.chip em{display:block;font-style:normal;color:var(--ink-soft)}
+.note{font:14.5px/1.6 var(--sans);margin:16px 0 0;max-width:90ch}
+.note a{font-weight:700}
+/* apply */
+.sheet{background:var(--tissue);border:var(--line)}
+.tabs{display:flex;flex-wrap:wrap;border-bottom:var(--line)}
+.tabs button{font:700 15px var(--sans);background:var(--env);color:var(--ink);border:0;border-right:var(--line);padding:13px 18px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--tape)}
+.pane{padding:24px 26px 8px}
+.pane ol{margin:0;padding-left:22px}.pane li{margin:0 0 18px;font-weight:700}
+.cmdrow{display:flex;gap:10px;align-items:stretch;margin-top:8px;font-weight:400}
+pre.cmd{flex:1;margin:0;background:#fff;border:2px dashed var(--ink);padding:12px 14px;font:14px/1.5 var(--type);white-space:pre-wrap;overflow-wrap:anywhere;color:var(--ink)}
+pre.cmd.prose{overflow-wrap:break-word}
+.copy{min-width:88px;justify-content:center}
+/* viewer */
+.viewer{border:var(--line);background:var(--tissue)}
+.vbar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px;border-bottom:var(--line)}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg button,.seg a{font:700 14px var(--sans);background:var(--env);color:var(--ink);border:var(--line);padding:8px 14px;cursor:pointer;text-decoration:none}
+.seg [aria-pressed=true]{background:var(--ink);color:var(--tape)}
+.seg .ico{display:inline-flex;align-items:center;justify-content:center;width:40px;padding:0}
+.seg button:hover,.seg a:hover{background:var(--tape);color:var(--ink)}.seg [aria-pressed=true]:hover{background:var(--ink);color:var(--tape)}
+#frame{display:block;width:100%;height:80vh;min-height:560px;border:0;background:#fff;overflow:hidden}
+.doc{background:#fff;padding:28px 34px;overflow-x:auto;font-size:15px}
+.doc table{border-collapse:collapse;font-size:14px}.doc td,.doc th{border:1px solid #cfc6b4;padding:5px 9px;text-align:left}
+.doc code{font-size:13px}.doc .dot{display:inline-block;width:10px;height:10px;border:1px solid var(--ink-soft);margin-right:4px;vertical-align:-1px}
+/* faq */
+.faq details{background:var(--tissue);border:var(--line);margin-bottom:-2px;padding:0 22px}
+.faq summary{cursor:pointer;font:800 17px var(--sans);list-style:none;display:flex;align-items:center;gap:14px;padding:16px 0}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"";flex:none;border:8px solid transparent;border-left:11px solid var(--notch);border-right:0;transition:transform .25s var(--ease)}
+.faq details[open] summary::before{transform:rotate(90deg)}
+.faq p{margin:0 0 18px;max-width:72ch}
+footer{margin-top:110px;border-top:var(--line);padding:22px 0 40px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font:14.5px var(--sans)}
+/* motion */
+@view-transition{navigation:auto}
+::view-transition-group(*){animation-duration:.55s;animation-timing-function:cubic-bezier(.16,1,.3,1)}
+::view-transition-old(root){animation:none;opacity:0}
+::view-transition-new(root){animation:none}
+@media (prefers-reduced-motion:reduce){.tissue{animation:none}.env{transition:none}a.env:hover{transform:none}html{scroll-behavior:auto}}
+/* responsive */
+@media(max-width:1100px){.pieces{grid-template-columns:1fr}.pieces::before{display:none}.piece:nth-child(n){margin-top:0}}
+@media(max-width:960px){.top{grid-template-columns:minmax(0,1fr);gap:32px}.hero,.record{grid-template-columns:minmax(0,1fr);gap:36px}.steps{grid-template-columns:1fr}.steps div{border-right:0;border-bottom:2px dashed var(--ink)}.steps div:last-child{border-bottom:0}}
+@media(max-width:600px){:root{--mast:92px}.wrap{padding:0 16px}.band{font-size:12px;letter-spacing:.02em}.band em{display:none}.env{padding:16px 16px 20px}.tape .wrap{flex-wrap:wrap;gap:6px 18px;padding-bottom:8px}.tape nav{margin-left:0;gap:18px;padding-top:4px;flex-wrap:wrap}.tape nav b{display:none}
+ .pieces{grid-template-columns:1fr}.piece.wide .cols{grid-template-columns:1fr}.pieces::before{display:none}.piece:nth-child(n){margin-top:0}.tissue{padding:20px 16px}
+ .swatches i{width:46px;height:56px}.cmdrow{flex-direction:column}.cmdrow .btn{align-self:flex-start}.cut code{flex-basis:100%}
+ h2{margin-top:72px}.rackhead{margin-top:72px}.tabs button{flex:1 1 auto;border-bottom:var(--line)}}
+@media(max-width:420px){:root{--mast:92px}.tape nav{gap:12px}.tape nav a{font-size:14px}.wm{font-size:18px}}
+</style></head><body>
+<header class="tape"><div class="wrap"><a class="wm" href="../../index.html">Style Book</a>
+<nav aria-label="Main"><a href="../../index.html#patterns"><b>10</b>Patterns</a><a href="../../index.html#how"><b>20</b>How it works</a><a href="https://github.com/waiyankyaw-leo/style-book/blob/main/ADD_A_BRAND.md"><b>30</b>Contribute</a><a href="https://github.com/waiyankyaw-leo/style-book"><b>40</b>GitHub</a></nav></div></header>
+<div class="wrap"><main><div class="crumb"><a href="../../index.html#patterns">Patterns</a> / Media &amp; Consumer Tech / TikTok DESIGN.md</div>
+<section class="top">
+  <div class="intro"><h1>TikTok DESIGN.md</h1><p>A white page that hands the screen to the videos. Text is a near-black ink with softer greys for names and counts, every quiet control sits on a faint grey pill, and one hot pink-red is kept for the two actions that matter: Log in and Follow. A matching dark theme swaps the page to black and the ink to soft white.</p><p class="best"><b>Best for</b> video and social products · creator tools · content grids where the media should do the talking</p></div>
+  <article class="env" style="view-transition-name:sb-0003"><div class="band"><span><b>DESIGN.md</b></span><span><em>Collected </em>2026-12-10</span><span>35 colors</span></div>
+    <p class="meta">Media &amp; Consumer Tech · TikTokFont · light + dark</p><div class="swatches" aria-hidden="true"><i style="background:#ffffff"></i><i style="background:#000000"></i><i style="background:#161823"></i><i style="background:#73747b"></i><i style="background:#d0d1d3"></i><i style="background:#fe2c55"></i><i style="background:#20d5ec"></i></div><div class="strip"><span class="lbl">Test strip · this brand's button and type</span><div class="row">
+<span style="background:#fe2c55;color:#ffffff;border-radius:6px;font-family:&#x27;TikTokFont&#x27;, Arial, sans-serif;padding:11px 18px;font-size:16px;font-weight:500">Log in</span>
+<span class="aa" style="font-family:&#x27;TikTokFont&#x27;, Arial, sans-serif;color:#000000">Aa</span><span class="meta">TikTokFont · radius 6px</span></div></div>
+    <div class="getit"><span class="lbl">Add it to your project</span><div class="cmdrow"><pre class="cmd">curl -fsSL https://raw.githubusercontent.com/waiyankyaw-leo/style-book/main/designs/tiktok/DESIGN.md -o DESIGN.md</pre><button class="btn copy" type="button">Copy</button></div>
+    <p class="help"><a href="#apply">Steps for your tool</a> · <a href="#preview">Live preview</a></p></div></article>
+</section>
+<div class="tissue wide"><p class="lbl">Colors · 35 measured</p><div class="chips"><div class="chip"><i style="background:#fe2c55"></i>primary<em>#fe2c55</em></div><div class="chip"><i style="background:#ea284e"></i>primary-hover<em>#ea284e</em></div><div class="chip"><i style="background:#ffffff"></i>on-primary<em>#ffffff</em></div><div class="chip"><i style="background:#fe2c55"></i>accent-text<em>#fe2c55</em></div><div class="chip"><i style="background:#20d5ec"></i>secondary<em>#20d5ec</em></div><div class="chip"><i style="background:#ffffff"></i>canvas<em>#ffffff</em></div><div class="chip"><i style="background:#000000"></i>ink<em>#000000</em></div><div class="chip"><i style="background:#161823"></i>text<em>#161823</em></div><div class="chip"><i style="background:#000000a6"></i>text-secondary<em>#000000a6</em></div><div class="chip"><i style="background:#000000a6"></i>chip-text<em>#000000a6</em></div><div class="chip"><i style="background:#0000007a"></i>text-muted<em>#0000007a</em></div><div class="chip"><i style="background:#16182380"></i>text-tertiary<em>#16182380</em></div><div class="chip"><i style="background:#00000057"></i>text-placeholder<em>#00000057</em></div><div class="chip"><i style="background:#73747b"></i>tab-inactive<em>#73747b</em></div><div class="chip"><i style="background:#0000000d"></i>fill-soft<em>#0000000d</em></div><div class="chip"><i style="background:#16182308"></i>surface-soft<em>#16182308</em></div><div class="chip"><i style="background:#1618230f"></i>placeholder<em>#1618230f</em></div><div class="chip"><i style="background:#1618231f"></i>line<em>#1618231f</em></div><div class="chip"><i style="background:#d0d1d3"></i>line-hover<em>#d0d1d3</em></div><div class="chip"><i style="background:#ffffff"></i>outline-fill<em>#ffffff</em></div><div class="chip"><i style="background:#f8f8f8"></i>outline-hover<em>#f8f8f8</em></div><div class="chip"><i style="background:#ffffff"></i>segment-on<em>#ffffff</em></div><div class="chip"><i style="background:#000000"></i>canvas-dark<em>#000000</em></div><div class="chip"><i style="background:#f6f6f6"></i>ink-dark<em>#f6f6f6</em></div><div class="chip"><i style="background:#ffffffe6"></i>text-dark<em>#ffffffe6</em></div><div class="chip"><i style="background:#ffffffbf"></i>text-secondary-dark<em>#ffffffbf</em></div><div class="chip"><i style="background:#ffffffe0"></i>chip-text-dark<em>#ffffffe0</em></div><div class="chip"><i style="background:#ffffff99"></i>text-muted-dark<em>#ffffff99</em></div><div class="chip"><i style="background:#ffffff80"></i>text-tertiary-dark<em>#ffffff80</em></div><div class="chip"><i style="background:#ffffff80"></i>tab-inactive-dark<em>#ffffff80</em></div><div class="chip"><i style="background:#ffffff21"></i>fill-soft-dark<em>#ffffff21</em></div><div class="chip"><i style="background:#ffffff14"></i>surface-soft-dark<em>#ffffff14</em></div><div class="chip"><i style="background:#3a3a3a"></i>segment-on-dark<em>#3a3a3a</em></div><div class="chip"><i style="background:#ff3b5c"></i>accent-text-dark<em>#ff3b5c</em></div><div class="chip"><i style="background:#121212"></i>outline-hover-dark<em>#121212</em></div></div></div>
+<p class="note">What was not measured is listed under Known Gaps in the file.</p>
+<h2 id="apply">Apply it to your project</h2>
+<div class="sheet"><div class="tabs" role="tablist" aria-label="Choose your tool"><button role="tab" id="t0" aria-controls="p0" aria-selected="true" data-p="p0">Claude Code</button><button role="tab" id="t1" aria-controls="p1" aria-selected="false" data-p="p1">Cursor</button><button role="tab" id="t2" aria-controls="p2" aria-selected="false" data-p="p2">GitHub Copilot</button><button role="tab" id="t3" aria-controls="p3" aria-selected="false" data-p="p3">Windows</button><button role="tab" id="t4" aria-controls="p4" aria-selected="false" data-p="p4">Any AI chat</button></div><div class="pane" role="tabpanel" id="p0" aria-labelledby="t0"><ol><li>Add the file (run in your project folder)<div class="cmdrow"><pre class="cmd">curl -fsSL https://raw.githubusercontent.com/waiyankyaw-leo/style-book/main/designs/tiktok/DESIGN.md -o DESIGN.md</pre><button class="btn ink copy" type="button">Copy</button></div></li><li>Then ask Claude Code<div class="cmdrow"><pre class="cmd prose">Apply the TikTok design from DESIGN.md in the project root to this project. Use the tokens by name (for example {colors.primary}), match the components, and follow the Do&#x27;s and Don&#x27;ts.</pre><button class="btn ink copy" type="button">Copy</button></div></li></ol></div><div class="pane" role="tabpanel" id="p1" aria-labelledby="t1" hidden><ol><li>Save it as a project rule<div class="cmdrow"><pre class="cmd">mkdir -p .cursor/rules &amp;&amp; curl -fsSL https://raw.githubusercontent.com/waiyankyaw-leo/style-book/main/designs/tiktok/DESIGN.md -o .cursor/rules/design.mdc</pre><button class="btn ink copy" type="button">Copy</button></div></li><li>Then ask in Chat or Agent<div class="cmdrow"><pre class="cmd prose">Apply the TikTok design from .cursor/rules/design.mdc to this project. Use the tokens by name (for example {colors.primary}), match the components, and follow the Do&#x27;s and Don&#x27;ts.</pre><button class="btn ink copy" type="button">Copy</button></div></li></ol></div><div class="pane" role="tabpanel" id="p2" aria-labelledby="t2" hidden><ol><li>Add the file<div class="cmdrow"><pre class="cmd">curl -fsSL https://raw.githubusercontent.com/waiyankyaw-leo/style-book/main/designs/tiktok/DESIGN.md -o DESIGN.md</pre><button class="btn ink copy" type="button">Copy</button></div></li><li>Add this line to .github/copilot-instructions.md<div class="cmdrow"><pre class="cmd prose">Follow the design system in DESIGN.md for all UI work.</pre><button class="btn ink copy" type="button">Copy</button></div></li><li>Then ask<div class="cmdrow"><pre class="cmd prose">Apply the TikTok design from DESIGN.md in the project root to this project. Use the tokens by name (for example {colors.primary}), match the components, and follow the Do&#x27;s and Don&#x27;ts.</pre><button class="btn ink copy" type="button">Copy</button></div></li></ol></div><div class="pane" role="tabpanel" id="p3" aria-labelledby="t3" hidden><ol><li>PowerShell: add the file<div class="cmdrow"><pre class="cmd">Invoke-WebRequest https://raw.githubusercontent.com/waiyankyaw-leo/style-book/main/designs/tiktok/DESIGN.md -OutFile DESIGN.md</pre><button class="btn ink copy" type="button">Copy</button></div></li><li>Then ask your AI tool<div class="cmdrow"><pre class="cmd prose">Apply the TikTok design from DESIGN.md in the project root to this project. Use the tokens by name (for example {colors.primary}), match the components, and follow the Do&#x27;s and Don&#x27;ts.</pre><button class="btn ink copy" type="button">Copy</button></div></li></ol></div><div class="pane" role="tabpanel" id="p4" aria-labelledby="t4" hidden><ol><li>Copy the file with Copy file below, paste it into the chat, then ask<div class="cmdrow"><pre class="cmd prose">Apply the TikTok design from DESIGN.md I pasted to this project. Use the tokens by name (for example {colors.primary}), match the components, and follow the Do&#x27;s and Don&#x27;ts.</pre><button class="btn ink copy" type="button">Copy</button></div></li></ol></div></div>
+<h2 id="preview">Preview &amp; file</h2>
+<div class="viewer"><div class="vbar">
+  <div class="seg" role="group" aria-label="View"><button data-v="live" aria-pressed="true">Live preview</button><button data-v="doc" aria-pressed="false">DESIGN.md</button></div>
+  <div class="seg"><button id="theme" class="ico" type="button" aria-label="Show the dark theme" title="Show the dark theme" data-other="dark" data-first="light" data-sun="&lt;svg width=&quot;18&quot; height=&quot;18&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;circle cx=&quot;12&quot; cy=&quot;12&quot; r=&quot;4&quot;/&gt;&lt;path d=&quot;M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4&quot;/&gt;&lt;/svg&gt;" data-moon="&lt;svg width=&quot;18&quot; height=&quot;18&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z&quot;/&gt;&lt;/svg&gt;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></button><button id="cpmd" type="button">Copy file</button><a href="DESIGN.md" download>Download</a></div></div>
+  <iframe id="frame" title="TikTok design preview" src="preview.html" scrolling="no"></iframe><div class="doc" id="doc" hidden><h1>TikTok</h1>
+<h2>Overview</h2>
+<blockquote>
+<p>Third-party analysis. Not affiliated with or endorsed by TikTok. Values were measured from the public website; the name, logo and marks belong to their owners.</p>
+</blockquote>
+<p>TikTok's web pages are built to get out of the way of the videos. The page is plain white, there are no section backgrounds or cards with shadows, and the video thumbnails carry all of the colour. Text is a near-black ink, with softer, see-through greys for creator names, handles, counts and footer links.</p>
+<p>Every quiet control (category chips, the Message button, round icon buttons, the search field) sits on the same faint grey pill. One hot pink-red is kept for the two actions TikTok wants you to take: <strong>Log in</strong> in the side menu and <strong>Follow</strong> on a profile. The same pink-red marks the page you are on in the side menu.</p>
+<p>Type comes from three families of TikTok's own: <strong>TikTokFont</strong> for most text, <strong>TikTokDisplayFont</strong> for big titles and the footer headings, and <strong>TikTok Sans</strong> for the newer chips and buttons. TikTok Sans is free on Google Fonts; the other two are not public.</p>
+<p>The site follows the device's light or dark setting (and has a Dark mode choice under More). Dark turns the page black and the ink soft white, and the grey pills become see-through white. The pink-red buttons stay the same. Both themes are described here.</p>
+<h2>Colors</h2>
+<h3>Brand &amp; Action</h3>
+<ul>
+<li><strong>Primary</strong> (<code>{colors.primary}</code> — #fe2c55): the fill of Log in and Follow, in both themes.</li>
+<li><strong>Primary Hover</strong> (<code>{colors.primary-hover}</code> — #ea284e): Log in under the pointer.</li>
+<li><strong>Accent Text</strong> (<code>{colors.accent-text}</code> — #fe2c55; dark <code>{colors.accent-text-dark}</code> — #ff3b5c): the active side-menu item. In dark it is a touch lighter than the buttons.</li>
+<li><strong>Secondary</strong> (<code>{colors.secondary}</code> — #20d5ec): the brand cyan, declared in the design system but not measured on an element.</li>
+</ul>
+<h3>Surface</h3>
+<ul>
+<li><strong>Canvas</strong> (<code>{colors.canvas}</code> — #ffffff; dark <code>{colors.canvas-dark}</code> — #000000): the page and side menu.</li>
+<li><strong>Soft Fill</strong> (<code>{colors.fill-soft}</code> — black at 5%; dark <code>{colors.fill-soft-dark}</code> — white at 13%): the shared pill behind quiet controls and side-menu hover.</li>
+<li><strong>Soft Surface</strong> (<code>{colors.surface-soft}</code>; dark <code>{colors.surface-soft-dark}</code>): playlist cards.</li>
+<li><strong>Placeholder</strong> (<code>{colors.placeholder}</code>): behind a thumbnail while the video image loads.</li>
+</ul>
+<h3>Text</h3>
+<ul>
+<li><strong>Ink</strong> (<code>{colors.ink}</code> — #000000; dark <code>{colors.ink-dark}</code> — #f6f6f6): side-menu items, the active chip, stat numbers.</li>
+<li><strong>Text</strong> (<code>{colors.text}</code> — #161823; dark <code>{colors.text-dark}</code>): the profile name, bio and section titles.</li>
+<li><strong>Secondary</strong> (<code>{colors.text-secondary}</code>, <code>{colors.chip-text}</code>): creator names and inactive chips.</li>
+<li><strong>Muted</strong> (<code>{colors.text-muted}</code>): the @handle and inactive segment buttons.</li>
+<li><strong>Tertiary</strong> (<code>{colors.text-tertiary}</code>): footer links and the copyright line.</li>
+<li><strong>Inactive Tab</strong> (<code>{colors.tab-inactive}</code> — #73747b): Favorites and Liked on a profile.</li>
+</ul>
+<h3>Lines</h3>
+<ul>
+<li><strong>Line</strong> (<code>{colors.line}</code>): the 1px border of the Refresh button; <strong>Line Hover</strong> (<code>{colors.line-hover}</code>) under the pointer. Explore and the profile draw almost no lines: the only rule is the 2px bar under the active profile tab.</li>
+</ul>
+<h2>Typography</h2>
+<h3>Font Family</h3>
+<p><strong>TikTokFont</strong> for most text, <strong>TikTokDisplayFont</strong> for titles, <strong>TikTok Sans</strong> for chips and the Follow and Message buttons. Fallbacks declared by the site: Arial, Tahoma, then system sans-serif. TikTok Sans is free on Google Fonts; TikTokFont and TikTokDisplayFont are not public.</p>
+<h3>Hierarchy</h3>
+<table>
+<thead>
+<tr>
+<th>Token</th>
+<th>Size / Weight / Line</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>display-title</code></td>
+<td>24px / 700 / 30px</td>
+<td>Profile name, empty-state title</td>
+</tr>
+<tr>
+<td><code>tab</code></td>
+<td>18px / 600 / 24px</td>
+<td>Profile tabs</td>
+</tr>
+<tr>
+<td><code>button-lg</code></td>
+<td>18px / 600 / 25px</td>
+<td>Refresh</td>
+</tr>
+<tr>
+<td><code>button</code></td>
+<td>16px / 600 / 20.8px</td>
+<td>Follow, Message</td>
+</tr>
+<tr>
+<td><code>nav</code></td>
+<td>16px / 500 / 21px</td>
+<td>Side menu, Log in</td>
+</tr>
+<tr>
+<td><code>section-title</code></td>
+<td>16px / 600 / 20px</td>
+<td>"Playlists"</td>
+</tr>
+<tr>
+<td><code>stat</code></td>
+<td>16px / 700 / 21px</td>
+<td>Follower and like counts</td>
+</tr>
+<tr>
+<td><code>body-lg</code></td>
+<td>16px / 400 / 21px</td>
+<td>Bio, stat labels, @handle</td>
+</tr>
+<tr>
+<td><code>footer-heading</code></td>
+<td>15px / 700 / 22px</td>
+<td>Footer links</td>
+</tr>
+<tr>
+<td><code>chip</code></td>
+<td>14px / 600 / 18.2px</td>
+<td>Category chips</td>
+</tr>
+<tr>
+<td><code>body</code></td>
+<td>14px / 400 / 18px</td>
+<td>Creator names; the most common style</td>
+</tr>
+<tr>
+<td><code>input</code></td>
+<td>14px / 400 / 21px</td>
+<td>Search placeholder</td>
+</tr>
+<tr>
+<td><code>button-sm</code></td>
+<td>13px / 600 / 16.9px</td>
+<td>Get Coins, Get App</td>
+</tr>
+<tr>
+<td><code>segment</code></td>
+<td>13px / 500 / 19.5px</td>
+<td>Latest / Popular / Oldest</td>
+</tr>
+<tr>
+<td><code>meta</code></td>
+<td>13px / 400 / 17px</td>
+<td>"3 posts"</td>
+</tr>
+<tr>
+<td><code>count</code></td>
+<td>12px / 600 / 15.6px</td>
+<td>Like count on a thumbnail</td>
+</tr>
+<tr>
+<td><code>caption</code></td>
+<td>12px / 600 / 16px</td>
+<td>Copyright</td>
+</tr>
+</tbody>
+</table>
+<h3>Principles</h3>
+<p>Small and even: nothing on Explore is bigger than 18px, and the profile name tops out at 24px. Weight does the work instead of size: 400 to read, 500–600 for anything you press, 700 for names and numbers.</p>
+<h2>Layout</h2>
+<h3>Spacing System</h3>
+<p>Tight steps from 2px to 24px: 8px is the most common gap, 16px is the side padding of buttons and the side menu, 24px separates rows of videos.</p>
+<h3>Grid &amp; Container</h3>
+<p>A 240px side menu on the left, the content to its right. Explore opens with one large video (558 × 351px at 1440px) beside two columns of smaller ones, then rows of six portrait thumbnails.</p>
+<h3>Whitespace Philosophy</h3>
+<p>No section bands or cards: white space and the thumbnails' own edges separate everything.</p>
+<h2>Elevation &amp; Depth</h2>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Treatment</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Flat</td>
+<td>No shadow</td>
+<td>Page, side menu, thumbnails, buttons</td>
+</tr>
+<tr>
+<td>Raised</td>
+<td><code>rgba(0,0,0,0.06) 0 2px 8px</code></td>
+<td>The selected segment button</td>
+</tr>
+<tr>
+<td>Floating</td>
+<td><code>rgba(0,0,0,0.1) 0 6px 24px</code></td>
+<td>The round refresh button floating over Explore</td>
+</tr>
+</tbody>
+</table>
+<h3>Decorative Depth</h3>
+<p>None. All colour and depth comes from the videos themselves.</p>
+<h2>Shapes</h2>
+<h3>Border Radius Scale</h3>
+<table>
+<thead>
+<tr>
+<th>Token</th>
+<th>Value</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>xs</code></td>
+<td>4px</td>
+<td>Segment buttons, Refresh</td>
+</tr>
+<tr>
+<td><code>sm</code></td>
+<td>6px</td>
+<td>Log in, the segment track</td>
+</tr>
+<tr>
+<td><code>md</code></td>
+<td>8px</td>
+<td>Video thumbnails</td>
+</tr>
+<tr>
+<td><code>lg</code></td>
+<td>12px</td>
+<td>The large featured video, playlist cards</td>
+</tr>
+<tr>
+<td><code>pill</code></td>
+<td>9999px</td>
+<td>Chips, Follow, Message, icon buttons, search</td>
+</tr>
+</tbody>
+</table>
+<p>Avatars are full circles (border-radius 50%).</p>
+<h2>Components</h2>
+<h3>Buttons</h3>
+<p><strong><code>button-primary</code></strong>: the side-menu Log in, pink-red with a white label, 200 × 40px, 6px corners, 16px / 500. Under the pointer it deepens to <code>{colors.primary-hover}</code> (<code>button-primary-hover</code>).</p>
+<p><strong><code>button-follow</code></strong> and <strong><code>button-secondary</code></strong>: the profile pair, 44px tall full pills with 16px side padding and 16px / 600 TikTok Sans labels. Follow is pink-red; Message sits on the soft grey fill with an ink label.</p>
+<p><strong><code>icon-button</code></strong>: 44px circles on the soft grey fill (add friend, share, more).</p>
+<p><strong><code>button-outline</code></strong>: Refresh on the empty state, white with a 1px faint border, 48px tall, 4px corners, 18px / 600. Under the pointer the fill turns <code>{colors.outline-hover}</code> and the border <code>{colors.line-hover}</code>.</p>
+<h3>Chips &amp; Segments</h3>
+<p><strong><code>chip</code></strong> / <strong><code>chip-active</code></strong>: the category row on Explore, 32px tall pills with 8px side padding and 14px / 600 TikTok Sans. The active chip sits on the soft grey fill in full ink; the others have no fill and softer text.</p>
+<p><strong><code>segment-track</code></strong>, <strong><code>segment</code></strong>, <strong><code>segment-active</code></strong>: Latest / Popular / Oldest on a profile. A soft grey track with 6px corners and 2px inset holds 13px / 500 buttons; the selected one turns white with a small shadow.</p>
+<h3>Inputs</h3>
+<p><strong><code>search</code></strong>: the side-menu search, a 208 × 40px pill on the soft grey fill with a magnifier and a 14px placeholder at 34% black. No border.</p>
+<h3>Video &amp; Profile</h3>
+<p><strong><code>video-card</code></strong>: thumbnails with 8px corners (12px on the large featured one), the heart and like count in 12px / 600 white at the bottom left, and the creator's avatar and name (<code>creator-name</code>) under it.</p>
+<p><strong><code>profile-name</code></strong>, <strong><code>profile-handle</code></strong>, <strong><code>stat-number</code></strong>, <strong><code>stat-label</code></strong>: a 24px / 700 name beside a 16px handle in muted grey, then counts in 16px / 700 with 16px / 400 labels.</p>
+<p><strong><code>tab</code></strong> / <strong><code>tab-active</code></strong>: Videos / Favorites / Liked, 18px / 600; the active tab is ink with a 2px ink bar under it, 146px wide.</p>
+<p><strong><code>playlist-card</code></strong>: 300 × 90px, soft surface, 12px corners, 10px padding, a square cover on the left and a 13px "posts" count (<code>playlist-meta</code>).</p>
+<h3>Navigation</h3>
+<p><strong><code>side-nav</code></strong>: 240px wide, white, 16px side padding: wordmark, search, the menu items (<code>nav-item</code>, 16px / 500 with an icon), Log in, then the footer links. The current page is pink-red (<code>nav-item-active</code>); a row under the pointer gets the soft grey fill (<code>nav-item-hover</code>).</p>
+<p><strong><code>footer-link</code></strong>: Company, Program, Terms &amp; Policies in 15px / 700 at 50% ink, and a 12px copyright line.</p>
+<h2>Do's and Don'ts</h2>
+<h3>Do</h3>
+<ul>
+<li>Keep the page plain and let images carry the colour.</li>
+<li>Put every secondary control on the same soft grey pill.</li>
+<li>Save the pink-red for the one action that matters on the screen.</li>
+<li>Use see-through greys for secondary text so it works on both themes.</li>
+</ul>
+<h3>Don't</h3>
+<ul>
+<li>Don't add shadows to cards or thumbnails.</li>
+<li>Don't use pink-red for text links or decoration; it is for actions and the current page only.</li>
+<li>Don't add borders around fields or chips; a fill is the only edge.</li>
+</ul>
+<h2>Responsive Behavior</h2>
+<h3>Breakpoints</h3>
+<p>Measured on Explore at each width (2026-12-10), in both themes at 390 and 768px.</p>
+<table>
+<thead>
+<tr>
+<th>Width</th>
+<th>What changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>390px</td>
+<td>Side menu folds to a 72px icon rail; two columns of thumbnails</td>
+</tr>
+<tr>
+<td>768px</td>
+<td>72px icon rail; the featured video spans the full width, then three columns</td>
+</tr>
+<tr>
+<td>1024px</td>
+<td>72px icon rail; the featured video beside one column, then four columns</td>
+</tr>
+<tr>
+<td>1440px</td>
+<td>The full 240px side menu with labels; featured video beside two columns, then six</td>
+</tr>
+</tbody>
+</table>
+<p>No horizontal overflow at any width.</p>
+<h2>Iteration Guide</h2>
+<ol>
+<li>Reference tokens by name (<code>{colors.primary}</code>, <code>{rounded.pill}</code>) rather than hex values.</li>
+<li>Pick the theme first. Light uses the plain tokens; dark uses the <code>-dark</code> tokens. The pink-red buttons stay the same in both.</li>
+<li>Many greys are see-through (the last two hex digits are opacity). Keep them that way so they adapt to whatever is behind them.</li>
+<li>Every value here was measured from the live site on 2026-12-10. When you add or correct one, re-measure it and note the page it came from.</li>
+</ol>
+<h2>Known Gaps</h2>
+<ul>
+<li><strong>Pages not scanned:</strong> the For You feed (it did not render in an automated browser), video pages and comments, LIVE, Upload, messages, settings.</li>
+<li><strong>Signed out only:</strong> everything was measured without an account.</li>
+<li><strong>Hover on TikTok Sans chips and pill buttons:</strong> these draw hover on a separate layer whose colour could not be read; only Log in, the side-menu rows and Refresh were measured under the pointer.</li>
+<li><strong>States not observed:</strong> pressed and keyboard-focus states, form errors, the open More menu's own styling.</li>
+<li><strong>Profile videos:</strong> the profile's video grid showed an error on both visits, so its thumbnails were not measured; Explore's were.</li>
+<li><strong>Fonts:</strong> TikTokFont and TikTokDisplayFont are not public. TikTok Sans is free on Google Fonts.</li>
+<li><strong>Secondary cyan:</strong> declared in the design system; not seen on an element apart from the logo, which is an image.</li>
+<li><strong>Lint status:</strong> <code>@google/design.md</code> reports 0 errors and 13 warnings. Three are real and kept as measured: white on the pink-red is 3.68:1 (4.28:1 on the hover shade), below WCAG AA for 16px text. Eight compare text with a see-through fill as if nothing were behind it; on the white or black page the real contrast is high (ink on the soft grey pill is about 19:1). Two are border colours a component can't reference in this format (<code>line</code>, <code>line-hover</code>).</li>
+</ul></div></div>
+<h2>FAQ</h2>
+<div class="faq">
+<details><summary>How do I use it with Claude Code, Cursor or Copilot?</summary><p>Add DESIGN.md with the command for your tool above, then ask the tool to build or restyle a screen with it. Tokens are referenced by name, such as <code>{colors.primary}</code>.</p></details>
+<details><summary>Is this an official TikTok file?</summary><p>No. It is an independent analysis of the public website. Brand names, logos, fonts and photography belong to their owners.</p></details>
+<details><summary>How accurate is it?</summary><p>Values come from the site's stylesheets and computed styles in a real browser. Sites change; the checks in the repository can be re-run at any time.</p></details>
+</div></main>
+<footer><span>Style Book · design systems measured from live websites</span><span>Third-party analyses. Not affiliated with the brands shown.</span></footer></div><script>const MD="---\nversion: alpha\nname: TikTok-design-analysis\nanalyzedBy: Claude (extracted from the live site's CSS variables and computed styles)\n# Third-party analysis, not affiliated with TikTok. A style reference only: do not reuse their logo, marks or name.\nsource: \"Live site, desktop 1440px, 2026-12-10, light theme (the site follows the device setting), then both pages again with the device set to dark. Pages scanned: /explore and the public profile /@tiktok. The For You page did not render in an automated browser and is not covered.\"\nsourceFiles: \"Theme tokens are CSS custom properties on the root element from TikTok's TUX design system, named --tux-color* (for example --tux-colorPrimary, --tux-colorTextPrimary). The names in comments below are those variables; values without one were read from rendered elements.\"\ndescription: \"A white page that hands the screen to the videos. Text is a near-black ink with softer greys for names and counts, every quiet control sits on a faint grey pill, and one hot pink-red is kept for the two actions that matter: Log in and Follow. A matching dark theme swaps the page to black and the ink to soft white.\"\n\ncolors:\n  primary: \"#fe2c55\"          # --tux-colorPrimary (light); Log in and Follow fill, in both themes\n  primary-hover: \"#ea284e\"    # --tux-colorPrimary-tint-8 (light); Log in under the pointer, both themes\n  on-primary: \"#ffffff\"       # label on pink-red buttons\n  accent-text: \"#fe2c55\"      # --tux-colorLink; the active side-menu item\n  secondary: \"#20d5ec\"        # --tux-colorSecondary; the brand cyan (declared; not measured on an element)\n  canvas: \"#ffffff\"           # --tux-v2-color-brand-tiktok-background; page and side menu\n  ink: \"#000000\"              # side-menu items, active chip, stat numbers, Message label\n  text: \"#161823\"             # --tux-colorTextPrimary; profile name, bio, section titles, active profile tab\n  text-secondary: \"#000000a6\" # creator names under videos (black at 65%)\n  chip-text: \"#000000a6\"      # inactive category chips (black at 65%)\n  text-muted: \"#0000007a\"     # the @handle, inactive segment buttons (black at 48%)\n  text-tertiary: \"#16182380\"  # --tux-colorTextTertiary; footer links, copyright\n  text-placeholder: \"#00000057\" # \"Search\" placeholder (black at 34%)\n  tab-inactive: \"#73747b\"     # inactive profile tabs (Favorites, Liked)\n  fill-soft: \"#0000000d\"      # active chip, Message and icon buttons, search pill, side-menu hover, segment track (black at 5%)\n  surface-soft: \"#16182308\"   # --tux-colorBGView; playlist cards\n  placeholder: \"#1618230f\"    # --tux-colorBGPlaceholderDefault; behind a video thumbnail while it loads\n  line: \"#1618231f\"           # --tux-colorLineSecondary; the Refresh button border\n  line-hover: \"#d0d1d3\"       # the Refresh button border under the pointer (not a named variable)\n  outline-fill: \"#ffffff\"     # the Refresh button fill\n  outline-hover: \"#f8f8f8\"    # --tux-colorBGCreation3 (light); the Refresh button under the pointer\n  segment-on: \"#ffffff\"       # the selected Latest / Popular / Oldest button\n  canvas-dark: \"#000000\"      # dark theme page and side menu\n  ink-dark: \"#f6f6f6\"         # dark theme side-menu items, active chip, stat numbers\n  text-dark: \"#ffffffe6\"      # --tux-colorTextPrimary (dark); white at 90%\n  text-secondary-dark: \"#ffffffbf\" # --tux-colorTextSecondary (dark); creator names, white at 75%\n  chip-text-dark: \"#ffffffe0\" # dark theme inactive chips, white at 88%\n  text-muted-dark: \"#ffffff99\" # dark theme @handle and inactive segments, white at 60%\n  text-tertiary-dark: \"#ffffff80\" # --tux-colorTextTertiary (dark); footer links, white at 50%\n  tab-inactive-dark: \"#ffffff80\"  # dark theme inactive profile tabs, white at 50%\n  fill-soft-dark: \"#ffffff21\" # dark theme chip, Message, search and hover fill, white at 13%\n  surface-soft-dark: \"#ffffff14\" # dark theme playlist cards, thumbnail backing and Refresh fill, white at 8%\n  segment-on-dark: \"#3a3a3a\"  # dark theme selected segment button\n  accent-text-dark: \"#ff3b5c\" # --tux-colorPrimary / --tux-colorLink (dark); active side-menu item\n  outline-hover-dark: \"#121212\" # --tux-colorBGPrimary (dark); the Refresh button under the pointer\n\ntypography:\n  display-title:  { fontFamily: TikTokDisplayFont, fontSize: 24px, fontWeight: 700, lineHeight: 30px }  # profile name, empty-state title\n  tab:            { fontFamily: TikTokFont, fontSize: 18px, fontWeight: 600, lineHeight: 24px }         # Videos / Favorites / Liked\n  button-lg:      { fontFamily: TikTokDisplayFont, fontSize: 18px, fontWeight: 600, lineHeight: 25px }  # Refresh\n  button:         { fontFamily: TikTokSans, fontSize: 16px, fontWeight: 600, lineHeight: 20.8px, letterSpacing: 0.03px }  # Follow, Message\n  nav:            { fontFamily: TikTokFont, fontSize: 16px, fontWeight: 500, lineHeight: 21px, letterSpacing: 0.15px }    # side menu, Log in\n  section-title:  { fontFamily: TikTokFont, fontSize: 16px, fontWeight: 600, lineHeight: 20px }         # \"Playlists\"\n  stat:           { fontFamily: TikTokFont, fontSize: 16px, fontWeight: 700, lineHeight: 21px }         # 97.7M\n  body-lg:        { fontFamily: TikTokFont, fontSize: 16px, fontWeight: 400, lineHeight: 21px }         # bio, stat labels, @handle\n  footer-heading: { fontFamily: TikTokDisplayFont, fontSize: 15px, fontWeight: 700, lineHeight: 22px }  # Company, Program, Terms & Policies\n  chip:           { fontFamily: TikTokSans, fontSize: 14px, fontWeight: 600, lineHeight: 18.2px, letterSpacing: 0.09px }  # category chips\n  body:           { fontFamily: TikTokFont, fontSize: 14px, fontWeight: 400, lineHeight: 18px }         # creator names; most common style\n  input:          { fontFamily: TikTokFont, fontSize: 14px, fontWeight: 400, lineHeight: 21px, letterSpacing: 0.15px }  # search placeholder\n  button-sm:      { fontFamily: TikTokSans, fontSize: 13px, fontWeight: 600, lineHeight: 16.9px, letterSpacing: 0.13px } # Get Coins, Get App\n  segment:        { fontFamily: TikTokFont, fontSize: 13px, fontWeight: 500, lineHeight: 19.5px }      # Latest / Popular / Oldest\n  meta:           { fontFamily: TikTokFont, fontSize: 13px, fontWeight: 400, lineHeight: 17px }         # \"3 posts\"\n  count:          { fontFamily: TikTokFont, fontSize: 12px, fontWeight: 600, lineHeight: 15.6px }       # like count on a thumbnail\n  caption:        { fontFamily: TikTokFont, fontSize: 12px, fontWeight: 600, lineHeight: 16px }         # copyright\n\nrounded:\n  xs: 4px          # segment buttons, Refresh\n  sm: 6px          # Log in, the segment track\n  md: 8px          # most common radius on Explore; video thumbnails\n  lg: 12px         # the large featured video, playlist cards\n  pill: 9999px     # chips, Follow, Message, icon buttons, search; avatars are circles (border-radius 50%)\n\nspacing:\n  xxs: 2px         # segment track inset\n  xs: 6px          # segment button and search vertical padding\n  sm: 8px          # chip side padding; most common gap\n  md: 10px         # playlist card padding; search side padding\n  base: 12px       # gaps in rows of stats and buttons\n  lg: 16px         # button side padding; side-menu side padding; grid gap\n  xl: 24px         # space between grid rows\n\ncomponents:\n  side-nav:            { backgroundColor: \"{colors.canvas}\", textColor: \"{colors.ink}\", typography: \"{typography.nav}\", padding: 0px 16px, width: 240px }\n  nav-item:            { textColor: \"{colors.ink}\", typography: \"{typography.nav}\", height: 32px }\n  nav-item-hover:      { backgroundColor: \"{colors.fill-soft}\", textColor: \"{colors.ink}\", typography: \"{typography.nav}\", height: 32px }\n  nav-item-active:     { textColor: \"{colors.accent-text}\", typography: \"{typography.nav}\", height: 32px }\n  search:              { backgroundColor: \"{colors.fill-soft}\", textColor: \"{colors.text-placeholder}\", typography: \"{typography.input}\", rounded: \"{rounded.pill}\", padding: 6px 10px, height: 40px }\n  button-primary:      { backgroundColor: \"{colors.primary}\", textColor: \"{colors.on-primary}\", typography: \"{typography.nav}\", rounded: \"{rounded.sm}\", padding: 1px 16px, height: 40px }\n  button-primary-hover: { backgroundColor: \"{colors.primary-hover}\", textColor: \"{colors.on-primary}\", typography: \"{typography.nav}\", rounded: \"{rounded.sm}\", padding: 1px 16px, height: 40px }\n  button-follow:       { backgroundColor: \"{colors.primary}\", textColor: \"{colors.on-primary}\", typography: \"{typography.button}\", rounded: \"{rounded.pill}\", padding: 1px 16px, height: 44px }\n  button-secondary:    { backgroundColor: \"{colors.fill-soft}\", textColor: \"{colors.ink}\", typography: \"{typography.button}\", rounded: \"{rounded.pill}\", padding: 1px 16px, height: 44px }\n  icon-button:         { backgroundColor: \"{colors.fill-soft}\", textColor: \"{colors.ink}\", rounded: \"{rounded.pill}\", size: 44px }\n  button-outline:      { backgroundColor: \"{colors.outline-fill}\", textColor: \"{colors.text}\", typography: \"{typography.button-lg}\", rounded: \"{rounded.xs}\", padding: 6px 8px, height: 48px }\n  button-outline-hover: { backgroundColor: \"{colors.outline-hover}\", textColor: \"{colors.text}\", typography: \"{typography.button-lg}\", rounded: \"{rounded.xs}\", padding: 6px 8px, height: 48px }\n  chip:                { textColor: \"{colors.chip-text}\", typography: \"{typography.chip}\", rounded: \"{rounded.pill}\", padding: 0px 8px, height: 32px }\n  chip-active:         { backgroundColor: \"{colors.fill-soft}\", textColor: \"{colors.ink}\", typography: \"{typography.chip}\", rounded: \"{rounded.pill}\", padding: 0px 8px, height: 32px }\n  video-card:          { backgroundColor: \"{colors.placeholder}\", rounded: \"{rounded.md}\" }\n  video-card-featured: { backgroundColor: \"{colors.placeholder}\", rounded: \"{rounded.lg}\", width: 558px, height: 351px }\n  like-count:          { textColor: \"{colors.on-primary}\", typography: \"{typography.count}\" }\n  creator-name:        { textColor: \"{colors.text-secondary}\", typography: \"{typography.body}\" }\n  profile-name:        { textColor: \"{colors.text}\", typography: \"{typography.display-title}\" }\n  profile-handle:      { textColor: \"{colors.text-muted}\", typography: \"{typography.body-lg}\" }\n  stat-number:         { textColor: \"{colors.ink}\", typography: \"{typography.stat}\" }\n  stat-label:          { textColor: \"{colors.ink}\", typography: \"{typography.body-lg}\" }\n  tab:                 { textColor: \"{colors.tab-inactive}\", typography: \"{typography.tab}\", height: 46px }\n  tab-active:          { textColor: \"{colors.text}\", typography: \"{typography.tab}\", height: 46px }\n  segment-track:       { backgroundColor: \"{colors.fill-soft}\", rounded: \"{rounded.sm}\", padding: 2px }\n  segment:             { textColor: \"{colors.text-muted}\", typography: \"{typography.segment}\", rounded: \"{rounded.xs}\", padding: 6px 10px }\n  segment-active:      { backgroundColor: \"{colors.segment-on}\", textColor: \"{colors.ink}\", typography: \"{typography.segment}\", rounded: \"{rounded.xs}\", padding: 6px 10px }\n  section-title:       { textColor: \"{colors.text}\", typography: \"{typography.section-title}\" }\n  playlist-card:       { backgroundColor: \"{colors.surface-soft}\", textColor: \"{colors.text}\", typography: \"{typography.section-title}\", rounded: \"{rounded.lg}\", padding: 10px, width: 300px, height: 90px }\n  playlist-meta:       { textColor: \"{colors.text-tertiary}\", typography: \"{typography.meta}\" }\n  footer-link:         { textColor: \"{colors.text-tertiary}\", typography: \"{typography.footer-heading}\" }\n  copyright:           { textColor: \"{colors.text-tertiary}\", typography: \"{typography.caption}\" }\n  side-nav-dark:       { backgroundColor: \"{colors.canvas-dark}\", textColor: \"{colors.ink-dark}\", typography: \"{typography.nav}\", padding: 0px 16px, width: 240px }\n  nav-item-active-dark: { textColor: \"{colors.accent-text-dark}\", typography: \"{typography.nav}\", height: 32px }\n  button-secondary-dark: { backgroundColor: \"{colors.fill-soft-dark}\", textColor: \"{colors.ink-dark}\", typography: \"{typography.button}\", rounded: \"{rounded.pill}\", padding: 1px 16px, height: 44px }\n  button-outline-dark: { backgroundColor: \"{colors.surface-soft-dark}\", textColor: \"{colors.text-dark}\", typography: \"{typography.button-lg}\", rounded: \"{rounded.xs}\", padding: 6px 8px, height: 48px }\n  button-outline-hover-dark: { backgroundColor: \"{colors.outline-hover-dark}\", textColor: \"{colors.text-dark}\", typography: \"{typography.button-lg}\", rounded: \"{rounded.xs}\", padding: 6px 8px, height: 48px }\n  chip-dark:           { textColor: \"{colors.chip-text-dark}\", typography: \"{typography.chip}\", rounded: \"{rounded.pill}\", padding: 0px 8px, height: 32px }\n  creator-name-dark:   { textColor: \"{colors.text-secondary-dark}\", typography: \"{typography.body}\" }\n  profile-handle-dark: { textColor: \"{colors.text-muted-dark}\", typography: \"{typography.body-lg}\" }\n  tab-dark:            { textColor: \"{colors.tab-inactive-dark}\", typography: \"{typography.tab}\", height: 46px }\n  segment-active-dark: { backgroundColor: \"{colors.segment-on-dark}\", textColor: \"{colors.text-dark}\", typography: \"{typography.segment}\", rounded: \"{rounded.xs}\", padding: 6px 10px }\n  footer-link-dark:    { textColor: \"{colors.text-tertiary-dark}\", typography: \"{typography.footer-heading}\" }\n---\n\n# TikTok\n\n## Overview\n\n> Third-party analysis. Not affiliated with or endorsed by TikTok. Values were measured from the public website; the name, logo and marks belong to their owners.\n\nTikTok's web pages are built to get out of the way of the videos. The page is plain white, there are no section backgrounds or cards with shadows, and the video thumbnails carry all of the colour. Text is a near-black ink, with softer, see-through greys for creator names, handles, counts and footer links.\n\nEvery quiet control (category chips, the Message button, round icon buttons, the search field) sits on the same faint grey pill. One hot pink-red is kept for the two actions TikTok wants you to take: **Log in** in the side menu and **Follow** on a profile. The same pink-red marks the page you are on in the side menu.\n\nType comes from three families of TikTok's own: **TikTokFont** for most text, **TikTokDisplayFont** for big titles and the footer headings, and **TikTok Sans** for the newer chips and buttons. TikTok Sans is free on Google Fonts; the other two are not public.\n\nThe site follows the device's light or dark setting (and has a Dark mode choice under More). Dark turns the page black and the ink soft white, and the grey pills become see-through white. The pink-red buttons stay the same. Both themes are described here.\n\n## Colors\n\n### Brand & Action\n- **Primary** (`{colors.primary}` \u2014 #fe2c55): the fill of Log in and Follow, in both themes.\n- **Primary Hover** (`{colors.primary-hover}` \u2014 #ea284e): Log in under the pointer.\n- **Accent Text** (`{colors.accent-text}` \u2014 #fe2c55; dark `{colors.accent-text-dark}` \u2014 #ff3b5c): the active side-menu item. In dark it is a touch lighter than the buttons.\n- **Secondary** (`{colors.secondary}` \u2014 #20d5ec): the brand cyan, declared in the design system but not measured on an element.\n\n### Surface\n- **Canvas** (`{colors.canvas}` \u2014 #ffffff; dark `{colors.canvas-dark}` \u2014 #000000): the page and side menu.\n- **Soft Fill** (`{colors.fill-soft}` \u2014 black at 5%; dark `{colors.fill-soft-dark}` \u2014 white at 13%): the shared pill behind quiet controls and side-menu hover.\n- **Soft Surface** (`{colors.surface-soft}`; dark `{colors.surface-soft-dark}`): playlist cards.\n- **Placeholder** (`{colors.placeholder}`): behind a thumbnail while the video image loads.\n\n### Text\n- **Ink** (`{colors.ink}` \u2014 #000000; dark `{colors.ink-dark}` \u2014 #f6f6f6): side-menu items, the active chip, stat numbers.\n- **Text** (`{colors.text}` \u2014 #161823; dark `{colors.text-dark}`): the profile name, bio and section titles.\n- **Secondary** (`{colors.text-secondary}`, `{colors.chip-text}`): creator names and inactive chips.\n- **Muted** (`{colors.text-muted}`): the @handle and inactive segment buttons.\n- **Tertiary** (`{colors.text-tertiary}`): footer links and the copyright line.\n- **Inactive Tab** (`{colors.tab-inactive}` \u2014 #73747b): Favorites and Liked on a profile.\n\n### Lines\n- **Line** (`{colors.line}`): the 1px border of the Refresh button; **Line Hover** (`{colors.line-hover}`) under the pointer. Explore and the profile draw almost no lines: the only rule is the 2px bar under the active profile tab.\n\n## Typography\n\n### Font Family\n**TikTokFont** for most text, **TikTokDisplayFont** for titles, **TikTok Sans** for chips and the Follow and Message buttons. Fallbacks declared by the site: Arial, Tahoma, then system sans-serif. TikTok Sans is free on Google Fonts; TikTokFont and TikTokDisplayFont are not public.\n\n### Hierarchy\n\n| Token | Size / Weight / Line | Use |\n|---|---|---|\n| `display-title` | 24px / 700 / 30px | Profile name, empty-state title |\n| `tab` | 18px / 600 / 24px | Profile tabs |\n| `button-lg` | 18px / 600 / 25px | Refresh |\n| `button` | 16px / 600 / 20.8px | Follow, Message |\n| `nav` | 16px / 500 / 21px | Side menu, Log in |\n| `section-title` | 16px / 600 / 20px | \"Playlists\" |\n| `stat` | 16px / 700 / 21px | Follower and like counts |\n| `body-lg` | 16px / 400 / 21px | Bio, stat labels, @handle |\n| `footer-heading` | 15px / 700 / 22px | Footer links |\n| `chip` | 14px / 600 / 18.2px | Category chips |\n| `body` | 14px / 400 / 18px | Creator names; the most common style |\n| `input` | 14px / 400 / 21px | Search placeholder |\n| `button-sm` | 13px / 600 / 16.9px | Get Coins, Get App |\n| `segment` | 13px / 500 / 19.5px | Latest / Popular / Oldest |\n| `meta` | 13px / 400 / 17px | \"3 posts\" |\n| `count` | 12px / 600 / 15.6px | Like count on a thumbnail |\n| `caption` | 12px / 600 / 16px | Copyright |\n\n### Principles\nSmall and even: nothing on Explore is bigger than 18px, and the profile name tops out at 24px. Weight does the work instead of size: 400 to read, 500\u2013600 for anything you press, 700 for names and numbers.\n\n## Layout\n\n### Spacing System\nTight steps from 2px to 24px: 8px is the most common gap, 16px is the side padding of buttons and the side menu, 24px separates rows of videos.\n\n### Grid & Container\nA 240px side menu on the left, the content to its right. Explore opens with one large video (558 \u00d7 351px at 1440px) beside two columns of smaller ones, then rows of six portrait thumbnails.\n\n### Whitespace Philosophy\nNo section bands or cards: white space and the thumbnails' own edges separate everything.\n\n## Elevation & Depth\n\n| Level | Treatment | Use |\n|---|---|---|\n| Flat | No shadow | Page, side menu, thumbnails, buttons |\n| Raised | `rgba(0,0,0,0.06) 0 2px 8px` | The selected segment button |\n| Floating | `rgba(0,0,0,0.1) 0 6px 24px` | The round refresh button floating over Explore |\n\n### Decorative Depth\nNone. All colour and depth comes from the videos themselves.\n\n## Shapes\n\n### Border Radius Scale\n\n| Token | Value | Use |\n|---|---|---|\n| `xs` | 4px | Segment buttons, Refresh |\n| `sm` | 6px | Log in, the segment track |\n| `md` | 8px | Video thumbnails |\n| `lg` | 12px | The large featured video, playlist cards |\n| `pill` | 9999px | Chips, Follow, Message, icon buttons, search |\n\nAvatars are full circles (border-radius 50%).\n\n## Components\n\n### Buttons\n\n**`button-primary`**: the side-menu Log in, pink-red with a white label, 200 \u00d7 40px, 6px corners, 16px / 500. Under the pointer it deepens to `{colors.primary-hover}` (`button-primary-hover`).\n\n**`button-follow`** and **`button-secondary`**: the profile pair, 44px tall full pills with 16px side padding and 16px / 600 TikTok Sans labels. Follow is pink-red; Message sits on the soft grey fill with an ink label.\n\n**`icon-button`**: 44px circles on the soft grey fill (add friend, share, more).\n\n**`button-outline`**: Refresh on the empty state, white with a 1px faint border, 48px tall, 4px corners, 18px / 600. Under the pointer the fill turns `{colors.outline-hover}` and the border `{colors.line-hover}`.\n\n### Chips & Segments\n\n**`chip`** / **`chip-active`**: the category row on Explore, 32px tall pills with 8px side padding and 14px / 600 TikTok Sans. The active chip sits on the soft grey fill in full ink; the others have no fill and softer text.\n\n**`segment-track`**, **`segment`**, **`segment-active`**: Latest / Popular / Oldest on a profile. A soft grey track with 6px corners and 2px inset holds 13px / 500 buttons; the selected one turns white with a small shadow.\n\n### Inputs\n\n**`search`**: the side-menu search, a 208 \u00d7 40px pill on the soft grey fill with a magnifier and a 14px placeholder at 34% black. No border.\n\n### Video & Profile\n\n**`video-card`**: thumbnails with 8px corners (12px on the large featured one), the heart and like count in 12px / 600 white at the bottom left, and the creator's avatar and name (`creator-name`) under it.\n\n**`profile-name`**, **`profile-handle`**, **`stat-number`**, **`stat-label`**: a 24px / 700 name beside a 16px handle in muted grey, then counts in 16px / 700 with 16px / 400 labels.\n\n**`tab`** / **`tab-active`**: Videos / Favorites / Liked, 18px / 600; the active tab is ink with a 2px ink bar under it, 146px wide.\n\n**`playlist-card`**: 300 \u00d7 90px, soft surface, 12px corners, 10px padding, a square cover on the left and a 13px \"posts\" count (`playlist-meta`).\n\n### Navigation\n\n**`side-nav`**: 240px wide, white, 16px side padding: wordmark, search, the menu items (`nav-item`, 16px / 500 with an icon), Log in, then the footer links. The current page is pink-red (`nav-item-active`); a row under the pointer gets the soft grey fill (`nav-item-hover`).\n\n**`footer-link`**: Company, Program, Terms & Policies in 15px / 700 at 50% ink, and a 12px copyright line.\n\n## Do's and Don'ts\n\n### Do\n- Keep the page plain and let images carry the colour.\n- Put every secondary control on the same soft grey pill.\n- Save the pink-red for the one action that matters on the screen.\n- Use see-through greys for secondary text so it works on both themes.\n\n### Don't\n- Don't add shadows to cards or thumbnails.\n- Don't use pink-red for text links or decoration; it is for actions and the current page only.\n- Don't add borders around fields or chips; a fill is the only edge.\n\n## Responsive Behavior\n\n### Breakpoints\nMeasured on Explore at each width (2026-12-10), in both themes at 390 and 768px.\n\n| Width | What changes |\n|---|---|\n| 390px | Side menu folds to a 72px icon rail; two columns of thumbnails |\n| 768px | 72px icon rail; the featured video spans the full width, then three columns |\n| 1024px | 72px icon rail; the featured video beside one column, then four columns |\n| 1440px | The full 240px side menu with labels; featured video beside two columns, then six |\n\nNo horizontal overflow at any width.\n\n## Iteration Guide\n\n1. Reference tokens by name (`{colors.primary}`, `{rounded.pill}`) rather than hex values.\n2. Pick the theme first. Light uses the plain tokens; dark uses the `-dark` tokens. The pink-red buttons stay the same in both.\n3. Many greys are see-through (the last two hex digits are opacity). Keep them that way so they adapt to whatever is behind them.\n4. Every value here was measured from the live site on 2026-12-10. When you add or correct one, re-measure it and note the page it came from.\n\n## Known Gaps\n\n- **Pages not scanned:** the For You feed (it did not render in an automated browser), video pages and comments, LIVE, Upload, messages, settings.\n- **Signed out only:** everything was measured without an account.\n- **Hover on TikTok Sans chips and pill buttons:** these draw hover on a separate layer whose colour could not be read; only Log in, the side-menu rows and Refresh were measured under the pointer.\n- **States not observed:** pressed and keyboard-focus states, form errors, the open More menu's own styling.\n- **Profile videos:** the profile's video grid showed an error on both visits, so its thumbnails were not measured; Explore's were.\n- **Fonts:** TikTokFont and TikTokDisplayFont are not public. TikTok Sans is free on Google Fonts.\n- **Secondary cyan:** declared in the design system; not seen on an element apart from the logo, which is an image.\n- **Lint status:** `@google/design.md` reports 0 errors and 13 warnings. Three are real and kept as measured: white on the pink-red is 3.68:1 (4.28:1 on the hover shade), below WCAG AA for 16px text. Eight compare text with a see-through fill as if nothing were behind it; on the white or black page the real contrast is high (ink on the soft grey pill is about 19:1). Two are border colours a component can't reference in this format (`line`, `line-hover`).\n";
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+$$('[data-p]').forEach(b=>b.onclick=()=>{$$('[data-p]').forEach(x=>x.setAttribute('aria-selected',x===b));$$('.pane').forEach(p=>p.hidden=p.id!==b.dataset.p)});
+const flash=(b,t)=>{const o=b.textContent;b.textContent=t;setTimeout(()=>b.textContent=o,1600)};
+const copy=(txt,b)=>navigator.clipboard.writeText(txt).then(()=>flash(b,'Copied'),()=>flash(b,'Press Ctrl+C'));
+$$('.copy').forEach(b=>b.onclick=()=>copy(b.previousElementSibling.innerText,b));
+$('#cpmd').onclick=e=>copy(MD,e.target);
+const fr=$('#frame'),fit=()=>{try{const d=fr.contentDocument;if(d&&d.body){fr.style.height=d.documentElement.scrollHeight+'px'}}catch(e){}};
+fr.addEventListener('load',()=>{fit();try{new ResizeObserver(fit).observe(fr.contentDocument.body)}catch(e){}});addEventListener('resize',fit);
+const th=$('#theme');if(th)th.onclick=()=>{const o=th.dataset.other,on=!fr.src.includes('preview-'+o);fr.src=on?'preview-'+o+'.html':'preview.html';const nxt=on?th.dataset.first:o;th.innerHTML=nxt==='light'?th.dataset.sun:th.dataset.moon;const t='Show the '+nxt+' theme';th.setAttribute('aria-label',t);th.title=t;$$('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v==='live'));fr.hidden=false;$('#doc').hidden=true};
+$$('[data-v]').forEach(b=>b.onclick=()=>{$$('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x===b));const l=b.dataset.v==='live';$('#frame').hidden=!l;$('#doc').hidden=l});
+</script></body></html>

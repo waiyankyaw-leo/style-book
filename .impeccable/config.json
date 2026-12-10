@@ -165,6 +165,26 @@
         ],
         "createdAt": "2026-12-10T11:21:38.806Z",
         "reason": "Theme variants of the preview use the same user-chosen getdesign section labels as preview.html"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "designs/tiktok/preview-dark.html",
+          "designs/tiktok/preview.html"
+        ],
+        "createdAt": "2026-12-10T12:13:32.076Z",
+        "reason": "agent decided: this preview renders TikTok's measured tokens verbatim (white on its #fe2c55/#ff3b5c, its see-through greys); the flagged 'cramped' boxes are colour-block thumbnails whose like count is inset 12px by absolute positioning and an avatar circle with no text"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "designs/tiktok/preview-dark.html",
+          "designs/tiktok/preview.html"
+        ],
+        "createdAt": "2026-12-10T12:13:32.206Z",
+        "reason": "agent decided: this preview renders TikTok's measured tokens verbatim (white on its #fe2c55/#ff3b5c, its see-through greys); the flagged 'cramped' boxes are colour-block thumbnails whose like count is inset 12px by absolute positioning and an avatar circle with no text"
       }
     ]
   }

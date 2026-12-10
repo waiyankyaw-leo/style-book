@@ -94,7 +94,7 @@ def record(d, acc):
         f'<div class="pane" role="tabpanel" id="p{i}" aria-labelledby="t{i}"{"" if i == 0 else " hidden"}><ol>' +
         "".join(f'<li>{E(l)}<div class="cmdrow"><pre class="cmd{"" if c.startswith(("curl","mkdir","Invoke")) else " prose"}">{E(c)}</pre><button class="btn ink copy" type="button">Copy</button></div></li>' for l, c in ss) +
         "</ol></div>" for i, (n, ss) in enumerate(steps))
-    C = fm["colors"]; ty = fm.get("typography", {}); fam = next(iter(ty.values()), {}).get("fontFamily", "")
+    C = fm["colors"]; ty = fm.get("typography", {}); fams = [v.get("fontFamily", "") for v in ty.values() if isinstance(v, dict)]; fam = max(set(fams), key=fams.count) if fams else ""  # the family most styles use
     stack = f"'{fam}', Futura, 'Century Gothic', 'Trebuchet MS', sans-serif" if "futura" in fam.lower() else f"'{fam}', Arial, sans-serif"
     # the strip draws the brand's own primary button from its component token
     bp = fm.get("components", {}).get("button-primary", {})
@@ -108,10 +108,10 @@ def record(d, acc):
     # Aa sits on the cream envelope: dark-theme brands show it in their canvas colour, light ones in their ink
     aa = C.get("ink") or C.get("canvas", "#000")
     # a site that ships a light theme as well gets a sun/moon switch over its live preview
-    two = (d / "preview-light.html").exists()
+    alt = sorted(x.stem[len("preview-"):] for x in d.glob("preview-*.html")); other = alt[0] if alt else ""; two = bool(other)
     SUN = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>'
     MOON = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>'
-    theme_btn = (f'<button id="theme" class="ico" type="button" aria-label="Show the light theme" title="Show the light theme" data-sun="{E(SUN)}" data-moon="{E(MOON)}">{SUN}</button>' if two else "")
+    theme_btn = (f'<button id="theme" class="ico" type="button" aria-label="Show the {other} theme" title="Show the {other} theme" data-other="{other}" data-first="{"light" if other == "dark" else "dark"}" data-sun="{E(SUN)}" data-moon="{E(MOON)}">{SUN if other == "light" else MOON}</button>' if two else "")
     strip = f"""<div class="strip"><span class="lbl">Test strip · this brand's button and type</span><div class="row">
 <span style="background:{C.get('primary','#000')};color:{C.get('on-primary','#fff')};border-radius:{radius};font-family:{E(stack)};padding:11px 18px;font-size:{bt.get('fontSize','15px')};font-weight:{bt.get('fontWeight',400)}">{E(label)}</span>
 <span class="aa" style="font-family:{E(stack)};color:{aa}">Aa</span><span class="meta">{E(fam)} · radius {E(radius)}</span></div></div>"""
@@ -121,7 +121,7 @@ def record(d, acc):
 <section class="top">
   <div class="intro"><h1>{T} DESIGN.md</h1><p>{E(fm['description'])}</p>{best}</div>
   <article class="env" style="view-transition-name:{acc.lower()}">{band(acc, meta, fm)}
-    <p class="meta">{E(meta['category'])} · {E(fam)}{' · dark + light' if two else ''}</p>{swatches(fm, 7)}{strip}
+    <p class="meta">{E(meta['category'])} · {E(fam)}{' · light + dark' if two else ''}</p>{swatches(fm, 7)}{strip}
     <div class="getit"><span class="lbl">Add it to your project</span><div class="cmdrow"><pre class="cmd">curl -fsSL {url} -o DESIGN.md</pre><button class="btn copy" type="button">Copy</button></div>
     <p class="help"><a href="#apply">Steps for your tool</a> · <a href="#preview">Live preview</a></p></div></article>
 </section>
@@ -149,7 +149,7 @@ $$('.copy').forEach(b=>b.onclick=()=>copy(b.previousElementSibling.innerText,b))
 $('#cpmd').onclick=e=>copy(MD,e.target);
 const fr=$('#frame'),fit=()=>{try{const d=fr.contentDocument;if(d&&d.body){fr.style.height=d.documentElement.scrollHeight+'px'}}catch(e){}};
 fr.addEventListener('load',()=>{fit();try{new ResizeObserver(fit).observe(fr.contentDocument.body)}catch(e){}});addEventListener('resize',fit);
-const th=$('#theme');if(th)th.onclick=()=>{const lt=!fr.src.includes('preview-light');fr.src=lt?'preview-light.html':'preview.html';th.innerHTML=lt?th.dataset.moon:th.dataset.sun;const t=lt?'Show the dark theme':'Show the light theme';th.setAttribute('aria-label',t);th.title=t;$$('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v==='live'));fr.hidden=false;$('#doc').hidden=true};
+const th=$('#theme');if(th)th.onclick=()=>{const o=th.dataset.other,on=!fr.src.includes('preview-'+o);fr.src=on?'preview-'+o+'.html':'preview.html';const nxt=on?th.dataset.first:o;th.innerHTML=nxt==='light'?th.dataset.sun:th.dataset.moon;const t='Show the '+nxt+' theme';th.setAttribute('aria-label',t);th.title=t;$$('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v==='live'));fr.hidden=false;$('#doc').hidden=true};
 $$('[data-v]').forEach(b=>b.onclick=()=>{$$('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x===b));const l=b.dataset.v==='live';$('#frame').hidden=!l;$('#doc').hidden=l});
 </script>"""
     (d / "index.html").write_text(shell(f"{meta['title']} DESIGN.md · {site['name']}", fm["description"], inner, script, 2), encoding="utf-8")

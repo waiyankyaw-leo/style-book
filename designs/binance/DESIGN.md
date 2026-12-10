@@ -54,7 +54,7 @@ typography:
   body-lg:       { fontFamily: BinanceNova, fontSize: 16px, fontWeight: 400, lineHeight: 24px }
   button-sm:     { fontFamily: BinanceNova, fontSize: 14px, fontWeight: 500, lineHeight: 22px }
   nav-link:      { fontFamily: BinanceNova, fontSize: 14px, fontWeight: 500, lineHeight: 22px }
-  number-sm:     { fontFamily: BinancePlex, fontSize: 14px, fontWeight: 500, lineHeight: 19.6px }  # BinancePlex, seen on the buy page only
+  cookie-banner: { fontFamily: BinancePlex, fontSize: 14px, fontWeight: 500, lineHeight: 19.6px }  # declared on the buy page's cookie banner only; the font is not loaded there, so it renders in the fallback
   body:          { fontFamily: BinanceNova, fontSize: 14px, fontWeight: 400, lineHeight: 20px }   # most common style on every page
   caption:       { fontFamily: BinanceNova, fontSize: 12px, fontWeight: 400, lineHeight: 16px }
   badge:         { fontFamily: BinanceNova, fontSize: 12px, fontWeight: 500, lineHeight: 16px }
@@ -130,7 +130,7 @@ components:
 
 Binance opens dark by default: the page is `{colors.canvas}` (#181A20), the market and news cards sit one step lighter at `{colors.card}` (#29313D), and text is off-white `{colors.text}` (#EAECEF) with two quieter greys for secondary and tertiary text. Yellow is the only brand color, and it is split in two: `{colors.primary}` (#FCD535) fills every button that asks you to act (Sign Up, Log In/Sign Up, Accept Cookies), while `{colors.brand-yellow}` (#F0B90B) colors the big user-count number and links.
 
-Every word is set in **BinanceNova**, with Arial as the declared fallback. **BinancePlex** appears only on a few numbers on the buy page. Market data reads through color: green `{colors.buy}` for prices going up and red `{colors.sell}` for prices going down, as plain text, never as a fill.
+Every word is set in **BinanceNova**, with Arial as the declared fallback. Numbers use the same family: prices, percentages and the user count are all BinanceNova, whose digits are equal width by default, so columns line up without tabular figures. Market data reads through color: green `{colors.buy}` for prices going up and red `{colors.sell}` for prices going down, as plain text, never as a fill.
 
 The header has a theme toggle. The light theme swaps the canvas to white, text to black and borders to light greys, and keeps the same yellow buttons. Both themes are described here; dark is what a first-time visitor sees.
 
@@ -190,7 +190,7 @@ Source: `--color-*` custom properties on `body` and `:root`, plus computed style
 ## Typography
 
 ### Font Family
-**BinanceNova** sets the whole interface; the declared stack is `BinanceNova, Arial, sans-serif`. **BinancePlex** (`BinancePlex, Arial, sans-serif`) was found only on a few 14px numbers on the buy page.
+**BinanceNova** sets the whole interface; the declared stack is `BinanceNova, Arial, sans-serif`. Prices, percentages, volumes and counters are BinanceNova too (229 of 229 numbers checked across the three pages); its digits are equal width, and no `tabular-nums` setting is used. **BinancePlex** is declared only on the buy page's cookie banner text and buttons, and is not loaded there, so it falls back to a system font.
 
 ### Hierarchy
 
@@ -210,7 +210,7 @@ Source: `--color-*` custom properties on `body` and `:root`, plus computed style
 | `{typography.body-lg}` | 16px | 400 | 24px | Field text, prices in rows |
 | `{typography.button-sm}` | 14px | 500 | 22px | Header buttons |
 | `{typography.nav-link}` | 14px | 500 | 22px | Top navigation |
-| `{typography.number-sm}` | 14px | 500 | 19.6px | BinancePlex numbers (buy page) |
+| `{typography.cookie-banner}` | 14px | 500 | 19.6px | Cookie banner on the buy page (BinancePlex declared, not loaded) |
 | `{typography.body}` | 14px | 400 | 20px | Default text; the most common style on every page |
 | `{typography.caption}` | 12px | 400 | 16px | Small labels |
 | `{typography.badge}` | 12px | 500 | 16px | The "New" badge |
@@ -338,7 +338,7 @@ Measured on the homepage at each width (2026-12-10).
 - **States not observed:** the pressed (mouse-down) state of buttons, focus on links and tabs, form errors, the open navigation menus. Hover and focus of buttons and fields, and hover of links and tabs, are measured.
 - **Light theme:** scanned on all three pages at 1440px. Every component measured in the dark theme has the same size, radius and padding in the light theme; only colours change. At 390 and 768px the light theme uses the same colours as at 1440px, with no overflow.
 - **Tab underline:** the active tab's short yellow bar was seen in screenshots but not measured.
-- **BinancePlex:** seen only on a few numbers on the buy page; where else it is used is unknown.
+- **BinancePlex:** declared only on the buy page's cookie banner and not loaded on the scanned pages; whether other pages (such as trading) load it and use it for numbers is unknown.
 - **Market row on the homepage:** rows were measured on the markets page (64px); the homepage card rows look shorter but were not measured.
 - **Lint status:** `@google/design.md` reports 0 errors and 12 warnings. Three are real and kept as measured: the inactive Sell tab is below WCAG AA in both themes (2.42:1 in dark; the pale grey on white in light), and the inactive market tab in the light theme is just under it (4.41:1). Seven are border and field colours that a component can't reference in this format (`line`, `divider`, `input-line`, `line-light`, `divider-light`, `input-light`, `input-line-light`). Two are declared on the site but not seen in use (`canvas-deep`, `emphasize`).
 - **First-visit state:** a cookie card covers the lower right of the page until a choice is made.
