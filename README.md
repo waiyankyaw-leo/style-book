@@ -7,7 +7,7 @@
 <strong>Real design systems as DESIGN.md files, measured from live websites.</strong>
 <br /><br />
 
-![DESIGN.md count](https://img.shields.io/badge/DESIGN.md%20count-5-c9a877?style=classic)
+![DESIGN.md count](https://img.shields.io/badge/DESIGN.md%20count-13-c9a877?style=classic)
 [![Last update](https://img.shields.io/github/last-commit/waiyankyaw-leo/style-book?label=Last%20update&style=classic)](https://github.com/waiyankyaw-leo/style-book/commits/main)
 ![Free](https://img.shields.io/badge/price-free-2f7d4f?style=classic)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2f5d8a?style=classic)](LICENSE)
@@ -37,6 +37,17 @@ A plain-text design system that AI agents read to build consistent UI. It is jus
    > Build this using DESIGN.md. Use the tokens by name and follow the Do's and Don'ts.
 
 ## Collection
+
+### AI & Machine Learning
+
+- [**Anthropic**](design-md/anthropic/DESIGN.md) · AI research lab. Warm surfaces, mixed serif and sans headings, editorial cards.
+- [**Claude**](design-md/claude/DESIGN.md) · AI assistant. Serif headlines, compact prompts, terracotta send buttons.
+- [**OpenAI Developers**](design-md/openai/DESIGN.md) · AI developer platform. Dark release banners, pill buttons, resource grids.
+- [**ChatGPT Learn**](design-md/chatgpt/DESIGN.md) · AI learning hub. Search fields, suggestion chips, expandable examples.
+- [**Mistral AI**](design-md/mistral/DESIGN.md) · AI model provider. Oversized headlines, square controls, product indexes.
+- [**ElevenLabs**](design-md/elevenlabs/DESIGN.md) · AI voice platform. Light typography, audio controls, voice selectors.
+- [**Cursor**](design-md/cursor/DESIGN.md) · AI coding tool. Muted panels, pill buttons, orange links.
+- [**Hugging Face**](design-md/huggingface/DESIGN.md) · Machine learning community. Dense model lists, monospace names, compact search.
 
 ### Finance & Crypto
 
