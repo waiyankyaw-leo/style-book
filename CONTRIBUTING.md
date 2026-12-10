@@ -21,6 +21,8 @@ Thanks for helping. Style Book is a free library of `DESIGN.md` files for AI age
 
 ## Before you open a pull request
 
+Start each new DESIGN.md with `version: "1"` in its YAML front matter.
+
 Use an existing file in [design-md](design-md/) as your template. In the pull request, include the pages and date of your measurements and explain how to reproduce them.
 
 ## Licence
