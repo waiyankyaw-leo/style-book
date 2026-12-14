@@ -7,7 +7,7 @@
 <strong>Real design systems as DESIGN.md files, measured from live websites.</strong>
 <br /><br />
 
-![DESIGN.md count](https://img.shields.io/badge/DESIGN.md%20count-70-c9a877?style=classic)
+![DESIGN.md count](https://img.shields.io/badge/DESIGN.md%20count-92-c9a877?style=classic)
 [![Last update](https://img.shields.io/github/last-commit/waiyankyaw-leo/style-book?label=Last%20update&style=classic)](https://github.com/waiyankyaw-leo/style-book/commits/main)
 ![Free](https://img.shields.io/badge/price-free-2f7d4f?style=classic)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2f5d8a?style=classic)](LICENSE)
@@ -79,8 +79,30 @@ The server can search the collection (`search_designs`), read a guide (`get_desi
 
 ### Finance & Crypto
 
+- [**Aave**](design-md/aave/DESIGN.md) · Savings app. Tight headlines and lavender actions.
 - [**Binance**](design-md/binance/DESIGN.md) · Crypto exchange. Yellow actions, compact market tables, light and dark themes.
+- [**Bybit**](design-md/bybit/DESIGN.md) · Crypto exchange. Orange actions and compact market boards.
+- [**Coinbase**](design-md/coinbase/DESIGN.md) · Crypto exchange. Blue sign-up buttons and ranked asset rows.
+- [**CoinGecko**](design-md/coingecko/DESIGN.md) · Market tracker. Summary tiles and dense coin rankings.
+- [**CoinMarketCap**](design-md/coinmarketcap/DESIGN.md) · Market tracker. Raised summary cards and blue links.
+- [**Crypto.com**](design-md/cryptocom/DESIGN.md) · Crypto exchange. Arabic UAE layout with blue actions on midnight.
+- [**DefiLlama**](design-md/defillama/DESIGN.md) · DeFi analytics. Network filters, charts and monospaced totals.
+- [**Dune**](design-md/dune/DESIGN.md) · Blockchain analytics. Serif headings and ruled dataset grids.
+- [**Ethereum**](design-md/ethereum/DESIGN.md) · Blockchain network. Heavy headlines and violet actions.
+- [**Etherscan**](design-md/etherscan/DESIGN.md) · Block explorer. Wide search, network stats and activity feeds.
+- [**Kraken**](design-md/kraken/DESIGN.md) · Crypto exchange. Light display type and violet sign-up buttons.
+- [**Ledger**](design-md/ledger/DESIGN.md) · Hardware wallets. Orange actions and square device cards.
+- [**MetaMask**](design-md/metamask/DESIGN.md) · Crypto wallet. Condensed headlines on cool gray.
+- [**OKX**](design-md/okx/DESIGN.md) · Crypto exchange. Black market screens and a high-contrast sign-up form.
+- [**OpenSea**](design-md/opensea/DESIGN.md) · NFT marketplace. Dark collection grids and a blue sign-in pill.
+- [**Phantom**](design-md/phantom/DESIGN.md) · Crypto wallet. Plum type and floating navigation on lavender.
+- [**Polymarket Sports**](design-md/polymarket/DESIGN.md) · Prediction market. Sports event charts, outcome buttons and Combos panels.
+- [**Rainbow**](design-md/rainbow/DESIGN.md) · Crypto wallet. Rounded white headings and a side index.
+- [**Solana**](design-md/solana/DESIGN.md) · Blockchain network. Tight display type and white pill buttons.
 - [**Stripe**](design-md/stripe/DESIGN.md) · Payment infrastructure. Light typography, violet actions and ruled grids.
+- [**TradingView**](design-md/tradingview/DESIGN.md) · Charting platform. Crypto screener tabs, search and aligned market rows.
+- [**Trust Wallet**](design-md/trustwallet/DESIGN.md) · Crypto wallet. Navy headlines and blue download buttons.
+- [**Uniswap**](design-md/uniswap/DESIGN.md) · Token exchange. Paired amount fields and pink actions.
 
 ### Retail & E-commerce
 
